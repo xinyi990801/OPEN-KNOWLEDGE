@@ -1,0 +1,46 @@
+[
+  {
+    "crop": "pigeon-pea", "name": "木豆",
+    "source_title": "University of Florida / Growables — Pea, Pigeon",
+    "source_url": "https://www.growables.com/informationVeg/documents/PeaPigeon.pdf",
+    "region": "暖季、无霜；耐旱",
+    "summary": "木豆深根、适应性强，适合温暖无霜季节和排水良好的地块；怕霜冻。",
+    "steps": ["等无霜、土壤温暖后播种，选排水良好的地块。", "出苗后间苗，保持通风；幼株期除草，成株较耐旱但仍需合理水分。", "豆荚成熟后分批采；留种等豆荚完全成熟。"],
+    "planting": "无霜暖季直播；深根、排水良好，行株距按当地资料。",
+    "care": "幼株期除草和适量水分；成株耐旱但不要长期极端干旱。",
+    "harvest": "豆荚成熟后分批采；留种等完全成熟。"
+  },
+  {
+    "crop": "zinnia", "name": "百日菊",
+    "source_title": "NC State Extension — Zinnia elegans",
+    "source_url": "https://plants.ces.ncsu.edu/plants/zinnia-elegans/",
+    "region": "暖季、全日照",
+    "summary": "百日菊喜全日照、排水良好和温暖；花后摘残花可延长花期，注意通风防白粉病。",
+    "steps": ["等霜冻结束后播种或定植，选全日照、排水好的位置。", "株间留出通风空间，土表干后再浇，避免叶面长期潮湿。", "花后摘残花，促进继续开花；留几朵收种子。"],
+    "planting": "霜后播种/定植；全日照、排水良好，株间通风。",
+    "care": "土干再浇，避免叶面长期潮湿；花后摘残花。",
+    "harvest": "花后摘残花；留种等种子成熟。"
+  },
+  {
+    "crop": "cosmos", "name": "波斯菊",
+    "source_title": "NC State Extension — Cosmos bipinnatus",
+    "source_url": "https://plants.ces.ncsu.edu/plants/cosmos-bipinnatus/",
+    "region": "暖季、全日照；贫瘠土也能长",
+    "summary": "波斯菊喜全日照、排水良好，土壤不必过肥；过肥会徒长少花。",
+    "steps": ["霜后直播或定植，选全日照、排水好的位置。", "不要施重肥；土太肥时少施或换贫瘠一点的土。", "花后摘残花或留种；高秆品种可适当支撑。"],
+    "planting": "霜后直播/定植；全日照、排水好，不必重肥。",
+    "care": "少肥、适量水分；高秆品种可支撑。",
+    "harvest": "花后摘残花或留种。"
+  },
+  {
+    "crop": "sunflower", "name": "观赏向日葵",
+    "source_title": "NC State Extension — Helianthus annuus",
+    "source_url": "https://plants.ces.ncsu.edu/plants/helianthus-annuus/",
+    "region": "暖季、全日照",
+    "summary": "向日葵喜全日照、排水良好和温暖；高秆品种需要支撑，花期注意水分。",
+    "steps": ["霜后直播或育苗定植，选全日照、排水好的位置。", "高秆品种插支撑；保持水分但不要积水。", "花盘成熟后收种子或留给鸟；切花在花粉未散时采。"],
+    "planting": "霜后直播/定植；全日照、排水良好。",
+    "care": "高秆支撑，保持水分；避免积水。",
+    "harvest": "花盘成熟收种子；切花在花粉未散时采。"
+  }
+]

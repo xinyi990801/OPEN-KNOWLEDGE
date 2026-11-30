@@ -13,3 +13,5 @@ python manage.py seed_verified_supplement_batch --file data/supplement-verified-
 python manage.py seed_verified_supplement_batch --file data/supplement-verified-batch3.json
 
 python manage.py seed_verified_supplement_batch --file data/supplement-verified-batch4.json
+
+python manage.py seed_verified_supplement_batch --file data/supplement-verified-batch5.json
