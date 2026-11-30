@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+set -euo pipefail
+pip install -r requirements.txt
+python manage.py collectstatic --noinput
+python manage.py migrate --noinput
+python manage.py seed_opengrow
+python manage.py seed_learning
+python manage.py ensure_demo_account

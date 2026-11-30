@@ -1,0 +1,9 @@
+Django>=5.2,<5.3
+psycopg[binary]>=3.2,<4
+pypdf>=6,<7
+beautifulsoup4>=4.13,<5
+PyYAML>=6,<7
+jsonschema>=4.23,<5
+whitenoise>=6.9,<7
+gunicorn>=23,<26
+pillow>=11,<13
