@@ -1,0 +1,6 @@
+[
+  {"crop": "pomelo", "name": "柚", "reason": "未找到可核验的作物级公开栽培资料"},
+  {"crop": "osteospermum", "name": "蓝目菊", "reason": "现有 Extension 来源无法稳定访问/未找到作物级页面"},
+  {"crop": "mandevilla", "name": "飘香藤", "reason": "未找到可核验的作物级公开栽培资料"},
+  {"crop": "cactus", "name": "仙人掌类", "reason": "这是科级泛称，无法对应单一物种来源"}
+]
