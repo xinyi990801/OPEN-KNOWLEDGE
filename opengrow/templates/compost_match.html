@@ -1,0 +1,64 @@
+{% extends 'base.html' %}{% block title %}先选材料，再选堆肥方式 · 知耕{% endblock %}
+{% block content %}
+<div class="wrap page compost-match-page">
+  <p class="crumb"><a href="{% url 'learn' %}">新手知识</a> / 堆肥方法匹配</p>
+  <header class="match-hero">
+    <p class="home-kicker">COMPOST · 以料定法</p>
+    <h1>先看看家里有什么，<br>再决定怎么做堆肥。</h1>
+    <p class="lead">不用先懂“通气堆肥/波卡西/蚯蚓箱”。把家里现有的材料和条件勾上，系统按材料、空间、时间和气味帮你选；不合适的方案会直接说明，不硬推。</p>
+  </header>
+
+  <form method="get" class="panel match-form">
+    <div class="match-material-groups">
+      {% for group, note, rows in groups %}
+      <fieldset class="match-group">
+        <legend><strong>{{ group }}</strong><span>{{ note }}</span></legend>
+        <div class="material-chips">
+          {% for key, label in rows %}
+          <label class="material-chip"><input type="checkbox" name="materials" value="{{ key }}"{% if key in materials %} checked{% endif %}><span>{{ label }}</span></label>
+          {% endfor %}
+        </div>
+      </fieldset>
+      {% endfor %}
+    </div>
+    <div class="match-constraints">
+      <label>空间<select name="space">{% for key,label in spaces.items %}<option value="{{ key }}"{% if key == space %} selected{% endif %}>{{ label }}</option>{% endfor %}</select></label>
+      <label>希望多久<select name="time">{% for key,label in times.items %}<option value="{{ key }}"{% if key == time %} selected{% endif %}>{{ label }}</option>{% endfor %}</select></label>
+      <label>能接受气味<select name="smell">{% for key,label in smells.items %}<option value="{{ key }}"{% if key == smell %} selected{% endif %}>{{ label }}</option>{% endfor %}</select></label>
+    </div>
+    <div class="actions"><button class="button">按我的材料选方法</button><a class="outline" href="{% url 'learn' %}#carbon">先看碳料/氮料怎么分</a></div>
+  </form>
+
+  {% if submitted %}<section class="match-result" aria-live="polite">
+    {% if result.warnings %}<div class="match-warnings">{% for warning in result.warnings %}<p>{{ warning }}</p>{% endfor %}</div>{% endif %}
+    {% if result.best %}
+    <div class="match-best">
+      <div>
+        <p class="atlas-kicker">BEST MATCH · 最适合你</p>
+        <h2>{{ result.best.title }}</h2>
+        <p class="lead">{{ result.best.time }} · {{ result.best.space }} · {{ result.best.smell }} · {{ result.best.cost }}</p>
+        {% if result.best_warning %}<p class="message">{{ result.best_warning }}</p>{% endif %}
+        {% if result.best.ratio %}<p class="compost-ratio"><strong>材料比例：</strong>{{ result.best.ratio }}</p>{% endif %}
+        <p><strong>为什么是它：</strong>{% for reason in result.best.reasons %}{{ reason }}{% if not forloop.last %}；{% endif %}{% endfor %}。</p>
+        {% if result.carbon or result.nitrogen %}<p class="match-material-summary"><strong>你选了：</strong>碳料 {{ result.carbon|length }} 种 · 氮料 {{ result.nitrogen|length }} 种。家庭通气堆肥按体积约 <strong>3 份碳料 : 1 份氮料</strong>；伯克利参考碳氮比约 25–30:1。</p>{% endif %}
+        <div class="actions"><a class="button" href="{% url 'compost_method' result.best.key %}">看完整做法</a><a class="outline" href="{% url 'start_plan' %}">去一步一步种</a></div>
+      </div>
+      <div class="match-scale"><span>你的条件</span><strong>{{ selected_labels|length }}</strong><small>种材料</small><p>空间：{% for key,label in spaces.items %}{% if key == space %}{{ label }}{% endif %}{% endfor %}<br>时间：{% for key,label in times.items %}{% if key == time %}{{ label }}{% endif %}{% endfor %}</p></div>
+    </div>
+    {% if result.options|length > 1 %}<div class="match-alternatives"><h3>也可以考虑</h3><div class="match-option-grid">{% for option in result.options|slice:"1:" %}<a class="match-option" href="{% url 'compost_method' option.key %}"><strong>{{ option.title }}</strong><span>{{ option.time }} · {{ option.smell }}</span><small>{{ option.reasons|join:"；" }}</small></a>{% endfor %}</div></div>{% endif %}
+    {% else %}
+    <div class="match-none"><p class="atlas-kicker">NO RELIABLE MATCH</p><h2>现有材料还不足以做可靠的家庭堆肥</h2><p>先买成熟堆肥，或攒够干叶/纸板和厨余再开始。没有材料时不要硬做，生堆肥会烧根、发臭。</p><div class="actions"><a class="button" href="{% url 'compost_method' 'box' %}">看最低门槛的通气堆肥</a><a class="outline" href="{% url 'learn' %}#carbon">先认识碳料/氮料</a></div></div>
+    {% endif %}
+  </section>{% endif %}
+
+  <section class="match-rules">
+    <h2>匹配时会看什么</h2>
+    <div class="match-rule-grid">
+      <div><strong>材料够不够</strong><p>有碳料 + 氮料才适合通气堆肥；只有厨余时优先蚯蚓箱/波卡西，但要说明局限。</p></div>
+      <div><strong>空间</strong><p>阳台不推荐开放式堆肥；院子/农地才考虑伯克利热堆肥。</p></div>
+      <div><strong>时间与气味</strong><p>2 周内只能做波卡西预处理或酵素，不等于最终腐熟；怕气味优先蚯蚓箱/密封方案。</p></div>
+      <div><strong>不骗人</strong><p>酵素不是堆肥，波卡西是预处理，厌氧液体生物肥涉及新鲜粪肥；这些都会明确标出。</p></div>
+    </div>
+  </section>
+</div>
+{% endblock %}

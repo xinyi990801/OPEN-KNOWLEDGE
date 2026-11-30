@@ -1,0 +1,3580 @@
+{
+ "lettuce": {
+  "balcony_start": {
+   "today": "挑好散叶或结球品种，准备容器，按种子标签开始播种。",
+   "observe_next": "看是否出苗，记录有几株、是否集中在一侧。"
+  },
+  "balcony_goal": "采到第一批嫩叶，拍下采收前的叶片和采下来的嫩叶。",
+  "family": "菊科",
+  "family_latin": "Asteraceae",
+  "genus": "莴苣属",
+  "genus_latin": "Lactuca",
+  "scientific_name": "Lactuca sativa",
+  "accepted_name": "Lactuca sativa",
+  "taxonomy_note": "这里以生菜常见的散叶或结球栽培型为主。油麦菜是另一叶用品类，莴笋是茎用品类。",
+  "taxonomy_url": "https://www.gbif.org/species/7403263",
+  "taxonomy_extra": null,
+  "relations": {
+   "同种不同档案": [
+    {
+     "key": "stem-lettuce-leaf",
+     "name": "油麦菜"
+    },
+    {
+     "key": "stem-lettuce",
+     "name": "莴笋"
+    }
+   ],
+   "同属异种": [],
+   "同科异属": [
+    {
+     "key": "crown-daisy",
+     "name": "茼蒿"
+    }
+   ]
+  },
+  "planting": "先选散叶或结球品种。露地秋茬结球型可参照区域指导，用穴盘育苗后移栽。",
+  "care": "选排水方便的畦，移栽时保护心叶。莲座到结球阶段观察墒情，以稳定供水为主。",
+  "harvest": "散叶按目标叶片大小采收。结球型检查心球有适度紧实度，采后遮阴。",
+  "observe": "比较平原与山区的播栽窗口，记录抽薹株数和可采株数。",
+  "low_carbon": "逐批记育苗及田间用水、叶球或商品叶重和弃损，比较分期播种是否减少集中损耗。",
+  "sources": [
+   {
+    "title": "露地秋茬结球生菜绿色高效生产技术指导意见",
+    "url": "https://nyncj.beijing.gov.cn/nyj/zwgk/ztgk/nyjstgqk/744058094/index.html",
+    "scope": "公开网页。保留原文链接、章节定位和事实性结构化摘录。"
+   },
+   {
+    "title": "明尼苏达大学农业推广｜菜园播种和育苗",
+    "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/planting-the-vegetable-garden",
+    "scope": "明尼苏达示例，使用作业顺序，播期需按本地天气重算。"
+   }
+  ],
+  "trial": {
+   "title": "同品种的两批播期",
+   "variable": "播期，其他管理按同一方案执行",
+   "measure": "记录齐苗、抽薹和商品叶或叶球重量。"
+  }
+ },
+ "bok-choy": {
+  "balcony_start": {
+   "today": "选当地当季的不结球品种，决定直播还是育苗，给第一批做日期标签。",
+   "observe_next": "直播或育苗后看出苗是否均匀，记下空缺的位置。"
+  },
+  "balcony_goal": "看到一棵能整株剪收的小白菜，拍下第一次采收。",
+  "family": "十字花科",
+  "family_latin": "Brassicaceae",
+  "genus": "芸薹属",
+  "genus_latin": "Brassica",
+  "scientific_name": "Brassica rapa",
+  "accepted_name": "Brassica rapa",
+  "taxonomy_note": "按不结球白菜品类归档，与大白菜同种而栽培组不同。",
+  "taxonomy_url": "https://www.gbif.org/species/7903057",
+  "taxonomy_extra": null,
+  "relations": {
+   "同种不同档案": [
+    {
+     "key": "napa-cabbage",
+     "name": "大白菜"
+    }
+   ],
+   "同属异种": [
+    {
+     "key": "mustard-greens",
+     "name": "芥菜"
+    },
+    {
+     "key": "kale",
+     "name": "羽衣甘蓝"
+    },
+    {
+     "key": "cabbage",
+     "name": "结球甘蓝"
+    },
+    {
+     "key": "cauliflower",
+     "name": "花椰菜"
+    },
+    {
+     "key": "broccoli",
+     "name": "西兰花"
+    },
+    {
+     "key": "red-cabbage",
+     "name": "紫甘蓝"
+    },
+    {
+     "key": "kohlrabi",
+     "name": "苤蓝"
+    }
+   ],
+   "同科异属": [
+    {
+     "key": "daikon",
+     "name": "白萝卜"
+    }
+   ]
+  },
+  "planting": "选适合当地季节的不结球品种，按计划分批直播，也可先育苗再定植。",
+  "care": "齐苗后疏去拥挤苗。高温或暴雨季优先看排水、遮护和防虫网完整性。",
+  "harvest": "按小棵或成棵规格分批割收，清理黄叶并尽快预冷。",
+  "observe": "记录防虫网下的缺苗、虫孔叶比例和每批可采重量。",
+  "low_carbon": "记每批用水、可采鲜重和损耗；用分批播种对齐预计收获，记录防护材料复用。",
+  "sources": [
+   {
+    "title": "2026年夏季蔬菜生产技术指导意见",
+    "url": "https://nyj.nanyang.gov.cn/2026/07/13/1419467.html",
+    "scope": "农业农村部种植业管理司等发布的分区、分类型指导。"
+   },
+   {
+    "title": "克莱姆森大学农业推广｜中国蔬菜栽培",
+    "url": "https://hgic.clemson.edu/factsheet/chinese-vegetables/",
+    "scope": "包含叶芥菜、小白菜、冬萝卜、丝瓜、冬瓜、苦瓜、豇豆等，具体农时不跨气候区套用。"
+   }
+  ],
+  "trial": {
+   "title": "同一播期的防虫网对照",
+   "variable": "防虫网覆盖方式，登记两组遮光和通风",
+   "measure": "记录虫孔叶、商品重量及梳理网面用工。"
+  }
+ },
+ "napa-cabbage": {
+  "family": "十字花科",
+  "family_latin": "Brassicaceae",
+  "genus": "芸薹属",
+  "genus_latin": "Brassica",
+  "scientific_name": "Brassica rapa",
+  "accepted_name": "Brassica rapa",
+  "taxonomy_note": "按结球白菜品类归档，与小白菜同种。与结球甘蓝同属异种。",
+  "taxonomy_url": "https://www.gbif.org/species/7903057",
+  "taxonomy_extra": null,
+  "relations": {
+   "同种不同档案": [
+    {
+     "key": "bok-choy",
+     "name": "小白菜"
+    }
+   ],
+   "同属异种": [
+    {
+     "key": "mustard-greens",
+     "name": "芥菜"
+    },
+    {
+     "key": "kale",
+     "name": "羽衣甘蓝"
+    },
+    {
+     "key": "cabbage",
+     "name": "结球甘蓝"
+    },
+    {
+     "key": "cauliflower",
+     "name": "花椰菜"
+    },
+    {
+     "key": "broccoli",
+     "name": "西兰花"
+    },
+    {
+     "key": "red-cabbage",
+     "name": "紫甘蓝"
+    },
+    {
+     "key": "kohlrabi",
+     "name": "苤蓝"
+    }
+   ],
+   "同科异属": [
+    {
+     "key": "daikon",
+     "name": "白萝卜"
+    }
+   ]
+  },
+  "planting": "按当地茬口选择结球类型；直播定苗或育苗定植。确认前茬及根肿病史。",
+  "care": "莲座期和结球期分阶段巡田，结球期关注连续供水与内外沟排水。",
+  "harvest": "叶球达到品种和销售规格后砍收，剔除明显腐烂或受伤外叶。",
+  "observe": "记录结球率、软腐发生阶段和商品球重。",
+  "low_carbon": "记每批用水、可采鲜重和损耗；用分批播种对齐预计收获，记录防护材料复用。",
+  "sources": [
+   {
+    "title": "北京露地秋茬大白菜绿色高效生产技术指导意见",
+    "url": "https://nyncj.beijing.gov.cn/nyj/zwgk/ztgk/nyjstgqk/744065141/index.html",
+    "scope": "京郊露地秋茬，阅读播种与田间管理段落。"
+   },
+   {
+    "title": "明尼苏达大学农业推广｜菜园播种和育苗",
+    "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/planting-the-vegetable-garden",
+    "scope": "明尼苏达示例，使用作业顺序，播期需按本地天气重算。"
+   }
+  ],
+  "trial": {
+   "title": "同茬的灌溉时机比较",
+   "variable": "在满足同一基本供水条件下，选择两种合适的灌溉时机",
+   "measure": "记录墒情、结球率、软腐株数和商品球重。"
+  }
+ },
+ "spinach": {
+  "balcony_start": {
+   "today": "选好播种位置，按种子标签先播一小批并标记日期。",
+   "observe_next": "记录出苗数量和叶片状态，留意容器是否积水。"
+  },
+  "balcony_goal": "在抽薹前采下首批嫩叶，记录第一次采收日期。",
+  "family": "苋科",
+  "family_latin": "Amaranthaceae",
+  "genus": "菠菜属",
+  "genus_latin": "Spinacia",
+  "scientific_name": "Spinacia oleracea",
+  "accepted_name": "Spinacia oleracea",
+  "taxonomy_note": "菠菜属；与苋菜同科异属。空心菜属另一科。",
+  "taxonomy_url": "https://www.gbif.org/species/3083647",
+  "taxonomy_extra": null,
+  "relations": {
+   "同种不同档案": [],
+   "同属异种": [],
+   "同科异属": [
+    {
+     "key": "amaranth",
+     "name": "苋菜"
+    }
+   ]
+  },
+  "planting": "安排在相对凉爽的生长期，在疏松排水地块条播，按需要分批。",
+  "care": "出苗后疏苗，保持苗床均匀湿润，巡查叶片病斑和抽薹。",
+  "harvest": "按嫩叶或成株规格采收，抽薹前采完目标批次。",
+  "observe": "记录出苗率、开始抽薹的日期及可采叶重。",
+  "low_carbon": "记每批用水、可采鲜重和损耗；用分批播种对齐预计收获，记录防护材料复用。",
+  "sources": [
+   {
+    "title": "明尼苏达大学农业推广｜菜园播种和育苗",
+    "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/planting-the-vegetable-garden",
+    "scope": "明尼苏达示例，使用作业顺序，播期需按本地天气重算。"
+   },
+   {
+    "title": "无锡市秋冬播蔬菜生产技术指导意见",
+    "url": "https://www.wuxi.gov.cn/doc/2024/10/08/4405267.shtml",
+    "scope": "历史资料候选。含菠菜等作物，核对设施和季节。"
+   }
+  ],
+  "trial": {
+   "title": "两批分期直播",
+   "variable": "播期，保证品种、畦面和记录方法一致",
+   "measure": "记录出苗数、首次抽薹日期和嫩叶产量。"
+  }
+ },
+ "stem-lettuce-leaf": {
+  "family": "菊科",
+  "family_latin": "Asteraceae",
+  "genus": "莴苣属",
+  "genus_latin": "Lactuca",
+  "scientific_name": "Lactuca sativa",
+  "accepted_name": "Lactuca sativa",
+  "taxonomy_note": "叶用莴苣的一类，与生菜、莴笋同种；按具体育种品种记录。",
+  "taxonomy_url": "https://www.gbif.org/species/7403263",
+  "taxonomy_extra": null,
+  "relations": {
+   "同种不同档案": [
+    {
+     "key": "lettuce",
+     "name": "生菜"
+    },
+    {
+     "key": "stem-lettuce",
+     "name": "莴笋"
+    }
+   ],
+   "同属异种": [],
+   "同科异属": [
+    {
+     "key": "crown-daisy",
+     "name": "茼蒿"
+    }
+   ]
+  },
+  "planting": "用叶用莴苣品种，小批育苗。选播期时把高温育苗与低温成苗分开处理。",
+  "care": "苗床保持湿润并通风，成苗后移栽，保留生长点。",
+  "harvest": "按品种的叶片长度与嫩度分批采叶或整株收割。",
+  "observe": "记录不同播次的齐苗日期、苦味或抽薹出现时间。",
+  "low_carbon": "记每批用水、可采鲜重和损耗；用分批播种对齐预计收获，记录防护材料复用。",
+  "sources": [
+   {
+    "title": "上海市蔬菜主导品种介绍（四）",
+    "url": "https://nyncw.sh.gov.cn/nyjs/20181121/0009-107434.html",
+    "scope": "含四季油麦菜的育苗、播期和品种条件。"
+   },
+   {
+    "title": "明尼苏达大学农业推广｜菜园播种和育苗",
+    "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/planting-the-vegetable-garden",
+    "scope": "明尼苏达示例，使用作业顺序，播期需按本地天气重算。"
+   }
+  ],
+  "trial": null
+ },
+ "water-spinach": {
+  "balcony_start": {
+   "today": "选好播种或用苗的方式，准备容器并写下开始日期。",
+   "observe_next": "播种后看是否出苗，用苗则看是否开始长出新叶。"
+  },
+  "balcony_goal": "剪下一批嫩梢，观察保留的健康节位能否再次长出新梢。",
+  "family": "旋花科",
+  "family_latin": "Convolvulaceae",
+  "genus": "番薯属",
+  "genus_latin": "Ipomoea",
+  "scientific_name": "Ipomoea aquatica",
+  "accepted_name": "Ipomoea aquatica",
+  "taxonomy_note": "与红薯同属异种；和菠菜名称相近，但科、属均不同。",
+  "taxonomy_url": "https://www.gbif.org/species/2928525",
+  "taxonomy_extra": null,
+  "relations": {
+   "同种不同档案": [],
+   "同属异种": [
+    {
+     "key": "sweet-potato",
+     "name": "红薯"
+    }
+   ],
+   "同科异属": []
+  },
+  "planting": "按旱作或水作分别设计。旱作选有可靠清洁水源的暖地，播种或使用健康种苗。",
+  "care": "旱作生长过程中保持根区湿润并做好暴雨排水，巡查茎叶损伤。",
+  "harvest": "一次性采收与反复采嫩梢分开。反复采时保留基部健康节位。",
+  "observe": "记录每次采收的留节方式、再生天数、供水量和嫩梢重量。",
+  "low_carbon": "分别记录补水方法、单位商品嫩梢耗水和反复采收次数；水作和旱作单列。",
+  "sources": [
+   {
+    "title": "早春大棚空心菜播种时间和栽培技术",
+    "url": "https://nmj.xlgl.gov.cn/nmj/nmyw/syjs/205eefa636054590a76bc178e79dd569/index.html",
+    "scope": "历史设施资料，主要参考品种与分次采收。"
+   },
+   {
+    "title": "蕹菜（空心菜）栽培技术规程 DB3502/T 093-2022",
+    "url": "https://std.samr.gov.cn/db/search/stdDBDetailed?id=EEAE96019B576F68E05397BE0A0A8A69",
+    "scope": "厦门地方标准，当前引用标准索引与适用范围。"
+   }
+  ],
+  "trial": {
+   "title": "同一旱作方式的再生试采",
+   "variable": "留节策略以健康生长为前提，避免把不同水作系统混比",
+   "measure": "记录留节方式、复采日期、用水与嫩梢重量。"
+  }
+ },
+ "crown-daisy": {
+  "family": "菊科",
+  "family_latin": "Asteraceae",
+  "genus": "茼蒿属",
+  "genus_latin": "Glebionis",
+  "scientific_name": "Glebionis coronaria",
+  "accepted_name": "Glebionis coronaria",
+  "taxonomy_note": "",
+  "taxonomy_url": "https://www.gbif.org/species/7627205",
+  "taxonomy_extra": null,
+  "relations": {
+   "同种不同档案": [],
+   "同属异种": [],
+   "同科异属": [
+    {
+     "key": "lettuce",
+     "name": "生菜"
+    },
+    {
+     "key": "stem-lettuce-leaf",
+     "name": "油麦菜"
+    },
+    {
+     "key": "stem-lettuce",
+     "name": "莴笋"
+    }
+   ]
+  },
+  "planting": "选凉爽栽培窗口及大小叶类型，整细畦面后分批直播。",
+  "care": "按嫩苗采收或成株规格调整间苗，定期查看抽薹。",
+  "harvest": "抽薹前采软嫩茎叶。记录整株采和割后再收的差异。",
+  "observe": "记录各播次首采日期、嫩度与抽薹株数。",
+  "low_carbon": "记每批用水、可采鲜重和损耗；用分批播种对齐预计收获，记录防护材料复用。",
+  "sources": [
+   {
+    "title": "宝山八月蔬菜生产技术指导意见",
+    "url": "https://www.shanghai.gov.cn/nw17239/20260814/1c881f6d639240b1a3c27b89b80f975f.html",
+    "scope": "上海宝山的分批播种与品种指导。"
+   },
+   {
+    "title": "湖北省秋播蔬菜生产技术指导意见",
+    "url": "https://nyt.hubei.gov.cn/bmdt/yw/ywtz/sscbgs_9006/202108/t20210806_3682891.shtml",
+    "scope": "湖北的历史秋茬指导，含不同栽培环境和蔬菜类别。"
+   }
+  ],
+  "trial": null
+ },
+ "mustard-greens": {
+  "family": "十字花科",
+  "family_latin": "Brassicaceae",
+  "genus": "芸薹属",
+  "genus_latin": "Brassica",
+  "scientific_name": "Brassica juncea",
+  "accepted_name": "Brassica juncea",
+  "taxonomy_note": "",
+  "taxonomy_url": "https://www.gbif.org/species/3042751",
+  "taxonomy_extra": null,
+  "relations": {
+   "同种不同档案": [],
+   "同属异种": [
+    {
+     "key": "bok-choy",
+     "name": "小白菜"
+    },
+    {
+     "key": "napa-cabbage",
+     "name": "大白菜"
+    },
+    {
+     "key": "kale",
+     "name": "羽衣甘蓝"
+    },
+    {
+     "key": "cabbage",
+     "name": "结球甘蓝"
+    },
+    {
+     "key": "cauliflower",
+     "name": "花椰菜"
+    },
+    {
+     "key": "broccoli",
+     "name": "西兰花"
+    },
+    {
+     "key": "red-cabbage",
+     "name": "紫甘蓝"
+    },
+    {
+     "key": "kohlrabi",
+     "name": "苤蓝"
+    }
+   ],
+   "同科异属": [
+    {
+     "key": "daikon",
+     "name": "白萝卜"
+    }
+   ]
+  },
+  "planting": "先确认叶用芥菜品种及采收部位，凉季可直播或先育苗。",
+  "care": "按叶片目标大小疏苗，保持排水，观察十字花科常见虫伤。",
+  "harvest": "嫩叶可分次采，整株型按市场规格收割。",
+  "observe": "记录整株和逐叶采收的周期、商品叶率。",
+  "low_carbon": "记每批用水、可采鲜重和损耗；用分批播种对齐预计收获，记录防护材料复用。",
+  "sources": [
+   {
+    "title": "克莱姆森大学农业推广｜中国蔬菜栽培",
+    "url": "https://hgic.clemson.edu/factsheet/chinese-vegetables/",
+    "scope": "包含叶芥菜、小白菜、冬萝卜、丝瓜、冬瓜、苦瓜、豇豆等，具体农时不跨气候区套用。"
+   },
+   {
+    "title": "明尼苏达大学农业推广｜菜园播种和育苗",
+    "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/planting-the-vegetable-garden",
+    "scope": "明尼苏达示例，使用作业顺序，播期需按本地天气重算。"
+   }
+  ],
+  "trial": null
+ },
+ "amaranth": {
+  "family": "苋科",
+  "family_latin": "Amaranthaceae",
+  "genus": "苋属",
+  "genus_latin": "Amaranthus",
+  "scientific_name": "Amaranthus tricolor",
+  "accepted_name": "Amaranthus tricolor",
+  "taxonomy_note": "以常见的叶用苋为代表，同名商品可能为其他苋属种。",
+  "taxonomy_url": "https://www.gbif.org/species/5384397",
+  "taxonomy_extra": null,
+  "relations": {
+   "同种不同档案": [],
+   "同属异种": [],
+   "同科异属": [
+    {
+     "key": "spinach",
+     "name": "菠菜"
+    }
+   ]
+  },
+  "planting": "暖季分批直播。小粒种子需细整床、避免被大水冲移。",
+  "care": "齐苗后间苗，雨天防积水和土壤板结。",
+  "harvest": "按嫩茎叶采收，过老或明显抽薹的批次分开。",
+  "observe": "记录分播、出苗一致性和雨后缺苗。",
+  "low_carbon": "记每批用水、可采鲜重和损耗；用分批播种对齐预计收获，记录防护材料复用。",
+  "sources": [
+   {
+    "title": "芜湖地区伏缺菜生产技术指导意见",
+    "url": "https://nync.wuhu.gov.cn/ztzl/xdzy/8946828.html",
+    "scope": "高温季叶菜品种、播期和分批管理参考。"
+   },
+   {
+    "title": "克莱姆森大学农业推广｜中国蔬菜栽培",
+    "url": "https://hgic.clemson.edu/factsheet/chinese-vegetables/",
+    "scope": "包含叶芥菜、小白菜、冬萝卜、丝瓜、冬瓜、苦瓜、豇豆等，具体农时不跨气候区套用。"
+   }
+  ],
+  "trial": null
+ },
+ "celery": {
+  "family": "伞形科",
+  "family_latin": "Apiaceae",
+  "genus": "芹属",
+  "genus_latin": "Apium",
+  "scientific_name": "Apium graveolens",
+  "accepted_name": "Apium graveolens",
+  "taxonomy_note": "",
+  "taxonomy_url": "https://www.gbif.org/species/5371879",
+  "taxonomy_extra": null,
+  "relations": {
+   "同种不同档案": [],
+   "同属异种": [],
+   "同科异属": [
+    {
+     "key": "carrot",
+     "name": "胡萝卜"
+    },
+    {
+     "key": "cilantro",
+     "name": "香菜"
+    }
+   ]
+  },
+  "planting": "确定叶柄采收类型，育苗时稳定表层湿度；定植用生长整齐的壮苗。",
+  "care": "叶柄伸长时期关注土壤水分波动，通风排湿并巡查病害。",
+  "harvest": "叶柄充实、达到鲜销规格时整株采收，按品质分级。",
+  "observe": "记录空心、纤维化与浇水间隔。",
+  "low_carbon": "记每批用水、可采鲜重和损耗；用分批播种对齐预计收获，记录防护材料复用。",
+  "sources": [
+   {
+    "title": "贵州省农业科学院园艺研究所｜芹菜的实用栽培技术",
+    "url": "https://sy.nynct.guizhou.gov.cn/pxzt/202410/P020241031544638037063.pdf",
+    "scope": "涵盖播种育苗、管理与空心风险。"
+   },
+   {
+    "title": "明尼苏达大学农业推广｜菜园播种和育苗",
+    "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/planting-the-vegetable-garden",
+    "scope": "明尼苏达示例，使用作业顺序，播期需按本地天气重算。"
+   }
+  ],
+  "trial": null
+ },
+ "garlic-chives": {
+  "balcony_start": {
+   "today": "确认手上是种子还是健康分株，准备排水通畅的容器。",
+   "observe_next": "播种后看是否出苗，分株后看基部是否冒出新叶。"
+  },
+  "balcony_goal": "看到鲜嫩叶片并完成第一次割收，观察后续是否长出新叶。",
+  "family": "石蒜科",
+  "family_latin": "Amaryllidaceae",
+  "genus": "葱属",
+  "genus_latin": "Allium",
+  "scientific_name": "Allium tuberosum",
+  "accepted_name": "Allium tuberosum",
+  "taxonomy_note": "",
+  "taxonomy_url": "https://www.gbif.org/species/2856297",
+  "taxonomy_extra": null,
+  "relations": {
+   "同种不同档案": [],
+   "同属异种": [
+    {
+     "key": "welsh-onion",
+     "name": "大葱"
+    },
+    {
+     "key": "scallion",
+     "name": "小葱"
+    },
+    {
+     "key": "garlic",
+     "name": "大蒜"
+    },
+    {
+     "key": "onion",
+     "name": "洋葱"
+    }
+   ],
+   "同科异属": []
+  },
+  "planting": "选排水通畅的多年生种植区，按育苗移栽或健康分株方案建植。",
+  "care": "先养根再安排割收，采后观察再生，巡查根区和叶丛。",
+  "harvest": "叶片达到鲜嫩规格后割收，避免过勤刈割影响恢复。",
+  "observe": "记录每茬留养天数、叶重和再生速度。",
+  "low_carbon": "记每批用水、可采鲜重和损耗；用分批播种对齐预计收获，记录防护材料复用。",
+  "sources": [
+   {
+    "title": "韭菜绿色生产技术",
+    "url": "https://nyt.hubei.gov.cn/bmdt/yw/ywtz/sscbgs_9006/202106/t20210624_3611188.shtml",
+    "scope": "湖北省农业农村厅公开技术资料。"
+   },
+   {
+    "title": "湖北省秋播蔬菜生产技术指导意见",
+    "url": "https://nyt.hubei.gov.cn/bmdt/yw/ywtz/sscbgs_9006/202108/t20210806_3682891.shtml",
+    "scope": "湖北的历史秋茬指导，含不同栽培环境和蔬菜类别。"
+   }
+  ],
+  "trial": null
+ },
+ "kale": {
+  "balcony_start": {
+   "today": "选好嫩叶或成熟叶目标，确认手上的种子或种苗并记录品种。",
+   "observe_next": "播种后看出苗，移栽后留意中心是否开始长新叶。"
+  },
+  "balcony_goal": "采到第一批外层叶，并拍下保留下来的中心生长点。",
+  "family": "十字花科",
+  "family_latin": "Brassicaceae",
+  "genus": "芸薹属",
+  "genus_latin": "Brassica",
+  "scientific_name": "Brassica oleracea",
+  "accepted_name": "Brassica oleracea",
+  "taxonomy_note": "采叶栽培型，与同种的其他甘蓝商品类型按收获器官分别管理。",
+  "taxonomy_url": "https://www.gbif.org/species/3042845",
+  "taxonomy_extra": null,
+  "relations": {
+   "同种不同档案": [
+    {
+     "key": "cabbage",
+     "name": "结球甘蓝"
+    },
+    {
+     "key": "cauliflower",
+     "name": "花椰菜"
+    },
+    {
+     "key": "broccoli",
+     "name": "西兰花"
+    },
+    {
+     "key": "red-cabbage",
+     "name": "紫甘蓝"
+    },
+    {
+     "key": "kohlrabi",
+     "name": "苤蓝"
+    }
+   ],
+   "同属异种": [
+    {
+     "key": "bok-choy",
+     "name": "小白菜"
+    },
+    {
+     "key": "napa-cabbage",
+     "name": "大白菜"
+    },
+    {
+     "key": "mustard-greens",
+     "name": "芥菜"
+    }
+   ],
+   "同科异属": [
+    {
+     "key": "daikon",
+     "name": "白萝卜"
+    }
+   ]
+  },
+  "planting": "露地凉季可直播或育苗定植；选嫩叶或成熟叶的采收模式。",
+  "care": "疏苗增通风，巡查叶背虫卵与虫孔，视长势供水。",
+  "harvest": "从外侧分次采叶，保留中心生长点。",
+  "observe": "记录单株累积叶重、虫孔叶和耐冷表现。",
+  "low_carbon": "记每批用水、可采鲜重和损耗；用分批播种对齐预计收获，记录防护材料复用。",
+  "sources": [
+   {
+    "title": "明尼苏达大学农业推广｜菜园播种和育苗",
+    "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/planting-the-vegetable-garden",
+    "scope": "明尼苏达示例，使用作业顺序，播期需按本地天气重算。"
+   },
+   {
+    "title": "明尼苏达大学农业推广｜接茬与耐冷性",
+    "url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/climate-resilience-resources-for-vegetable-growers-in-minnesota",
+    "scope": "农业推广资料，按作物区分抗寒与接茬安排。"
+   }
+  ],
+  "trial": null
+ },
+ "tomato": {
+  "family": "茄科",
+  "family_latin": "Solanaceae",
+  "genus": "茄属",
+  "genus_latin": "Solanum",
+  "scientific_name": "Solanum lycopersicum",
+  "accepted_name": "Solanum lycopersicum",
+  "taxonomy_note": "含不同果型和生长型。樱桃番茄属于同一物种的小果商品类型。",
+  "taxonomy_url": "https://www.gbif.org/species/2930137",
+  "taxonomy_extra": null,
+  "relations": {
+   "同种不同档案": [
+    {
+     "key": "cherry-tomato",
+     "name": "樱桃番茄"
+    }
+   ],
+   "同属异种": [
+    {
+     "key": "eggplant",
+     "name": "茄子"
+    },
+    {
+     "key": "potato",
+     "name": "马铃薯"
+    }
+   ],
+   "同科异属": [
+    {
+     "key": "chili-pepper",
+     "name": "辣椒"
+    },
+    {
+     "key": "sweet-pepper",
+     "name": "甜椒"
+    }
+   ]
+  },
+  "planting": "先确认无限或有限生长型。霜险解除、条件允许后用健康苗定植。",
+  "care": "按品种和设施做支架与整枝；水分波动时检查裂果及脐腐。",
+  "harvest": "按运输距离与果色阶段分批采收，分开记录裂果和商品果。",
+  "observe": "记录坐果批次、裂果率、用水量和可售重量。",
+  "low_carbon": "记灌溉、供电、覆盖材料和商品果重；设施有加温时单独记录能源，随果实质量核对。",
+  "sources": [
+   {
+    "title": "塑料大棚瓜果类蔬菜开花坐果期技术指导意见",
+    "url": "https://nyncj.beijing.gov.cn/nyj/zwgk/ztgk/nyjstgqk/326134823/index.html",
+    "scope": "候选。按番茄、辣椒与黄瓜分别整理。"
+   },
+   {
+    "title": "明尼苏达大学农业推广｜菜园播种和育苗",
+    "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/planting-the-vegetable-garden",
+    "scope": "明尼苏达示例，使用作业顺序，播期需按本地天气重算。"
+   }
+  ],
+  "trial": {
+   "title": "同品种的覆盖对照",
+   "variable": "有覆盖与无覆盖，尽量维持相近根区含水水平",
+   "measure": "记灌水量、覆盖材料、裂果数和商品果重。"
+  }
+ },
+ "cherry-tomato": {
+  "balcony_start": {
+   "today": "准备小果番茄种苗和能固定的支架，记下品种和种植日期。",
+   "observe_next": "看苗是否恢复挺立、顶部是否开始长新叶。"
+  },
+  "balcony_goal": "看到第一颗果实变成该品种的成熟颜色，并采下一颗完整果实。",
+  "family": "茄科",
+  "family_latin": "Solanaceae",
+  "genus": "茄属",
+  "genus_latin": "Solanum",
+  "scientific_name": "Solanum lycopersicum",
+  "accepted_name": "Solanum lycopersicum",
+  "taxonomy_note": "以小果商品类型分类；和番茄是同一物种。",
+  "taxonomy_url": "https://www.gbif.org/species/2930137",
+  "taxonomy_extra": null,
+  "relations": {
+   "同种不同档案": [
+    {
+     "key": "tomato",
+     "name": "番茄"
+    }
+   ],
+   "同属异种": [
+    {
+     "key": "eggplant",
+     "name": "茄子"
+    },
+    {
+     "key": "potato",
+     "name": "马铃薯"
+    }
+   ],
+   "同科异属": [
+    {
+     "key": "chili-pepper",
+     "name": "辣椒"
+    },
+    {
+     "key": "sweet-pepper",
+     "name": "甜椒"
+    }
+   ]
+  },
+  "planting": "用小果番茄品种育苗，先确定单果或果串采收及支架方式。",
+  "care": "按生长型整枝与引蔓，留意成熟前水分变化。",
+  "harvest": "按目标色泽采单果或果串，采后拣出裂果。",
+  "observe": "记录整串成熟一致性、裂果率和采摘用工。",
+  "low_carbon": "记灌溉、供电、覆盖材料和商品果重；设施有加温时单独记录能源，随果实质量核对。",
+  "sources": [
+   {
+    "title": "塑料大棚瓜果类蔬菜开花坐果期技术指导意见",
+    "url": "https://nyncj.beijing.gov.cn/nyj/zwgk/ztgk/nyjstgqk/326134823/index.html",
+    "scope": "候选。按番茄、辣椒与黄瓜分别整理。"
+   },
+   {
+    "title": "明尼苏达大学农业推广｜菜园播种和育苗",
+    "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/planting-the-vegetable-garden",
+    "scope": "明尼苏达示例，使用作业顺序，播期需按本地天气重算。"
+   }
+  ],
+  "trial": null
+ },
+ "eggplant": {
+  "family": "茄科",
+  "family_latin": "Solanaceae",
+  "genus": "茄属",
+  "genus_latin": "Solanum",
+  "scientific_name": "Solanum melongena",
+  "accepted_name": "Solanum melongena",
+  "taxonomy_note": "",
+  "taxonomy_url": "https://www.gbif.org/species/2930617",
+  "taxonomy_extra": null,
+  "relations": {
+   "同种不同档案": [],
+   "同属异种": [
+    {
+     "key": "tomato",
+     "name": "番茄"
+    },
+    {
+     "key": "cherry-tomato",
+     "name": "樱桃番茄"
+    },
+    {
+     "key": "potato",
+     "name": "马铃薯"
+    }
+   ],
+   "同科异属": [
+    {
+     "key": "chili-pepper",
+     "name": "辣椒"
+    },
+    {
+     "key": "sweet-pepper",
+     "name": "甜椒"
+    }
+   ]
+  },
+  "planting": "用健壮苗在相对温暖且排水良好的条件下定植。",
+  "care": "按枝架与品种整枝、通风；保持开花结果期根区水分稳定。",
+  "harvest": "果实仍有光泽、种子未明显老化时用剪具采，避免折损枝条。",
+  "observe": "记录不同枝架上的果形、首采日期和虫伤。",
+  "low_carbon": "记灌溉、供电、覆盖材料和商品果重；设施有加温时单独记录能源，随果实质量核对。",
+  "sources": [
+   {
+    "title": "塑料大棚瓜果类蔬菜开花坐果期技术指导意见",
+    "url": "https://nyncj.beijing.gov.cn/nyj/zwgk/ztgk/nyjstgqk/326134823/index.html",
+    "scope": "候选。按番茄、辣椒与黄瓜分别整理。"
+   },
+   {
+    "title": "明尼苏达大学农业推广｜菜园播种和育苗",
+    "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/planting-the-vegetable-garden",
+    "scope": "明尼苏达示例，使用作业顺序，播期需按本地天气重算。"
+   }
+  ],
+  "trial": null
+ },
+ "chili-pepper": {
+  "balcony_start": {
+   "today": "选好想摘青果还是红果，确认手上是种子还是苗，再按完整步骤开始。",
+   "observe_next": "播种后看是否出苗，移栽后看顶部是否长新叶。"
+  },
+  "balcony_goal": "长出第一批达到预期成熟度的辣椒，记下首次采摘日期。",
+  "family": "茄科",
+  "family_latin": "Solanaceae",
+  "genus": "辣椒属",
+  "genus_latin": "Capsicum",
+  "scientific_name": "Capsicum annuum",
+  "accepted_name": "Capsicum annuum",
+  "taxonomy_note": "以常见一年生辣椒为代表；辣椒商品名也可能涵盖其他辣椒属物种，按品种包核对。",
+  "taxonomy_url": "https://www.gbif.org/species/2932944",
+  "taxonomy_extra": null,
+  "relations": {
+   "同种不同档案": [
+    {
+     "key": "sweet-pepper",
+     "name": "甜椒"
+    }
+   ],
+   "同属异种": [],
+   "同科异属": [
+    {
+     "key": "tomato",
+     "name": "番茄"
+    },
+    {
+     "key": "cherry-tomato",
+     "name": "樱桃番茄"
+    },
+    {
+     "key": "eggplant",
+     "name": "茄子"
+    },
+    {
+     "key": "potato",
+     "name": "马铃薯"
+    }
+   ]
+  },
+  "planting": "确定鲜青、转红或干制目标。先育苗，待条件温暖后定植。",
+  "care": "按枝架和设施引枝；开花期巡查落花，雨后检查排水。",
+  "harvest": "按目标成熟度分批采摘；鲜果和干制原料分批记录。",
+  "observe": "记录落花、病果及各批青果和红果重量。",
+  "low_carbon": "记灌溉、供电、覆盖材料和商品果重；设施有加温时单独记录能源，随果实质量核对。",
+  "sources": [
+   {
+    "title": "塑料大棚瓜果类蔬菜开花坐果期技术指导意见",
+    "url": "https://nyncj.beijing.gov.cn/nyj/zwgk/ztgk/nyjstgqk/326134823/index.html",
+    "scope": "候选。按番茄、辣椒与黄瓜分别整理。"
+   },
+   {
+    "title": "湖北省秋播蔬菜生产技术指导意见",
+    "url": "https://nyt.hubei.gov.cn/bmdt/yw/ywtz/sscbgs_9006/202108/t20210806_3682891.shtml",
+    "scope": "湖北的历史秋茬指导，含不同栽培环境和蔬菜类别。"
+   }
+  ],
+  "trial": {
+   "title": "两种适地支撑方式",
+   "variable": "支撑，其他地块管理一致",
+   "measure": "记录倒伏、落花、商品果量和架材用工。"
+  }
+ },
+ "sweet-pepper": {
+  "family": "茄科",
+  "family_latin": "Solanaceae",
+  "genus": "辣椒属",
+  "genus_latin": "Capsicum",
+  "scientific_name": "Capsicum annuum",
+  "accepted_name": "Capsicum annuum",
+  "taxonomy_note": "以常见甜椒为代表；与许多辣椒为同种不同栽培类型。",
+  "taxonomy_url": "https://www.gbif.org/species/2932944",
+  "taxonomy_extra": null,
+  "relations": {
+   "同种不同档案": [
+    {
+     "key": "chili-pepper",
+     "name": "辣椒"
+    }
+   ],
+   "同属异种": [],
+   "同科异属": [
+    {
+     "key": "tomato",
+     "name": "番茄"
+    },
+    {
+     "key": "cherry-tomato",
+     "name": "樱桃番茄"
+    },
+    {
+     "key": "eggplant",
+     "name": "茄子"
+    },
+    {
+     "key": "potato",
+     "name": "马铃薯"
+    }
+   ]
+  },
+  "planting": "育苗前确认采青椒或全色椒，以及设施或露地茬口。",
+  "care": "支撑负果枝，稳定供水，保留足够叶幕观察日灼。",
+  "harvest": "达到品种果形和目标显色后剪果，避免折枝。",
+  "observe": "记录着色天数、日灼率和合格果数。",
+  "low_carbon": "记灌溉、供电、覆盖材料和商品果重；设施有加温时单独记录能源，随果实质量核对。",
+  "sources": [
+   {
+    "title": "塑料大棚瓜果类蔬菜开花坐果期技术指导意见",
+    "url": "https://nyncj.beijing.gov.cn/nyj/zwgk/ztgk/nyjstgqk/326134823/index.html",
+    "scope": "候选。按番茄、辣椒与黄瓜分别整理。"
+   },
+   {
+    "title": "明尼苏达大学农业推广｜菜园播种和育苗",
+    "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/planting-the-vegetable-garden",
+    "scope": "明尼苏达示例，使用作业顺序，播期需按本地天气重算。"
+   }
+  ],
+  "trial": null
+ },
+ "cucumber": {
+  "family": "葫芦科",
+  "family_latin": "Cucurbitaceae",
+  "genus": "黄瓜属",
+  "genus_latin": "Cucumis",
+  "scientific_name": "Cucumis sativus",
+  "accepted_name": "Cucumis sativus",
+  "taxonomy_note": "",
+  "taxonomy_url": "https://www.gbif.org/species/2874569",
+  "taxonomy_extra": null,
+  "relations": {
+   "同种不同档案": [],
+   "同属异种": [],
+   "同科异属": [
+    {
+     "key": "luffa",
+     "name": "丝瓜"
+    },
+    {
+     "key": "bitter-melon",
+     "name": "苦瓜"
+    },
+    {
+     "key": "wax-gourd",
+     "name": "冬瓜"
+    },
+    {
+     "key": "pumpkin",
+     "name": "南瓜"
+    },
+    {
+     "key": "zucchini",
+     "name": "西葫芦"
+    },
+    {
+     "key": "chayote",
+     "name": "佛手瓜"
+    },
+    {
+     "key": "bottle-gourd",
+     "name": "瓠瓜"
+    }
+   ]
+  },
+  "planting": "区分露地与设施，采用适合的种苗和定植窗口。",
+  "care": "按品种搭架或吊蔓；确认设施品种是否需要授粉，保留健康功能叶。",
+  "harvest": "嫩瓜达到指定长度与条形后及时分批剪收。",
+  "observe": "记录弯瓜、落瓜、首采时间和单位商品瓜用水。",
+  "low_carbon": "记灌溉、棚架材料与复用、伤果和可售重量；开花时同时保留授粉观察。",
+  "sources": [
+   {
+    "title": "春茬设施黄瓜定植期管理技术指导意见",
+    "url": "https://nyncj.beijing.gov.cn/nyj/zwgk/ztgk/nyjstgqk/743929234/index.html",
+    "scope": "候选。区分温室、塑料大棚及冷凉区。"
+   },
+   {
+    "title": "塑料大棚瓜果类蔬菜开花坐果期技术指导意见",
+    "url": "https://nyncj.beijing.gov.cn/nyj/zwgk/ztgk/nyjstgqk/326134823/index.html",
+    "scope": "候选。按番茄、辣椒与黄瓜分别整理。"
+   }
+  ],
+  "trial": {
+   "title": "同品种同设施的用水记录",
+   "variable": "灌水安排，按适地管理保持作物正常生长",
+   "measure": "逐次记水量、首采、弯瓜和可售鲜重。"
+  }
+ },
+ "luffa": {
+  "family": "葫芦科",
+  "family_latin": "Cucurbitaceae",
+  "genus": "丝瓜属",
+  "genus_latin": "Luffa",
+  "scientific_name": "Luffa aegyptiaca",
+  "accepted_name": "Luffa aegyptiaca",
+  "taxonomy_note": "本条以普通丝瓜为代表。棱角丝瓜属于丝瓜属另一种，种源要单列。",
+  "taxonomy_url": "https://www.gbif.org/species/2874599",
+  "taxonomy_extra": null,
+  "relations": {
+   "同种不同档案": [],
+   "同属异种": [],
+   "同科异属": [
+    {
+     "key": "cucumber",
+     "name": "黄瓜"
+    },
+    {
+     "key": "bitter-melon",
+     "name": "苦瓜"
+    },
+    {
+     "key": "wax-gourd",
+     "name": "冬瓜"
+    },
+    {
+     "key": "pumpkin",
+     "name": "南瓜"
+    },
+    {
+     "key": "zucchini",
+     "name": "西葫芦"
+    },
+    {
+     "key": "chayote",
+     "name": "佛手瓜"
+    },
+    {
+     "key": "bottle-gourd",
+     "name": "瓠瓜"
+    }
+   ]
+  },
+  "planting": "选择普通丝瓜或棱角丝瓜，待温暖后直播或育苗，提前搭稳固棚架。",
+  "care": "引蔓并关注花期授粉，雨季保持根区排水和棚架通风。",
+  "harvest": "作菜用采纤维尚嫩的瓜，留种瓜另标。",
+  "observe": "记录连续采收天数、纤维变粗阶段与棚架复用。",
+  "low_carbon": "记灌溉、棚架材料与复用、伤果和可售重量；开花时同时保留授粉观察。",
+  "sources": [
+   {
+    "title": "克莱姆森大学农业推广｜中国蔬菜栽培",
+    "url": "https://hgic.clemson.edu/factsheet/chinese-vegetables/",
+    "scope": "包含叶芥菜、小白菜、冬萝卜、丝瓜、冬瓜、苦瓜、豇豆等，具体农时不跨气候区套用。"
+   },
+   {
+    "title": "2026年夏季蔬菜生产技术指导意见",
+    "url": "https://nyj.nanyang.gov.cn/2026/07/13/1419467.html",
+    "scope": "农业农村部种植业管理司等发布的分区、分类型指导。"
+   }
+  ],
+  "trial": null
+ },
+ "bitter-melon": {
+  "family": "葫芦科",
+  "family_latin": "Cucurbitaceae",
+  "genus": "苦瓜属",
+  "genus_latin": "Momordica",
+  "scientific_name": "Momordica charantia",
+  "accepted_name": "Momordica charantia",
+  "taxonomy_note": "",
+  "taxonomy_url": "https://www.gbif.org/species/2874581",
+  "taxonomy_extra": null,
+  "relations": {
+   "同种不同档案": [],
+   "同属异种": [],
+   "同科异属": [
+    {
+     "key": "cucumber",
+     "name": "黄瓜"
+    },
+    {
+     "key": "luffa",
+     "name": "丝瓜"
+    },
+    {
+     "key": "wax-gourd",
+     "name": "冬瓜"
+    },
+    {
+     "key": "pumpkin",
+     "name": "南瓜"
+    },
+    {
+     "key": "zucchini",
+     "name": "西葫芦"
+    },
+    {
+     "key": "chayote",
+     "name": "佛手瓜"
+    },
+    {
+     "key": "bottle-gourd",
+     "name": "瓠瓜"
+    }
+   ]
+  },
+  "planting": "在暖季直播或育苗定植，定植前预备可攀爬的架面。",
+  "care": "理蔓，巡查开花和授粉条件，雨季疏通排水沟。",
+  "harvest": "瓜充分增长、未转色开裂时分批收嫩果。",
+  "observe": "记录花量、坐果率和瓜转色前采收窗口。",
+  "low_carbon": "记灌溉、棚架材料与复用、伤果和可售重量；开花时同时保留授粉观察。",
+  "sources": [
+   {
+    "title": "克莱姆森大学农业推广｜中国蔬菜栽培",
+    "url": "https://hgic.clemson.edu/factsheet/chinese-vegetables/",
+    "scope": "包含叶芥菜、小白菜、冬萝卜、丝瓜、冬瓜、苦瓜、豇豆等，具体农时不跨气候区套用。"
+   },
+   {
+    "title": "2026年夏季蔬菜生产技术指导意见",
+    "url": "https://nyj.nanyang.gov.cn/2026/07/13/1419467.html",
+    "scope": "农业农村部种植业管理司等发布的分区、分类型指导。"
+   }
+  ],
+  "trial": null
+ },
+ "wax-gourd": {
+  "family": "葫芦科",
+  "family_latin": "Cucurbitaceae",
+  "genus": "冬瓜属",
+  "genus_latin": "Benincasa",
+  "scientific_name": "Benincasa hispida",
+  "accepted_name": "Benincasa hispida",
+  "taxonomy_note": "",
+  "taxonomy_url": "https://www.gbif.org/species/2874524",
+  "taxonomy_extra": null,
+  "relations": {
+   "同种不同档案": [],
+   "同属异种": [],
+   "同科异属": [
+    {
+     "key": "cucumber",
+     "name": "黄瓜"
+    },
+    {
+     "key": "luffa",
+     "name": "丝瓜"
+    },
+    {
+     "key": "bitter-melon",
+     "name": "苦瓜"
+    },
+    {
+     "key": "pumpkin",
+     "name": "南瓜"
+    },
+    {
+     "key": "zucchini",
+     "name": "西葫芦"
+    },
+    {
+     "key": "chayote",
+     "name": "佛手瓜"
+    },
+    {
+     "key": "bottle-gourd",
+     "name": "瓠瓜"
+    }
+   ]
+  },
+  "planting": "选择预期瓜重和成熟类型，暖季下种；按果实重量决定爬地或承重架。",
+  "care": "管理引蔓、授粉和果位。架栽大果时做好承托。",
+  "harvest": "鲜嫩利用与老熟贮运分别确定采收判断，保护果面。",
+  "observe": "记录架材投入、坐果和损伤果。",
+  "low_carbon": "记灌溉、棚架材料与复用、伤果和可售重量；开花时同时保留授粉观察。",
+  "sources": [
+   {
+    "title": "克莱姆森大学农业推广｜中国蔬菜栽培",
+    "url": "https://hgic.clemson.edu/factsheet/chinese-vegetables/",
+    "scope": "包含叶芥菜、小白菜、冬萝卜、丝瓜、冬瓜、苦瓜、豇豆等，具体农时不跨气候区套用。"
+   },
+   {
+    "title": "2026年夏季蔬菜生产技术指导意见",
+    "url": "https://nyj.nanyang.gov.cn/2026/07/13/1419467.html",
+    "scope": "农业农村部种植业管理司等发布的分区、分类型指导。"
+   }
+  ],
+  "trial": null
+ },
+ "pumpkin": {
+  "family": "葫芦科",
+  "family_latin": "Cucurbitaceae",
+  "genus": "南瓜属",
+  "genus_latin": "Cucurbita",
+  "scientific_name": "Cucurbita moschata",
+  "accepted_name": "Cucurbita moschata",
+  "taxonomy_note": "南瓜为多物种商品名，本条以中国常见的南瓜 Cucurbita moschata 为代表，其他南瓜属种另核种源。",
+  "taxonomy_url": "https://www.gbif.org/species/7393329",
+  "taxonomy_extra": null,
+  "relations": {
+   "同种不同档案": [],
+   "同属异种": [
+    {
+     "key": "zucchini",
+     "name": "西葫芦"
+    }
+   ],
+   "同科异属": [
+    {
+     "key": "cucumber",
+     "name": "黄瓜"
+    },
+    {
+     "key": "luffa",
+     "name": "丝瓜"
+    },
+    {
+     "key": "bitter-melon",
+     "name": "苦瓜"
+    },
+    {
+     "key": "wax-gourd",
+     "name": "冬瓜"
+    },
+    {
+     "key": "chayote",
+     "name": "佛手瓜"
+    },
+    {
+     "key": "bottle-gourd",
+     "name": "瓠瓜"
+    }
+   ]
+  },
+  "planting": "先确认南瓜种与品种及嫩食或老熟用途，霜险消退后播种或定植。",
+  "care": "预留蔓伸展空间、观察花期传粉，在膨果期查看水分。",
+  "harvest": "老熟型查看果皮硬度与果梗，带梗采收并减少碰撞。",
+  "observe": "记录果皮成熟、储藏损耗及每畦可售瓜重。",
+  "low_carbon": "记灌溉、棚架材料与复用、伤果和可售重量；开花时同时保留授粉观察。",
+  "sources": [
+   {
+    "title": "明尼苏达大学农业推广｜南瓜与冬南瓜",
+    "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/pumpkins-and-winter-squash",
+    "scope": "南瓜的播种、授粉与成熟判断。"
+   },
+   {
+    "title": "明尼苏达大学农业推广｜菜园播种和育苗",
+    "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/planting-the-vegetable-garden",
+    "scope": "明尼苏达示例，使用作业顺序，播期需按本地天气重算。"
+   }
+  ],
+  "trial": null
+ },
+ "zucchini": {
+  "family": "葫芦科",
+  "family_latin": "Cucurbitaceae",
+  "genus": "南瓜属",
+  "genus_latin": "Cucurbita",
+  "scientific_name": "Cucurbita pepo",
+  "accepted_name": "Cucurbita pepo",
+  "taxonomy_note": "",
+  "taxonomy_url": "https://www.gbif.org/species/2874508",
+  "taxonomy_extra": null,
+  "relations": {
+   "同种不同档案": [],
+   "同属异种": [
+    {
+     "key": "pumpkin",
+     "name": "南瓜"
+    }
+   ],
+   "同科异属": [
+    {
+     "key": "cucumber",
+     "name": "黄瓜"
+    },
+    {
+     "key": "luffa",
+     "name": "丝瓜"
+    },
+    {
+     "key": "bitter-melon",
+     "name": "苦瓜"
+    },
+    {
+     "key": "wax-gourd",
+     "name": "冬瓜"
+    },
+    {
+     "key": "chayote",
+     "name": "佛手瓜"
+    },
+    {
+     "key": "bottle-gourd",
+     "name": "瓠瓜"
+    }
+   ]
+  },
+  "planting": "暖季种在排水、透光的地块，可直播或移栽。",
+  "care": "观察雌花和幼果增长，开花期关注传粉并维持水分。",
+  "harvest": "嫩瓜达到用途大小尽快采，避免拖到果皮和种子变硬。",
+  "observe": "记录采收间隔、畸形瓜和过大瓜数量。",
+  "low_carbon": "记灌溉、棚架材料与复用、伤果和可售重量；开花时同时保留授粉观察。",
+  "sources": [
+   {
+    "title": "明尼苏达大学农业推广｜夏南瓜与西葫芦",
+    "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-summer-squash-and-zucchini",
+    "scope": "嫩瓜采收与田间管理。"
+   },
+   {
+    "title": "明尼苏达大学农业推广｜菜园播种和育苗",
+    "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/planting-the-vegetable-garden",
+    "scope": "明尼苏达示例，使用作业顺序，播期需按本地天气重算。"
+   }
+  ],
+  "trial": null
+ },
+ "chayote": {
+  "family": "葫芦科",
+  "family_latin": "Cucurbitaceae",
+  "genus": "佛手瓜属",
+  "genus_latin": "Sechium",
+  "scientific_name": "Sechium edule",
+  "accepted_name": "Sechium edule",
+  "taxonomy_note": "保留农业资料常用名称 Sechium edule。Kew 分类采用 Sicyos edulis。",
+  "taxonomy_url": "https://www.gbif.org/species/2874612",
+  "taxonomy_extra": {
+   "title": "Kew 的佛手瓜分类名称",
+   "url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A293884-1"
+  },
+  "relations": {
+   "同种不同档案": [],
+   "同属异种": [],
+   "同科异属": [
+    {
+     "key": "cucumber",
+     "name": "黄瓜"
+    },
+    {
+     "key": "luffa",
+     "name": "丝瓜"
+    },
+    {
+     "key": "bitter-melon",
+     "name": "苦瓜"
+    },
+    {
+     "key": "wax-gourd",
+     "name": "冬瓜"
+    },
+    {
+     "key": "pumpkin",
+     "name": "南瓜"
+    },
+    {
+     "key": "zucchini",
+     "name": "西葫芦"
+    },
+    {
+     "key": "bottle-gourd",
+     "name": "瓠瓜"
+    }
+   ]
+  },
+  "planting": "霜冻风险解除后，用健康发芽的整果作种，避免深埋造成腐烂。",
+  "care": "搭能承受旺盛长蔓和果重的棚架。观察不同季节开花及传粉。",
+  "harvest": "果实尚嫩、未萌动且无伤时采收。",
+  "observe": "记录霜冻影响、现蕾时间和多年架材用量。",
+  "low_carbon": "记灌溉、棚架材料与复用、伤果和可售重量；开花时同时保留授粉观察。",
+  "sources": [
+   {
+    "title": "佛罗里达大学 IFAS 农业推广｜佛手瓜",
+    "url": "https://ask.ifas.ufl.edu/publication/HS1454",
+    "scope": "整果繁殖、搭架和传粉，适期受地域影响。"
+   }
+  ],
+  "trial": null
+ },
+ "bottle-gourd": {
+  "family": "葫芦科",
+  "family_latin": "Cucurbitaceae",
+  "genus": "葫芦属",
+  "genus_latin": "Lagenaria",
+  "scientific_name": "Lagenaria siceraria",
+  "accepted_name": "Lagenaria siceraria",
+  "taxonomy_note": "",
+  "taxonomy_url": "https://www.gbif.org/species/2874672",
+  "taxonomy_extra": null,
+  "relations": {
+   "同种不同档案": [],
+   "同属异种": [],
+   "同科异属": [
+    {
+     "key": "cucumber",
+     "name": "黄瓜"
+    },
+    {
+     "key": "luffa",
+     "name": "丝瓜"
+    },
+    {
+     "key": "bitter-melon",
+     "name": "苦瓜"
+    },
+    {
+     "key": "wax-gourd",
+     "name": "冬瓜"
+    },
+    {
+     "key": "pumpkin",
+     "name": "南瓜"
+    },
+    {
+     "key": "zucchini",
+     "name": "西葫芦"
+    },
+    {
+     "key": "chayote",
+     "name": "佛手瓜"
+    }
+   ]
+  },
+  "planting": "选明确的食用型品种，暖季育苗或直播，结合栽培方式立架。",
+  "care": "引蔓、观察花期授粉，在结瓜期检查果实牵挂和排水。",
+  "harvest": "嫩果及时采，用剪具避免损伤瓜蔓；发苦的瓜不要食用。",
+  "observe": "记录坐果、嫩瓜采收期和架面利用。",
+  "low_carbon": "记灌溉、棚架材料与复用、伤果和可售重量；开花时同时保留授粉观察。",
+  "sources": [
+   {
+    "title": "瓠瓜立架式栽培技术资料",
+    "url": "https://www.cncn.gov.cn/module/download/downfile.jsp?classid=0&filename=78cac3a5aeb64278a81387665e50b60d.pdf",
+    "scope": "查看搭架绑蔓、授粉和采收段。"
+   },
+   {
+    "title": "武汉经开区｜苦味葫芦瓜食品安全提示",
+    "url": "https://www.whkfq.gov.cn/xxgk/fdzdgk/shgysy/ggws/ztggwszs/202609/t20260923_2852999.html",
+    "scope": "用于苦味瓠瓜的食用风险判断。"
+   }
+  ],
+  "trial": null
+ },
+ "daikon": {
+  "family": "十字花科",
+  "family_latin": "Brassicaceae",
+  "genus": "萝卜属",
+  "genus_latin": "Raphanus",
+  "scientific_name": "Raphanus sativus",
+  "accepted_name": "Raphanus sativus",
+  "taxonomy_note": "白萝卜是按外观和用途划分的栽培品类，与白菜和甘蓝同科异属。",
+  "taxonomy_url": "https://www.gbif.org/species/7678610",
+  "taxonomy_extra": null,
+  "relations": {
+   "同种不同档案": [],
+   "同属异种": [],
+   "同科异属": [
+    {
+     "key": "bok-choy",
+     "name": "小白菜"
+    },
+    {
+     "key": "napa-cabbage",
+     "name": "大白菜"
+    },
+    {
+     "key": "mustard-greens",
+     "name": "芥菜"
+    },
+    {
+     "key": "kale",
+     "name": "羽衣甘蓝"
+    },
+    {
+     "key": "cabbage",
+     "name": "结球甘蓝"
+    },
+    {
+     "key": "cauliflower",
+     "name": "花椰菜"
+    },
+    {
+     "key": "broccoli",
+     "name": "西兰花"
+    },
+    {
+     "key": "red-cabbage",
+     "name": "紫甘蓝"
+    },
+    {
+     "key": "kohlrabi",
+     "name": "苤蓝"
+    }
+   ]
+  },
+  "planting": "按粗长或短根类型选土层，疏松细整后直接播种。",
+  "care": "按目标根形间苗，稳定水分并留意露肩、裂根和抽薹。",
+  "harvest": "肉质根达到目标大小后松土拔收，轻放避免折伤。",
+  "observe": "记录叉根、裂根及播种批次与根重。",
+  "low_carbon": "记整地和采收用工或燃油、商品重量与破损；水作另记水源、补水和排水。",
+  "sources": [
+   {
+    "title": "克莱姆森大学农业推广｜中国蔬菜栽培",
+    "url": "https://hgic.clemson.edu/factsheet/chinese-vegetables/",
+    "scope": "包含叶芥菜、小白菜、冬萝卜、丝瓜、冬瓜、苦瓜、豇豆等，具体农时不跨气候区套用。"
+   },
+   {
+    "title": "宝山八月蔬菜生产技术指导意见",
+    "url": "https://www.shanghai.gov.cn/nw17239/20260814/1c881f6d639240b1a3c27b89b80f975f.html",
+    "scope": "上海宝山的分批播种与品种指导。"
+   }
+  ],
+  "trial": {
+   "title": "同品种下比较畦面整地",
+   "variable": "表层整地颗粒和疏松程度，维持相同种植密度",
+   "measure": "记录叉根、裂根和商品根重。"
+  }
+ },
+ "carrot": {
+  "family": "伞形科",
+  "family_latin": "Apiaceae",
+  "genus": "胡萝卜属",
+  "genus_latin": "Daucus",
+  "scientific_name": "Daucus carota",
+  "accepted_name": "Daucus carota",
+  "taxonomy_note": "",
+  "taxonomy_url": "https://www.gbif.org/species/3034742",
+  "taxonomy_extra": null,
+  "relations": {
+   "同种不同档案": [],
+   "同属异种": [],
+   "同科异属": [
+    {
+     "key": "celery",
+     "name": "芹菜"
+    },
+    {
+     "key": "cilantro",
+     "name": "香菜"
+    }
+   ]
+  },
+  "planting": "在无粗硬土块的疏松土中直播，浅层保持均匀湿润。",
+  "care": "出苗后及时疏苗和控制杂草，避免粗暴操作伤根。",
+  "harvest": "根径达到目标规格时松土采挖，剔除损伤根。",
+  "observe": "记录齐苗时间、叉根比例和土壤状况。",
+  "low_carbon": "记整地和采收用工或燃油、商品重量与破损；水作另记水源、补水和排水。",
+  "sources": [
+   {
+    "title": "明尼苏达大学农业推广｜胡萝卜与欧洲防风",
+    "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-carrots-and-parsnips",
+    "scope": "播种、间苗、根系发育与采收。"
+   },
+   {
+    "title": "明尼苏达大学农业推广｜菜园播种和育苗",
+    "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/planting-the-vegetable-garden",
+    "scope": "明尼苏达示例，使用作业顺序，播期需按本地天气重算。"
+   }
+  ],
+  "trial": null
+ },
+ "potato": {
+  "family": "茄科",
+  "family_latin": "Solanaceae",
+  "genus": "茄属",
+  "genus_latin": "Solanum",
+  "scientific_name": "Solanum tuberosum",
+  "accepted_name": "Solanum tuberosum",
+  "taxonomy_note": "",
+  "taxonomy_url": "https://www.gbif.org/species/2930262",
+  "taxonomy_extra": null,
+  "relations": {
+   "同种不同档案": [],
+   "同属异种": [
+    {
+     "key": "tomato",
+     "name": "番茄"
+    },
+    {
+     "key": "cherry-tomato",
+     "name": "樱桃番茄"
+    },
+    {
+     "key": "eggplant",
+     "name": "茄子"
+    }
+   ],
+   "同科异属": [
+    {
+     "key": "chili-pepper",
+     "name": "辣椒"
+    },
+    {
+     "key": "sweet-pepper",
+     "name": "甜椒"
+    }
+   ]
+  },
+  "planting": "选来源可追溯的健康种薯，土壤适宜后栽植并预留培土空间。",
+  "care": "出苗后按长势培土，覆盖膨大的块茎以减少见光变绿。",
+  "harvest": "新薯和成熟贮藏薯分开采，贮藏型待表皮较稳固后挖收。",
+  "observe": "记录培土次数、绿薯比例与采后破损。",
+  "low_carbon": "记整地和采收用工或燃油、商品重量与破损；水作另记水源、补水和排水。",
+  "sources": [
+   {
+    "title": "明尼苏达大学农业推广｜马铃薯",
+    "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-potatoes",
+    "scope": "种薯、培土及不同采收用途。"
+   },
+   {
+    "title": "明尼苏达大学农业推广｜菜园播种和育苗",
+    "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/planting-the-vegetable-garden",
+    "scope": "明尼苏达示例，使用作业顺序，播期需按本地天气重算。"
+   }
+  ],
+  "trial": null
+ },
+ "sweet-potato": {
+  "family": "旋花科",
+  "family_latin": "Convolvulaceae",
+  "genus": "番薯属",
+  "genus_latin": "Ipomoea",
+  "scientific_name": "Ipomoea batatas",
+  "accepted_name": "Ipomoea batatas",
+  "taxonomy_note": "",
+  "taxonomy_url": "https://www.gbif.org/species/2928551",
+  "taxonomy_extra": null,
+  "relations": {
+   "同种不同档案": [],
+   "同属异种": [
+    {
+     "key": "water-spinach",
+     "name": "空心菜"
+    }
+   ],
+   "同科异属": []
+  },
+  "planting": "用健康薯苗或蔓段，在温暖稳定的土壤中栽插。",
+  "care": "排水地块起垄，成活期巡查缺株，生长期避免长期积水。",
+  "harvest": "霜冻前按用途和块根大小采挖，减少表皮擦伤。",
+  "observe": "记录成活率、采挖伤与可售块根重。",
+  "low_carbon": "记整地和采收用工或燃油、商品重量与破损；水作另记水源、补水和排水。",
+  "sources": [
+   {
+    "title": "夏威夷大学农业推广｜蔬菜种植表",
+    "url": "https://gms.ctahr.hawaii.edu/gs/handler/getmedia.ashx?dt=3&g=12&moid=3228",
+    "scope": "用于对照种姜、芋头和甘薯的栽培材料；热带播期不用于中国各地。"
+   },
+   {
+    "title": "明尼苏达大学农业推广｜菜园播种和育苗",
+    "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/planting-the-vegetable-garden",
+    "scope": "明尼苏达示例，使用作业顺序，播期需按本地天气重算。"
+   }
+  ],
+  "trial": null
+ },
+ "taro": {
+  "family": "天南星科",
+  "family_latin": "Araceae",
+  "genus": "芋属",
+  "genus_latin": "Colocasia",
+  "scientific_name": "Colocasia esculenta",
+  "accepted_name": "Colocasia esculenta",
+  "taxonomy_note": "",
+  "taxonomy_url": "https://www.gbif.org/species/5330776",
+  "taxonomy_extra": null,
+  "relations": {
+   "同种不同档案": [],
+   "同属异种": [],
+   "同科异属": []
+  },
+  "planting": "先确定旱芋或水芋品种和地块条件，用健康种芋或适用种苗。",
+  "care": "旱芋防积水；水芋按种植系统管水。随株势查看杂草和球茎生长。",
+  "harvest": "成熟后按主芋或子芋的商品规格采挖，避免砍伤球茎。",
+  "observe": "记录旱栽或水栽、灌溉量与大小芋分级。",
+  "low_carbon": "记整地和采收用工或燃油、商品重量与破损；水作另记水源、补水和排水。",
+  "sources": [
+   {
+    "title": "夏威夷大学农业推广｜蔬菜种植表",
+    "url": "https://gms.ctahr.hawaii.edu/gs/handler/getmedia.ashx?dt=3&g=12&moid=3228",
+    "scope": "用于对照种姜、芋头和甘薯的栽培材料；热带播期不用于中国各地。"
+   },
+   {
+    "title": "湖北水生蔬菜低温生产指导",
+    "url": "https://nyt.hubei.gov.cn/bmdt/yw/ywtz/sscbgs_9006/202402/t20240201_5072313.shtml",
+    "scope": "芋头排水和莲藕冬季管水参考。"
+   }
+  ],
+  "trial": null
+ },
+ "chinese-yam": {
+  "family": "薯蓣科",
+  "family_latin": "Dioscoreaceae",
+  "genus": "薯蓣属",
+  "genus_latin": "Dioscorea",
+  "scientific_name": "Dioscorea polystachya",
+  "accepted_name": "Dioscorea polystachya",
+  "taxonomy_note": "以常见中国山药为代表；地方名包含不同薯蓣属物种时另行核对。",
+  "taxonomy_url": "https://www.gbif.org/species/2754732",
+  "taxonomy_extra": null,
+  "relations": {
+   "同种不同档案": [],
+   "同属异种": [],
+   "同科异属": []
+  },
+  "planting": "准备健康种薯段或种苗，按土层深度和品种选沟栽、定向栽或起垄。",
+  "care": "提前安排排灌；蔓生品种引蔓，块茎膨大期间观察墒情。",
+  "harvest": "成熟后沿块茎方向松土挖收，避免折断。",
+  "observe": "记录土层阻力、块茎直度、损伤率和人工。",
+  "low_carbon": "记整地和采收用工或燃油、商品重量与破损；水作另记水源、补水和排水。",
+  "sources": [
+   {
+    "title": "2026年全国山药生产技术指导意见",
+    "url": "https://nync.yn.gov.cn/html/2026/sannongkepu_0320/1425116.html",
+    "scope": "全国农技推广服务中心及农业农村部薯类专家指导组，按南北产区阅读。"
+   }
+  ],
+  "trial": null
+ },
+ "ginger": {
+  "family": "姜科",
+  "family_latin": "Zingiberaceae",
+  "genus": "姜属",
+  "genus_latin": "Zingiber",
+  "scientific_name": "Zingiber officinale",
+  "accepted_name": "Zingiber officinale",
+  "taxonomy_note": "",
+  "taxonomy_url": "https://www.gbif.org/species/2757280",
+  "taxonomy_extra": null,
+  "relations": {
+   "同种不同档案": [],
+   "同属异种": [],
+   "同科异属": []
+  },
+  "planting": "选健康种姜，结合方式催芽后栽入疏松且易排水的畦。",
+  "care": "注意萌芽后的排水、除草及逐步培土，巡查根茎异常。",
+  "harvest": "嫩姜与老姜分开安排采期；挖收时避免折断和碰伤。",
+  "observe": "记录种姜批次、缺株、田间积水和商品姜重量。",
+  "low_carbon": "记整地和采收用工或燃油、商品重量与破损；水作另记水源、补水和排水。",
+  "sources": [
+   {
+    "title": "湖南省农业农村厅｜生姜绿色高效生产技术",
+    "url": "https://agri.hunan.gov.cn/agri/xxgk/yjgl/202511/t20251105_33842691.html",
+    "scope": "种姜、田间水肥排水和采收。"
+   },
+   {
+    "title": "夏威夷大学农业推广｜蔬菜种植表",
+    "url": "https://gms.ctahr.hawaii.edu/gs/handler/getmedia.ashx?dt=3&g=12&moid=3228",
+    "scope": "用于对照种姜、芋头和甘薯的栽培材料；热带播期不用于中国各地。"
+   }
+  ],
+  "trial": null
+ },
+ "stem-lettuce": {
+  "family": "菊科",
+  "family_latin": "Asteraceae",
+  "genus": "莴苣属",
+  "genus_latin": "Lactuca",
+  "scientific_name": "Lactuca sativa",
+  "accepted_name": "Lactuca sativa",
+  "taxonomy_note": "茎用莴苣，与油麦菜、生菜同种，本档案以膨大的肉质茎为收获物。",
+  "taxonomy_url": "https://www.gbif.org/species/7403263",
+  "taxonomy_extra": null,
+  "relations": {
+   "同种不同档案": [
+    {
+     "key": "lettuce",
+     "name": "生菜"
+    },
+    {
+     "key": "stem-lettuce-leaf",
+     "name": "油麦菜"
+    }
+   ],
+   "同属异种": [],
+   "同科异属": [
+    {
+     "key": "crown-daisy",
+     "name": "茼蒿"
+    }
+   ]
+  },
+  "planting": "先明确茎用莴苣的品种和播期，育成壮苗后定植。",
+  "care": "关注茎部膨大、抽薹与排水情况，避免植株过密。",
+  "harvest": "肉质茎达到品种适宜粗度、花茎明显伸长前采收。",
+  "observe": "记录茎粗、空心、抽薹和合格茎重。",
+  "low_carbon": "记整地和采收用工或燃油、商品重量与破损；水作另记水源、补水和排水。",
+  "sources": [
+   {
+    "title": "上海市农业农村委员会｜莴笋栽培技术",
+    "url": "https://nyncw.sh.gov.cn/bwbdzzl/20190214/0009-114352.html",
+    "scope": "以茎用莴苣为对象。"
+   },
+   {
+    "title": "无锡市秋冬播蔬菜生产技术指导意见",
+    "url": "https://www.wuxi.gov.cn/doc/2024/10/08/4405267.shtml",
+    "scope": "历史资料候选。含菠菜等作物，核对设施和季节。"
+   }
+  ],
+  "trial": null
+ },
+ "lotus-root": {
+  "family": "莲科",
+  "family_latin": "Nelumbonaceae",
+  "genus": "莲属",
+  "genus_latin": "Nelumbo",
+  "scientific_name": "Nelumbo nucifera",
+  "accepted_name": "Nelumbo nucifera",
+  "taxonomy_note": "",
+  "taxonomy_url": "https://www.gbif.org/species/2882449",
+  "taxonomy_extra": null,
+  "relations": {
+   "同种不同档案": [],
+   "同属异种": [],
+   "同科异属": []
+  },
+  "planting": "选适合藕用的健康种藕，确认水源、藕田保水与排灌条件后定植。",
+  "care": "按萌芽、立叶和结藕阶段观察水位，连续降雨时检查溢流。",
+  "harvest": "按嫩藕或成熟藕目标分时段采挖，保护膨大节间和表皮。",
+  "observe": "记录地块水位、补水量、折损和采挖用工。",
+  "low_carbon": "逐次登记补排水和泵电，同时记录水管理方式与收获折损。旱地类记录与藕田分开核算。",
+  "sources": [
+   {
+    "title": "农业农村部｜莲藕全程质量安全风险管控指南",
+    "url": "https://jgs.moa.gov.cn/fxpg/202204/t20220427_6397899.htm",
+    "scope": "基地、水源、种藕和采收等全程管理。"
+   },
+   {
+    "title": "湖北省农业农村厅｜水生蔬菜管理技术要点（莲）",
+    "url": "https://nyt.hubei.gov.cn/bmdt/yw/ywtz/sscbgs_9006/202003/t20200304_2172379.shtml",
+    "scope": "区分藕莲、子莲与藕带莲的栽培利用方式。"
+   }
+  ],
+  "trial": null
+ },
+ "green-bean": {
+  "family": "豆科",
+  "family_latin": "Fabaceae",
+  "genus": "菜豆属",
+  "genus_latin": "Phaseolus",
+  "scientific_name": "Phaseolus vulgaris",
+  "accepted_name": "Phaseolus vulgaris",
+  "taxonomy_note": "",
+  "taxonomy_url": "https://www.gbif.org/species/5350452",
+  "taxonomy_extra": null,
+  "relations": {
+   "同种不同档案": [],
+   "同属异种": [],
+   "同科异属": [
+    {
+     "key": "yardlong-bean",
+     "name": "豇豆"
+    },
+    {
+     "key": "pea",
+     "name": "豌豆"
+    },
+    {
+     "key": "fava-bean",
+     "name": "蚕豆"
+    },
+    {
+     "key": "edamame",
+     "name": "毛豆"
+    },
+    {
+     "key": "hyacinth-bean",
+     "name": "扁豆"
+    }
+   ]
+  },
+  "planting": "区分矮生和蔓生，暖季直接播种。蔓生种预备搭架。",
+  "care": "引蔓，保持开花结荚期水分，巡查病株和落花。",
+  "harvest": "荚仍脆嫩、种粒未明显鼓起时连批采摘。",
+  "observe": "记录豆荚纤维化时间、商品荚量与倒架。",
+  "low_carbon": "记架材复用、根瘤与残体去向；后茬肥料按土壤及实际投入另记，避免预先计入减排。",
+  "sources": [
+   {
+    "title": "明尼苏达大学农业推广｜菜豆",
+    "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-beans",
+    "scope": "矮生和蔓生豆类，嫩荚采收。"
+   },
+   {
+    "title": "湖北省秋播蔬菜生产技术指导意见",
+    "url": "https://nyt.hubei.gov.cn/bmdt/yw/ywtz/sscbgs_9006/202108/t20210806_3682891.shtml",
+    "scope": "湖北的历史秋茬指导，含不同栽培环境和蔬菜类别。"
+   }
+  ],
+  "trial": {
+   "title": "同一蔓生品种的两种在地架材",
+   "variable": "早期架材和绑扎，只比较有足够承重能力的架",
+   "measure": "记录倒架、架材复用次数和可售嫩荚重量。"
+  }
+ },
+ "yardlong-bean": {
+  "family": "豆科",
+  "family_latin": "Fabaceae",
+  "genus": "豇豆属",
+  "genus_latin": "Vigna",
+  "scientific_name": "Vigna unguiculata",
+  "accepted_name": "Vigna unguiculata",
+  "taxonomy_note": "",
+  "taxonomy_url": "https://www.gbif.org/species/2982583",
+  "taxonomy_extra": null,
+  "relations": {
+   "同种不同档案": [],
+   "同属异种": [],
+   "同科异属": [
+    {
+     "key": "green-bean",
+     "name": "四季豆"
+    },
+    {
+     "key": "pea",
+     "name": "豌豆"
+    },
+    {
+     "key": "fava-bean",
+     "name": "蚕豆"
+    },
+    {
+     "key": "edamame",
+     "name": "毛豆"
+    },
+    {
+     "key": "hyacinth-bean",
+     "name": "扁豆"
+    }
+   ]
+  },
+  "planting": "选暖季、排水好的地块，按蔓生习性准备架材后直播。",
+  "care": "引蔓、疏通排水，花荚阶段定期巡田。",
+  "harvest": "在长荚仍嫩、种粒尚未明显膨大时采，记录不同批次荚长。",
+  "observe": "记录架材复用、首采日期与每日商品荚重。",
+  "low_carbon": "记架材复用、根瘤与残体去向；后茬肥料按土壤及实际投入另记，避免预先计入减排。",
+  "sources": [
+   {
+    "title": "克莱姆森大学农业推广｜中国蔬菜栽培",
+    "url": "https://hgic.clemson.edu/factsheet/chinese-vegetables/",
+    "scope": "包含叶芥菜、小白菜、冬萝卜、丝瓜、冬瓜、苦瓜、豇豆等，具体农时不跨气候区套用。"
+   },
+   {
+    "title": "2026年夏季蔬菜生产技术指导意见",
+    "url": "https://nyj.nanyang.gov.cn/2026/07/13/1419467.html",
+    "scope": "农业农村部种植业管理司等发布的分区、分类型指导。"
+   }
+  ],
+  "trial": null
+ },
+ "pea": {
+  "family": "豆科",
+  "family_latin": "Fabaceae",
+  "genus": "山黧豆属",
+  "genus_latin": "Lathyrus",
+  "scientific_name": "Pisum sativum",
+  "accepted_name": "Lathyrus oleraceus",
+  "taxonomy_note": "保留农业资料广用的 Pisum sativum。GBIF 与 Kew 在当前分类采用 Lathyrus oleraceus。",
+  "taxonomy_url": "https://www.gbif.org/species/5347845",
+  "taxonomy_extra": {
+   "title": "Kew 的豌豆分类名称",
+   "url": "https://powo.science.kew.org/taxon/60454055-2"
+  },
+  "relations": {
+   "同种不同档案": [],
+   "同属异种": [],
+   "同科异属": [
+    {
+     "key": "green-bean",
+     "name": "四季豆"
+    },
+    {
+     "key": "yardlong-bean",
+     "name": "豇豆"
+    },
+    {
+     "key": "fava-bean",
+     "name": "蚕豆"
+    },
+    {
+     "key": "edamame",
+     "name": "毛豆"
+    },
+    {
+     "key": "hyacinth-bean",
+     "name": "扁豆"
+    }
+   ]
+  },
+  "planting": "选食荚或食粒类型；凉季直播，蔓生种及早搭网。",
+  "care": "苗期保护芽苗，开花后观察水分和支架受力。",
+  "harvest": "嫩荚型在荚皮嫩时采，鲜粒型等豆粒充实后采。",
+  "observe": "记录花期高温、结荚期长短与可采荚重。",
+  "low_carbon": "记架材复用、根瘤与残体去向；后茬肥料按土壤及实际投入另记，避免预先计入减排。",
+  "sources": [
+   {
+    "title": "明尼苏达大学农业推广｜豌豆",
+    "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-peas",
+    "scope": "区分嫩荚和鲜粒采收。"
+   },
+   {
+    "title": "明尼苏达大学农业推广｜菜园播种和育苗",
+    "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/planting-the-vegetable-garden",
+    "scope": "明尼苏达示例，使用作业顺序，播期需按本地天气重算。"
+   }
+  ],
+  "trial": null
+ },
+ "fava-bean": {
+  "family": "豆科",
+  "family_latin": "Fabaceae",
+  "genus": "野豌豆属",
+  "genus_latin": "Vicia",
+  "scientific_name": "Vicia faba",
+  "accepted_name": "Vicia faba",
+  "taxonomy_note": "",
+  "taxonomy_url": "https://www.gbif.org/species/2974832",
+  "taxonomy_extra": null,
+  "relations": {
+   "同种不同档案": [],
+   "同属异种": [],
+   "同科异属": [
+    {
+     "key": "green-bean",
+     "name": "四季豆"
+    },
+    {
+     "key": "yardlong-bean",
+     "name": "豇豆"
+    },
+    {
+     "key": "pea",
+     "name": "豌豆"
+    },
+    {
+     "key": "edamame",
+     "name": "毛豆"
+    },
+    {
+     "key": "hyacinth-bean",
+     "name": "扁豆"
+    }
+   ]
+  },
+  "planting": "按当地春播或秋播条件选鲜食或干粒品种，具备排水条件后直播。",
+  "care": "生育期间巡查倒伏、积水及结荚，做好田沟管理。",
+  "harvest": "鲜食型在豆荚和籽粒充实而未老化时分批采；干粒另按成熟度收。",
+  "observe": "记录鲜荚产量、前后茬及同畦投入。",
+  "low_carbon": "记架材复用、根瘤与残体去向；后茬肥料按土壤及实际投入另记，避免预先计入减排。",
+  "sources": [
+   {
+    "title": "农业农村部｜蚕豆生产技术指导意见",
+    "url": "https://zzys.moa.gov.cn/gzdt/201904/t20190425_6310364.htm",
+    "scope": "按产区区分品种、播期及鲜销和干粮用途。"
+   },
+   {
+    "title": "上海松江｜蚕豆直播栽培技术意见",
+    "url": "https://www.songjiang.gov.cn/xwzx/001004/001004001/001004001001/20221010/7603e765-7b61-4373-b49b-8182aafed15f.html",
+    "scope": "供稻后轮作与直播场景参考。"
+   }
+  ],
+  "trial": null
+ },
+ "edamame": {
+  "family": "豆科",
+  "family_latin": "Fabaceae",
+  "genus": "大豆属",
+  "genus_latin": "Glycine",
+  "scientific_name": "Glycine max",
+  "accepted_name": "Glycine max",
+  "taxonomy_note": "毛豆是鲜食大豆的商品用途，采收青荚；与成熟干籽黄豆为同种。",
+  "taxonomy_url": "https://www.gbif.org/species/5359660",
+  "taxonomy_extra": null,
+  "relations": {
+   "同种不同档案": [],
+   "同属异种": [],
+   "同科异属": [
+    {
+     "key": "green-bean",
+     "name": "四季豆"
+    },
+    {
+     "key": "yardlong-bean",
+     "name": "豇豆"
+    },
+    {
+     "key": "pea",
+     "name": "豌豆"
+    },
+    {
+     "key": "fava-bean",
+     "name": "蚕豆"
+    },
+    {
+     "key": "hyacinth-bean",
+     "name": "扁豆"
+    }
+   ]
+  },
+  "planting": "挑选鲜食大豆品种及所需熟期，在适宜温度下直播。",
+  "care": "巡视开花至鼓粒期的根区水分，防止雨水长期滞留。",
+  "harvest": "豆粒充实、荚仍青绿时采，按青荚商品性分级。",
+  "observe": "记录适采期长度、青荚率及采后变色。",
+  "low_carbon": "记架材复用、根瘤与残体去向；后茬肥料按土壤及实际投入另记，避免预先计入减排。",
+  "sources": [
+   {
+    "title": "怀化市农业农村局｜毛豆巧种植",
+    "url": "https://www.huaihua.gov.cn/nyncj/c108787/201605/c4241af00f684ccba12e34a84a28cc69.shtml",
+    "scope": "鲜食大豆的品种、种植和采收。"
+   },
+   {
+    "title": "明尼苏达大学农业推广｜菜园播种和育苗",
+    "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/planting-the-vegetable-garden",
+    "scope": "明尼苏达示例，使用作业顺序，播期需按本地天气重算。"
+   }
+  ],
+  "trial": null
+ },
+ "hyacinth-bean": {
+  "family": "豆科",
+  "family_latin": "Fabaceae",
+  "genus": "扁豆属",
+  "genus_latin": "Lablab",
+  "scientific_name": "Lablab purpureus",
+  "accepted_name": "Lablab purpureus",
+  "taxonomy_note": "",
+  "taxonomy_url": "https://www.gbif.org/species/2952236",
+  "taxonomy_extra": null,
+  "relations": {
+   "同种不同档案": [],
+   "同属异种": [],
+   "同科异属": [
+    {
+     "key": "green-bean",
+     "name": "四季豆"
+    },
+    {
+     "key": "yardlong-bean",
+     "name": "豇豆"
+    },
+    {
+     "key": "pea",
+     "name": "豌豆"
+    },
+    {
+     "key": "fava-bean",
+     "name": "蚕豆"
+    },
+    {
+     "key": "edamame",
+     "name": "毛豆"
+    }
+   ]
+  },
+  "planting": "先辨别蔓生和适用免搭架的早熟类型，按类型选直播、育苗和支撑方案。",
+  "care": "蔓生型引蔓。免搭架及整枝需有对应品种和规程。",
+  "harvest": "以嫩荚商品规格采收，老荚另行区分。",
+  "observe": "记录品种、架材、整枝用工和嫩荚产量。",
+  "low_carbon": "记架材复用、根瘤与残体去向；后茬肥料按土壤及实际投入另记，避免预先计入减排。",
+  "sources": [
+   {
+    "title": "泰州｜扁豆早熟密植免搭架规程 DB3212/T 2067—2024",
+    "url": "https://scjgj.taizhou.gov.cn/cms_files/filemanager/1038028795/attach/20243/be9a3494013240d397911d37b68076eb.pdf",
+    "scope": "仅适用规程规定的早熟密植免架方式，状态另查。"
+   },
+   {
+    "title": "湖北省秋播蔬菜生产技术指导意见",
+    "url": "https://nyt.hubei.gov.cn/bmdt/yw/ywtz/sscbgs_9006/202108/t20210806_3682891.shtml",
+    "scope": "湖北的历史秋茬指导，含不同栽培环境和蔬菜类别。"
+   }
+  ],
+  "trial": null
+ },
+ "cabbage": {
+  "family": "十字花科",
+  "family_latin": "Brassicaceae",
+  "genus": "芸薹属",
+  "genus_latin": "Brassica",
+  "scientific_name": "Brassica oleracea",
+  "accepted_name": "Brassica oleracea",
+  "taxonomy_note": "叶球栽培型，与同种的其他甘蓝商品类型按收获器官分别管理。",
+  "taxonomy_url": "https://www.gbif.org/species/3042845",
+  "taxonomy_extra": null,
+  "relations": {
+   "同种不同档案": [
+    {
+     "key": "kale",
+     "name": "羽衣甘蓝"
+    },
+    {
+     "key": "cauliflower",
+     "name": "花椰菜"
+    },
+    {
+     "key": "broccoli",
+     "name": "西兰花"
+    },
+    {
+     "key": "red-cabbage",
+     "name": "紫甘蓝"
+    },
+    {
+     "key": "kohlrabi",
+     "name": "苤蓝"
+    }
+   ],
+   "同属异种": [
+    {
+     "key": "bok-choy",
+     "name": "小白菜"
+    },
+    {
+     "key": "napa-cabbage",
+     "name": "大白菜"
+    },
+    {
+     "key": "mustard-greens",
+     "name": "芥菜"
+    }
+   ],
+   "同科异属": [
+    {
+     "key": "daikon",
+     "name": "白萝卜"
+    }
+   ]
+  },
+  "planting": "选结球甘蓝品种，按季节育苗定植或按当地方案直播。",
+  "care": "适度间距与通风，稳定结球期水分，查看叶球裂隙及虫损。",
+  "harvest": "叶球达到紧实度和销售规格后砍收。",
+  "observe": "记录结球率、裂球和商品球重。",
+  "low_carbon": "记覆盖材料、单位商品重量用水和未达规格的花球或叶球；轮作兼查土传病害。",
+  "sources": [
+   {
+    "title": "明尼苏达大学农业推广｜结球甘蓝",
+    "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-cabbage",
+    "scope": "结球、裂球和成熟采收。"
+   }
+  ],
+  "trial": null
+ },
+ "cauliflower": {
+  "family": "十字花科",
+  "family_latin": "Brassicaceae",
+  "genus": "芸薹属",
+  "genus_latin": "Brassica",
+  "scientific_name": "Brassica oleracea",
+  "accepted_name": "Brassica oleracea",
+  "taxonomy_note": "花球栽培型，与同种的其他甘蓝商品类型按收获器官分别管理。",
+  "taxonomy_url": "https://www.gbif.org/species/3042845",
+  "taxonomy_extra": null,
+  "relations": {
+   "同种不同档案": [
+    {
+     "key": "kale",
+     "name": "羽衣甘蓝"
+    },
+    {
+     "key": "cabbage",
+     "name": "结球甘蓝"
+    },
+    {
+     "key": "broccoli",
+     "name": "西兰花"
+    },
+    {
+     "key": "red-cabbage",
+     "name": "紫甘蓝"
+    },
+    {
+     "key": "kohlrabi",
+     "name": "苤蓝"
+    }
+   ],
+   "同属异种": [
+    {
+     "key": "bok-choy",
+     "name": "小白菜"
+    },
+    {
+     "key": "napa-cabbage",
+     "name": "大白菜"
+    },
+    {
+     "key": "mustard-greens",
+     "name": "芥菜"
+    }
+   ],
+   "同科异属": [
+    {
+     "key": "daikon",
+     "name": "白萝卜"
+    }
+   ]
+  },
+  "planting": "选择符合当地温度窗口的品种，通过健康苗定植。",
+  "care": "花球形成期稳定供水，白花球品种按特性考虑叶片遮护。",
+  "harvest": "花球紧实、未散开或出现明显变色时采。",
+  "observe": "记录花球覆盖方式、松散球和合格花球重。",
+  "low_carbon": "记覆盖材料、单位商品重量用水和未达规格的花球或叶球；轮作兼查土传病害。",
+  "sources": [
+   {
+    "title": "明尼苏达大学农业推广｜花椰菜",
+    "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-cauliflower",
+    "scope": "花球形成、待收判断。"
+   },
+   {
+    "title": "无锡市秋冬播蔬菜生产技术指导意见",
+    "url": "https://www.wuxi.gov.cn/doc/2024/10/08/4405267.shtml",
+    "scope": "历史资料候选。含菠菜等作物，核对设施和季节。"
+   }
+  ],
+  "trial": null
+ },
+ "broccoli": {
+  "family": "十字花科",
+  "family_latin": "Brassicaceae",
+  "genus": "芸薹属",
+  "genus_latin": "Brassica",
+  "scientific_name": "Brassica oleracea",
+  "accepted_name": "Brassica oleracea",
+  "taxonomy_note": "青花球栽培型，与同种的其他甘蓝商品类型按收获器官分别管理。",
+  "taxonomy_url": "https://www.gbif.org/species/3042845",
+  "taxonomy_extra": null,
+  "relations": {
+   "同种不同档案": [
+    {
+     "key": "kale",
+     "name": "羽衣甘蓝"
+    },
+    {
+     "key": "cabbage",
+     "name": "结球甘蓝"
+    },
+    {
+     "key": "cauliflower",
+     "name": "花椰菜"
+    },
+    {
+     "key": "red-cabbage",
+     "name": "紫甘蓝"
+    },
+    {
+     "key": "kohlrabi",
+     "name": "苤蓝"
+    }
+   ],
+   "同属异种": [
+    {
+     "key": "bok-choy",
+     "name": "小白菜"
+    },
+    {
+     "key": "napa-cabbage",
+     "name": "大白菜"
+    },
+    {
+     "key": "mustard-greens",
+     "name": "芥菜"
+    }
+   ],
+   "同科异属": [
+    {
+     "key": "daikon",
+     "name": "白萝卜"
+    }
+   ]
+  },
+  "planting": "选择主花球或侧花球兼收的品种，按凉季窗口育苗栽植。",
+  "care": "观察进入蕾期后的水分及虫害，避免采收前花蕾过熟。",
+  "harvest": "花蕾紧闭、花球尚未散开时切收；能发侧枝的品种可继续采。",
+  "observe": "记录主花球和侧花球产量、黄花率。",
+  "low_carbon": "记覆盖材料、单位商品重量用水和未达规格的花球或叶球；轮作兼查土传病害。",
+  "sources": [
+   {
+    "title": "明尼苏达大学农业推广｜西兰花",
+    "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-broccoli",
+    "scope": "播栽、采花球与侧花球。"
+   },
+   {
+    "title": "明尼苏达大学农业推广｜菜园播种和育苗",
+    "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/planting-the-vegetable-garden",
+    "scope": "明尼苏达示例，使用作业顺序，播期需按本地天气重算。"
+   }
+  ],
+  "trial": null
+ },
+ "red-cabbage": {
+  "family": "十字花科",
+  "family_latin": "Brassicaceae",
+  "genus": "芸薹属",
+  "genus_latin": "Brassica",
+  "scientific_name": "Brassica oleracea",
+  "accepted_name": "Brassica oleracea",
+  "taxonomy_note": "紫叶球栽培型，与同种的其他甘蓝商品类型按收获器官分别管理。",
+  "taxonomy_url": "https://www.gbif.org/species/3042845",
+  "taxonomy_extra": null,
+  "relations": {
+   "同种不同档案": [
+    {
+     "key": "kale",
+     "name": "羽衣甘蓝"
+    },
+    {
+     "key": "cabbage",
+     "name": "结球甘蓝"
+    },
+    {
+     "key": "cauliflower",
+     "name": "花椰菜"
+    },
+    {
+     "key": "broccoli",
+     "name": "西兰花"
+    },
+    {
+     "key": "kohlrabi",
+     "name": "苤蓝"
+    }
+   ],
+   "同属异种": [
+    {
+     "key": "bok-choy",
+     "name": "小白菜"
+    },
+    {
+     "key": "napa-cabbage",
+     "name": "大白菜"
+    },
+    {
+     "key": "mustard-greens",
+     "name": "芥菜"
+    }
+   ],
+   "同科异属": [
+    {
+     "key": "daikon",
+     "name": "白萝卜"
+    }
+   ]
+  },
+  "planting": "按结球甘蓝育苗定植管理，选当地播期和结球色泽目标。",
+  "care": "结球期避免水分剧烈波动，巡查外叶损伤和裂球。",
+  "harvest": "球紧实且颜色符合品种与销售目标时采。",
+  "observe": "记录着色、裂球及同畦不同品种表现。",
+  "low_carbon": "记覆盖材料、单位商品重量用水和未达规格的花球或叶球；轮作兼查土传病害。",
+  "sources": [
+   {
+    "title": "明尼苏达大学农业推广｜结球甘蓝",
+    "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-cabbage",
+    "scope": "结球、裂球和成熟采收。"
+   },
+   {
+    "title": "明尼苏达大学农业推广｜菜园播种和育苗",
+    "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/planting-the-vegetable-garden",
+    "scope": "明尼苏达示例，使用作业顺序，播期需按本地天气重算。"
+   }
+  ],
+  "trial": null
+ },
+ "kohlrabi": {
+  "family": "十字花科",
+  "family_latin": "Brassicaceae",
+  "genus": "芸薹属",
+  "genus_latin": "Brassica",
+  "scientific_name": "Brassica oleracea",
+  "accepted_name": "Brassica oleracea",
+  "taxonomy_note": "膨大茎栽培型，与同种的其他甘蓝商品类型按收获器官分别管理。",
+  "taxonomy_url": "https://www.gbif.org/species/3042845",
+  "taxonomy_extra": null,
+  "relations": {
+   "同种不同档案": [
+    {
+     "key": "kale",
+     "name": "羽衣甘蓝"
+    },
+    {
+     "key": "cabbage",
+     "name": "结球甘蓝"
+    },
+    {
+     "key": "cauliflower",
+     "name": "花椰菜"
+    },
+    {
+     "key": "broccoli",
+     "name": "西兰花"
+    },
+    {
+     "key": "red-cabbage",
+     "name": "紫甘蓝"
+    }
+   ],
+   "同属异种": [
+    {
+     "key": "bok-choy",
+     "name": "小白菜"
+    },
+    {
+     "key": "napa-cabbage",
+     "name": "大白菜"
+    },
+    {
+     "key": "mustard-greens",
+     "name": "芥菜"
+    }
+   ],
+   "同科异属": [
+    {
+     "key": "daikon",
+     "name": "白萝卜"
+    }
+   ]
+  },
+  "planting": "在适宜的凉爽季节分批直播或移栽，按膨大茎规格间苗。",
+  "care": "保持根区水分稳定，留意球茎过老、开裂和木质化。",
+  "harvest": "球茎达到品种适采规格时收获，趁嫩采。",
+  "observe": "记录商品球径、裂球和木质化比例。",
+  "low_carbon": "记覆盖材料、单位商品重量用水和未达规格的花球或叶球；轮作兼查土传病害。",
+  "sources": [
+   {
+    "title": "明尼苏达大学农业推广｜苤蓝",
+    "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-kohlrabi",
+    "scope": "膨大茎的培育及适采判断。"
+   },
+   {
+    "title": "明尼苏达大学农业推广｜菜园播种和育苗",
+    "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/planting-the-vegetable-garden",
+    "scope": "明尼苏达示例，使用作业顺序，播期需按本地天气重算。"
+   }
+  ],
+  "trial": null
+ },
+ "welsh-onion": {
+  "family": "石蒜科",
+  "family_latin": "Amaryllidaceae",
+  "genus": "葱属",
+  "genus_latin": "Allium",
+  "scientific_name": "Allium fistulosum",
+  "accepted_name": "Allium fistulosum",
+  "taxonomy_note": "以长葱白型为本档案对象。部分以嫩株采收的小葱也属同一物种。",
+  "taxonomy_url": "https://www.gbif.org/species/2856504",
+  "taxonomy_extra": null,
+  "relations": {
+   "同种不同档案": [
+    {
+     "key": "scallion",
+     "name": "小葱"
+    }
+   ],
+   "同属异种": [
+    {
+     "key": "garlic-chives",
+     "name": "韭菜"
+    },
+    {
+     "key": "garlic",
+     "name": "大蒜"
+    },
+    {
+     "key": "onion",
+     "name": "洋葱"
+    }
+   ],
+   "同科异属": []
+  },
+  "planting": "用明确为长葱白型的品种；可育苗移栽，给后期培土留空间。",
+  "care": "按葱白目标逐步培土并避免埋心，雨后检查田沟。",
+  "harvest": "葱白长度和粗度达到商品要求后松土拔收。",
+  "observe": "记录培土、倒伏及标准葱白比例。",
+  "low_carbon": "记连续采收次数、实际鲜重与灌水；需干燥贮藏时补记用电和损耗。",
+  "sources": [
+   {
+    "title": "上海市农业农村委员会｜大葱栽培",
+    "url": "https://nyncw.sh.gov.cn/bwbdzzl/20190123/0009-112977.html",
+    "scope": "大葱育苗、定植和培土。"
+   },
+   {
+    "title": "明尼苏达大学农业推广｜菜园播种和育苗",
+    "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/planting-the-vegetable-garden",
+    "scope": "明尼苏达示例，使用作业顺序，播期需按本地天气重算。"
+   }
+  ],
+  "trial": null
+ },
+ "scallion": {
+  "balcony_start": {
+   "today": "核对葱的品种和繁殖方式，备好容器，将种植日期写在标签上。",
+   "observe_next": "看播种区是否出苗，或看分株中心是否出现新葱叶。"
+  },
+  "balcony_goal": "剪到第一把鲜嫩葱叶，记录第一次剪收日期。",
+  "family": "石蒜科",
+  "family_latin": "Amaryllidaceae",
+  "genus": "葱属",
+  "genus_latin": "Allium",
+  "scientific_name": "Allium fistulosum",
+  "accepted_name": "Allium fistulosum",
+  "taxonomy_note": "小葱是商品名。常见青葱可来自 Allium fistulosum，分蘖型香葱等应按实物或种源另核。",
+  "taxonomy_url": "https://www.gbif.org/species/2856504",
+  "taxonomy_extra": null,
+  "relations": {
+   "同种不同档案": [
+    {
+     "key": "welsh-onion",
+     "name": "大葱"
+    }
+   ],
+   "同属异种": [
+    {
+     "key": "garlic-chives",
+     "name": "韭菜"
+    },
+    {
+     "key": "garlic",
+     "name": "大蒜"
+    },
+    {
+     "key": "onion",
+     "name": "洋葱"
+    }
+   ],
+   "同科异属": []
+  },
+  "planting": "先核对种子标签是葱的嫩株、分蘖型香葱还是其他蒜葱类。按具体品种直播或分株。",
+  "care": "按嫩葱目标及时疏理植株，防根区积水。",
+  "harvest": "葱叶鲜嫩、大小达标后分批拔取或依品种割叶。",
+  "observe": "记录种源、分蘖与再生状态，避免和大葱数据混在一起。",
+  "low_carbon": "记连续采收次数、实际鲜重与灌水；需干燥贮藏时补记用电和损耗。",
+  "sources": [
+   {
+    "title": "明尼苏达大学农业推广｜鲜食葱",
+    "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-scallions",
+    "scope": "青葱的来源、播种及采收。"
+   },
+   {
+    "title": "明尼苏达大学农业推广｜菜园播种和育苗",
+    "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/planting-the-vegetable-garden",
+    "scope": "明尼苏达示例，使用作业顺序，播期需按本地天气重算。"
+   }
+  ],
+  "trial": null
+ },
+ "garlic": {
+  "family": "石蒜科",
+  "family_latin": "Amaryllidaceae",
+  "genus": "葱属",
+  "genus_latin": "Allium",
+  "scientific_name": "Allium sativum",
+  "accepted_name": "Allium sativum",
+  "taxonomy_note": "",
+  "taxonomy_url": "https://www.gbif.org/species/2856681",
+  "taxonomy_extra": null,
+  "relations": {
+   "同种不同档案": [],
+   "同属异种": [
+    {
+     "key": "garlic-chives",
+     "name": "韭菜"
+    },
+    {
+     "key": "welsh-onion",
+     "name": "大葱"
+    },
+    {
+     "key": "scallion",
+     "name": "小葱"
+    },
+    {
+     "key": "onion",
+     "name": "洋葱"
+    }
+   ],
+   "同科异属": []
+  },
+  "planting": "选健康蒜瓣，按适地品种和越冬条件安排栽植。",
+  "care": "在返青及蒜头形成期观察水分，抽薹类型根据产品目标分开采薹。",
+  "harvest": "蒜头成熟后松土起收，贮藏型先充分干燥外皮。",
+  "observe": "记录蒜薹与蒜头产量、干燥损耗和留种健康。",
+  "low_carbon": "记连续采收次数、实际鲜重与灌水；需干燥贮藏时补记用电和损耗。",
+  "sources": [
+   {
+    "title": "明尼苏达大学农业推广｜大蒜",
+    "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-garlic",
+    "scope": "蒜瓣种植、蒜薹及干燥贮藏。"
+   },
+   {
+    "title": "明尼苏达大学农业推广｜菜园播种和育苗",
+    "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/planting-the-vegetable-garden",
+    "scope": "明尼苏达示例，使用作业顺序，播期需按本地天气重算。"
+   }
+  ],
+  "trial": null
+ },
+ "onion": {
+  "family": "石蒜科",
+  "family_latin": "Amaryllidaceae",
+  "genus": "葱属",
+  "genus_latin": "Allium",
+  "scientific_name": "Allium cepa",
+  "accepted_name": "Allium cepa",
+  "taxonomy_note": "",
+  "taxonomy_url": "https://www.gbif.org/species/2857697",
+  "taxonomy_extra": null,
+  "relations": {
+   "同种不同档案": [],
+   "同属异种": [
+    {
+     "key": "garlic-chives",
+     "name": "韭菜"
+    },
+    {
+     "key": "welsh-onion",
+     "name": "大葱"
+    },
+    {
+     "key": "scallion",
+     "name": "小葱"
+    },
+    {
+     "key": "garlic",
+     "name": "大蒜"
+    }
+   ],
+   "同科异属": []
+  },
+  "planting": "根据当地日照长度选择适合的类型，再选种子、苗或小鳞茎建植。",
+  "care": "鳞茎形成阶段控制杂草、稳定供水；成熟时观察叶部倒伏。",
+  "harvest": "收成熟球后通风干燥外皮，挑出颈部肥厚和受伤球。",
+  "observe": "记录日长类型、成球率和贮藏损耗。",
+  "low_carbon": "记连续采收次数、实际鲜重与灌水；需干燥贮藏时补记用电和损耗。",
+  "sources": [
+   {
+    "title": "明尼苏达大学农业推广｜洋葱",
+    "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-onions",
+    "scope": "日长类型、种植材料与鳞茎贮藏。"
+   },
+   {
+    "title": "明尼苏达大学农业推广｜菜园播种和育苗",
+    "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/planting-the-vegetable-garden",
+    "scope": "明尼苏达示例，使用作业顺序，播期需按本地天气重算。"
+   }
+  ],
+  "trial": null
+ },
+ "cilantro": {
+  "balcony_start": {
+   "today": "准备一小批种子及容器，按种子标签播种并记日期。",
+   "observe_next": "看是否出苗，记录出苗的位置和疏密。"
+  },
+  "balcony_goal": "在明显抽薹之前剪下第一把嫩叶。",
+  "family": "伞形科",
+  "family_latin": "Apiaceae",
+  "genus": "芫荽属",
+  "genus_latin": "Coriandrum",
+  "scientific_name": "Coriandrum sativum",
+  "accepted_name": "Coriandrum sativum",
+  "taxonomy_note": "",
+  "taxonomy_url": "https://www.gbif.org/species/3034871",
+  "taxonomy_extra": null,
+  "relations": {
+   "同种不同档案": [],
+   "同属异种": [],
+   "同科异属": [
+    {
+     "key": "celery",
+     "name": "芹菜"
+    },
+    {
+     "key": "carrot",
+     "name": "胡萝卜"
+    }
+   ]
+  },
+  "planting": "选较凉的生长期，小量分批直播。叶用和留籽分别安排。",
+  "care": "保持出苗层湿润，巡查抽薹和叶片品质。",
+  "harvest": "叶用在明显抽薹前按批剪收，留籽株另作标识。",
+  "observe": "记录首采天数和抽薹情况。",
+  "low_carbon": "记连续采收次数、实际鲜重与灌水；需干燥贮藏时补记用电和损耗。",
+  "sources": [
+   {
+    "title": "明尼苏达大学农业推广｜香草",
+    "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-herbs",
+    "scope": "香菜、罗勒等香草的播种和采收。"
+   },
+   {
+    "title": "常熟市农业农村局｜冬季蔬菜生产指导",
+    "url": "https://www.changshu.gov.cn/zgcs/c100495/202412/a4de2eeadc46464e8eca542f91d1d1f1.shtml",
+    "scope": "长江下游地方冬季叶菜安排。"
+   }
+  ],
+  "trial": null
+ },
+ "perilla": {
+  "balcony_start": {
+   "today": "确定吃嫩叶还是采芽，选种子或种苗，标记种植日期。",
+   "observe_next": "播种后看出苗，用苗则看顶部是否长出新叶。"
+  },
+  "balcony_goal": "剪到第一批嫩叶，拍下采收前后对比。",
+  "family": "唇形科",
+  "family_latin": "Lamiaceae",
+  "genus": "紫苏属",
+  "genus_latin": "Perilla",
+  "scientific_name": "Perilla frutescens",
+  "accepted_name": "Perilla frutescens",
+  "taxonomy_note": "",
+  "taxonomy_url": "https://www.gbif.org/species/5341394",
+  "taxonomy_extra": null,
+  "relations": {
+   "同种不同档案": [],
+   "同属异种": [],
+   "同科异属": [
+    {
+     "key": "mint",
+     "name": "薄荷"
+    },
+    {
+     "key": "basil",
+     "name": "罗勒"
+    }
+   ]
+  },
+  "planting": "温暖时直播或用苗移栽；先确定叶用、芽用还是穗用。",
+  "care": "按用途观察分枝和抽穗，保持根区排水。",
+  "harvest": "叶用分次采嫩叶；穗用按发育阶段另行安排。",
+  "observe": "记录叶色、采叶量与首次抽穗时间。",
+  "low_carbon": "记连续采收次数、实际鲜重与灌水；需干燥贮藏时补记用电和损耗。",
+  "sources": [
+   {
+    "title": "山东药品食品职业学院药用植物园｜紫苏",
+    "url": "https://yyzwy.sdpt.edu.cn/info/1117/1123.htm",
+    "scope": "区分叶、芽、穗等栽培利用。"
+   },
+   {
+    "title": "明尼苏达大学农业推广｜香草",
+    "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-herbs",
+    "scope": "香菜、罗勒等香草的播种和采收。"
+   }
+  ],
+  "trial": null
+ },
+ "mint": {
+  "balcony_start": {
+   "today": "选食用薄荷的健康分株或插穗，准备单独的盆并记录来源。",
+   "observe_next": "看枝条有没有继续萎蔫，留下的节位是否冒出新芽。"
+  },
+  "balcony_goal": "剪到第一批有香味的嫩梢，并看到留下的枝节继续长芽。",
+  "family": "唇形科",
+  "family_latin": "Lamiaceae",
+  "genus": "薄荷属",
+  "genus_latin": "Mentha",
+  "scientific_name": "Mentha canadensis",
+  "accepted_name": "Mentha canadensis",
+  "taxonomy_note": "以中国常见食用或药用薄荷为代表。商品薄荷含不同薄荷属种和杂交种，按种源核对。",
+  "taxonomy_url": "https://www.gbif.org/species/2927198",
+  "taxonomy_extra": {
+   "title": "Kew 的薄荷分类名称",
+   "url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A450311-1"
+  },
+  "relations": {
+   "同种不同档案": [],
+   "同属异种": [],
+   "同科异属": [
+    {
+     "key": "perilla",
+     "name": "紫苏"
+    },
+    {
+     "key": "basil",
+     "name": "罗勒"
+    }
+   ]
+  },
+  "planting": "明确食用薄荷品种；可用健康分株或插穗，盆栽可限制匍匐扩散。",
+  "care": "保持湿润但能排水，定期剪梢和检查匍匐茎范围。",
+  "harvest": "按香味与嫩度分次剪收，保留再生芽。",
+  "observe": "记录扩散范围、再生天数及鲜叶重。",
+  "low_carbon": "记连续采收次数、实际鲜重与灌水；需干燥贮藏时补记用电和损耗。",
+  "sources": [
+   {
+    "title": "马里兰大学农业推广｜薄荷",
+    "url": "https://www.extension.umd.edu/resource/growing-mint-home-garden",
+    "scope": "分株或枝段繁殖及容器控制扩展。"
+   },
+   {
+    "title": "明尼苏达大学农业推广｜香草",
+    "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-herbs",
+    "scope": "香菜、罗勒等香草的播种和采收。"
+   }
+  ],
+  "trial": null
+ },
+ "basil": {
+  "balcony_start": {
+   "today": "确认近期霜险已过，准备排水顺畅的盆，再按种子或苗的方式开始。",
+   "observe_next": "看是否出苗或长出新叶，并记录叶片状态。"
+  },
+  "balcony_goal": "从盆里剪到第一批嫩叶，留下采收照片。",
+  "family": "唇形科",
+  "family_latin": "Lamiaceae",
+  "genus": "罗勒属",
+  "genus_latin": "Ocimum",
+  "scientific_name": "Ocimum basilicum",
+  "accepted_name": "Ocimum basilicum",
+  "taxonomy_note": "",
+  "taxonomy_url": "https://www.gbif.org/species/2927096",
+  "taxonomy_extra": null,
+  "relations": {
+   "同种不同档案": [],
+   "同属异种": [],
+   "同科异属": [
+    {
+     "key": "perilla",
+     "name": "紫苏"
+    },
+    {
+     "key": "mint",
+     "name": "薄荷"
+    }
+   ]
+  },
+  "planting": "在霜险解除后直播或移栽，选温暖、排水顺畅的位置。",
+  "care": "叶用可分次摘梢促进侧枝，观察花穗并按用途处理。",
+  "harvest": "嫩叶按需剪，避免挤压叶片；留籽植株单独管理。",
+  "observe": "记录摘梢频率、连采批次及首次开花。",
+  "low_carbon": "记连续采收次数、实际鲜重与灌水；需干燥贮藏时补记用电和损耗。",
+  "sources": [
+   {
+    "title": "明尼苏达大学农业推广｜香草",
+    "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-herbs",
+    "scope": "香菜、罗勒等香草的播种和采收。"
+   },
+   {
+    "title": "明尼苏达大学农业推广｜菜园播种和育苗",
+    "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/planting-the-vegetable-garden",
+    "scope": "明尼苏达示例，使用作业顺序，播期需按本地天气重算。"
+   }
+  ],
+  "trial": null
+ },
+ "mimosa": {
+  "balcony_start": {
+   "today": "准备种子和容器，按完整步骤开始育苗，记录播种日期。",
+   "observe_next": "先看是否出苗，等叶片展开后再记录叶片的样子。"
+  },
+  "balcony_goal": "观察一次叶片闭合，记录闭合前后的样子。",
+  "family": "豆科",
+  "family_latin": "Fabaceae",
+  "genus": "含羞草属",
+  "genus_latin": "Mimosa",
+  "scientific_name": "Mimosa pudica",
+  "accepted_name": "Mimosa pudica",
+  "planting": "早春 3～5 月播种，温水浸种一天后浅播，覆土约 1 厘米，18℃ 左右约 10 天出苗。",
+  "care": "喜温暖湿润、阳光充足，每天 4～6 小时直射光；见干见湿浇水，忌积水；苗期半月施薄肥一次。",
+  "harvest": "观赏叶片闭合反应，花期 6～9 月开粉紫色绒球花。",
+  "observe": "轻碰叶片观察闭合，触碰后约 20～30 分钟恢复；不要频繁触碰。",
+  "low_carbon": null,
+  "sources": [
+   {
+    "title": "湖南省林业局：含羞草怎么养",
+    "url": "https://lyj.hunan.gov.cn/tslm_71206/lykp/syjs/201609/t20160919_3269628.html"
+   }
+  ]
+ },
+ "petunia": {
+  "balcony_start": {
+   "today": "准备种子、细土和播种容器，按完整步骤开始育苗。",
+   "observe_next": "看是否出苗，记录苗是否集中成团。"
+  },
+  "balcony_goal": "看到第一朵花完全展开，拍下花色和开花日期。",
+  "family": "茄科",
+  "family_latin": "Solanaceae",
+  "genus": "碧冬茄属",
+  "genus_latin": "Petunia",
+  "scientific_name": "Petunia × hybrida",
+  "accepted_name": "Petunia × hybrida",
+  "planting": "春播，种子细小需拌细土撒播，覆土约 0.2 厘米，20～24℃ 发芽。",
+  "care": "喜温暖和阳光充足，不耐霜冻、怕雨涝；盆土疏松肥沃排水良好；见干见湿。",
+  "harvest": "花期 4 月至霜降，花冠漏斗状，花色丰富。",
+  "observe": "观察从播种到开花约需 90～100 天；长日照促进着花。",
+  "low_carbon": null,
+  "sources": [
+   {
+    "title": "矮牵牛栽培资料",
+    "url": "https://www.yuanlin.com/u-lpyhuamu/sell_detail_565532.html"
+   }
+  ]
+ },
+ "marigold": {
+  "balcony_start": {
+   "today": "确认是播种还是用苗，按完整步骤选择对应的起点并记日期。",
+   "observe_next": "看是否出苗，或看移栽后叶片是否恢复舒展。"
+  },
+  "balcony_goal": "看到第一朵花完全展开，记录花色和开花日期。",
+  "family": "菊科",
+  "family_latin": "Asteraceae",
+  "genus": "万寿菊属",
+  "genus_latin": "Tagetes",
+  "scientific_name": "Tagetes erecta",
+  "accepted_name": "Tagetes erecta",
+  "planting": "4 月播种（或 8 月中下旬栽种），苗高 8～10 厘米移植，打顶 2～3 次矮化。",
+  "care": "喜光耐热耐贫瘠，少浇水（盆土不干不浇），怕涝；粗放管理，几乎无病虫害。",
+  "harvest": "花期 6～10 月，花淡黄、橙色；花败后剪残花可再开花。",
+  "observe": "观察植株气味对小黑飞、蚜虫的驱避作用。",
+  "low_carbon": null,
+  "sources": [
+   {
+    "title": "湖南省林业局：万寿菊栽培与养护",
+    "url": "https://lyj.hunan.gov.cn/tslm_71206/lykp/syjs/201512/t20151227_2588602.html"
+   }
+  ]
+ },
+ "strawberry": {
+  "balcony_start": {
+   "today": "准备一株健康带土苗和排水通畅的盆，定植时让苗心与基质表面齐平。",
+   "observe_next": "看苗心有没有被土盖住、叶片是否持续萎蔫，拍一张定植后的照片。"
+  },
+  "balcony_goal": "采到第一颗成熟草莓。若种的是红果品种，可观察果面是否基本全红。",
+  "family": "蔷薇科",
+  "family_latin": "Rosaceae",
+  "genus": "草莓属",
+  "genus_latin": "Fragaria",
+  "scientific_name": "Fragaria × ananassa",
+  "accepted_name": "Fragaria × ananassa",
+  "planting": "从健康的红颊带土苗开始。一盆一株，用排水良好的盆和基质，苗心和基质表面齐平。",
+  "care": "从根部浇水，托盘不要积水。连雨时避雨，保留通风和日照。关注开花和授粉。",
+  "harvest": "红果品种等果面基本全红再带梗采，记录首采日期。无加温阳台不套用大棚首采日期。",
+  "observe": "观察从白花到红果的转色过程，记录首花、首采日期。",
+  "low_carbon": null,
+  "sources": [
+   {
+    "title": "浙江草莓大棚生产技术规程（定植与采收）",
+    "url": "https://dbba.sacinfo.org.cn/attachment/downloadStdFile?pk=f20cbb6d9b9a211c7133284513ac8d0dad6e3af2c431151a6e4ec4d28d6d7855"
+   },
+   {
+    "title": "爱荷华州立大学农业推广：家庭容器草莓",
+    "url": "https://yardandgarden.extension.iastate.edu/how-to/how-grow-strawberries-containers"
+   }
+  ]
+ },
+ "tulip": {
+  "balcony_start": {
+   "today": "选择适合本地的郁金香品种与达到规格的种球（参考标准附录 A 与 GB/T 18247.6）。",
+   "observe_next": "每周记录叶片数、花苞与开花日期，拍照对照。"
+  },
+  "balcony_goal": "看到第一朵花，记录花期与花后处理。",
+  "family": "百合科",
+  "family_latin": "Liliaceae",
+  "genus": "郁金香属",
+  "genus_latin": "Tulipa",
+  "scientific_name": "Tulipa gesneriana",
+  "accepted_name": "Tulipa gesneriana",
+  "taxonomy_note": "科属按常用分类整理；品种名以购买标签为准。",
+  "taxonomy_url": "https://www.gbif.org/species/search?q=Tulipa%20gesneriana",
+  "taxonomy_extra": null,
+  "relations": {},
+  "planting": "选择适合本地的郁金香品种与达到规格的种球（参考标准附录 A 与 GB/T 18247.6）。；栽植前一个月深翻 30～40 cm，清理杂物；背风向阳、排水良好的沙质土，pH 6.0～7.0；连作或病虫重的地块按原文消毒。",
+  "care": "生长期保持土壤湿润；以握球法判断水分。；株高 3～5 cm 时追施钙镁肥（15-5-20-7-3）。",
+  "harvest": "茎叶完全枯萎、脱离球体时收获鳞茎。；晴天起掘，避免碰伤鳞茎。；围径>10 cm 种球用 50% 多菌灵 500 倍液浸 50 min，晾干装箱半箱，19～23℃ 避光通风贮藏，夏季翻箱 2～4 次。",
+  "observe": "每周记录株高、叶片、花苞和开花日期；花后记录养球与休眠。",
+  "low_carbon": "记录基质、种球/苗木、水肥用量与花期，比较不同处理的损耗。",
+  "sources": [
+   {
+    "title": "郁金香露地应用栽培技术规程",
+    "url": "https://dbba.sacinfo.org.cn/stdDetail/91d160170df359394620944637b548a3bad58cba1af0a2f01756f5c12200bf99",
+    "scope": "协议《杭州 · 郁金香露地应用栽培》原文"
+   },
+   {
+    "title": "郁金香露地应用栽培技术规程",
+    "url": "https://dbba.sacinfo.org.cn/stdDetail/91d160170df359394620944637b548a3bad58cba1af0a2f01756f5c12200bf99",
+    "scope": "协议《杭州 · 郁金香露地应用栽培》原文"
+   },
+   {
+    "title": "郁金香露地应用栽培技术规程",
+    "url": "https://dbba.sacinfo.org.cn/stdDetail/91d160170df359394620944637b548a3bad58cba1af0a2f01756f5c12200bf99",
+    "scope": "协议《杭州 · 郁金香露地应用栽培》原文"
+   }
+  ],
+  "trial": null
+ },
+ "hyacinth": {
+  "balcony_start": {
+   "today": "选大而充实的球根；秋季栽植前分离母球周围子球，另行栽植。",
+   "observe_next": "每周记录叶片数、花苞与开花日期，拍照对照。"
+  },
+  "balcony_goal": "看到第一朵花，记录花期与花后处理。",
+  "family": "天门冬科",
+  "family_latin": "Asparagaceae",
+  "genus": "风信子属",
+  "genus_latin": "Hyacinthus",
+  "scientific_name": "Hyacinthus orientalis",
+  "accepted_name": "Hyacinthus orientalis",
+  "taxonomy_note": "科属按常用分类整理；品种名以购买标签为准。",
+  "taxonomy_url": "https://www.gbif.org/species/search?q=Hyacinthus%20orientalis",
+  "taxonomy_extra": null,
+  "relations": {},
+  "planting": "选大而充实的球根；秋季栽植前分离母球周围子球，另行栽植。；10～11 月瓶内装水（可放少量木炭），球根放瓶口、底部不接触水；冷凉黑暗处约 1 个月发根，后移光亮处；每 3～4 天换水。",
+  "care": "水养期间每 3～4 天换一次水；水培发根期放冷凉黑暗处约 1 个月，后移光亮处。；土培管理同郁金香；栽培后期控制水肥，避免鳞茎裂底腐烂。",
+  "harvest": "及时采收鳞茎；贮藏环境干燥凉爽、分层摊放通风；鳞茎不宜留土中越夏，须挖起贮藏。",
+  "observe": "每周记录株高、叶片、花苞和开花日期；花后记录养球与休眠。",
+  "low_carbon": "记录基质、种球/苗木、水肥用量与花期，比较不同处理的损耗。",
+  "sources": [
+   {
+    "title": "风信子",
+    "url": "http://lyj.hunan.gov.cn/lyj/tslm_71206/lykp/syjs/201512/t20151227_2620412.html",
+    "scope": "协议《家庭阳台 · 风信子水培与土培》原文"
+   },
+   {
+    "title": "风信子",
+    "url": "http://lyj.hunan.gov.cn/lyj/tslm_71206/lykp/syjs/201512/t20151227_2620412.html",
+    "scope": "协议《家庭阳台 · 风信子水培与土培》原文"
+   },
+   {
+    "title": "风信子",
+    "url": "http://lyj.hunan.gov.cn/lyj/tslm_71206/lykp/syjs/201512/t20151227_2620412.html",
+    "scope": "协议《家庭阳台 · 风信子水培与土培》原文"
+   }
+  ],
+  "trial": null
+ },
+ "daffodil": {
+  "balcony_start": {
+   "today": "选直径 4～5 cm 的种球；用疏松排水、富含腐殖质的砂质土。",
+   "observe_next": "每周记录叶片数、花苞与开花日期，拍照对照。"
+  },
+  "balcony_goal": "看到第一朵花，记录花期与花后处理。",
+  "family": "石蒜科",
+  "family_latin": "Amaryllidaceae",
+  "genus": "水仙属",
+  "genus_latin": "Narcissus",
+  "scientific_name": "Narcissus pseudonarcissus",
+  "accepted_name": "Narcissus pseudonarcissus",
+  "taxonomy_note": "科属按常用分类整理；品种名以购买标签为准。",
+  "taxonomy_url": "https://www.gbif.org/species/search?q=Narcissus%20pseudonarcissus",
+  "taxonomy_extra": null,
+  "relations": {},
+  "planting": "选直径 4～5 cm 的种球；用疏松排水、富含腐殖质的砂质土。；9～10 月种球（上海）；盆栽覆土按球高约 2 倍（建议）。",
+  "care": "生长期可多浇水；花期保持土壤湿润；花后减少浇水。；出苗后、出花前、出花后各施 1 次肥；地栽前施腐熟有机肥作基肥。",
+  "harvest": "花后保留叶片养球、及时剪残花，记录花期。",
+  "observe": "每周记录株高、叶片、花苞和开花日期；花后记录养球与休眠。",
+  "low_carbon": "记录基质、种球/苗木、水肥用量与花期，比较不同处理的损耗。",
+  "sources": [
+   {
+    "title": "什么是喇叭水仙？",
+    "url": "https://nyncw.sh.gov.cn/bwbdzzl/20190117/0009-112027.html",
+    "scope": "协议《上海 · 洋水仙阳台盆栽》原文"
+   },
+   {
+    "title": "什么是喇叭水仙？",
+    "url": "https://nyncw.sh.gov.cn/bwbdzzl/20190117/0009-112027.html",
+    "scope": "协议《上海 · 洋水仙阳台盆栽》原文"
+   },
+   {
+    "title": "什么是喇叭水仙？",
+    "url": "https://nyncw.sh.gov.cn/bwbdzzl/20190117/0009-112027.html",
+    "scope": "协议《上海 · 洋水仙阳台盆栽》原文"
+   }
+  ],
+  "trial": null
+ },
+ "narcissus": {
+  "balcony_start": {
+   "today": "按 4.1 选种球分级、备好栽植地；开槽深 8～12 cm、宽 8～10 cm，行距 30 cm。",
+   "observe_next": "每周记录叶片数、花苞与开花日期，拍照对照。"
+  },
+  "balcony_goal": "看到第一朵花，记录花期与花后处理。",
+  "family": "石蒜科",
+  "family_latin": "Amaryllidaceae",
+  "genus": "水仙属",
+  "genus_latin": "Narcissus",
+  "scientific_name": "Narcissus tazetta var. chinensis",
+  "accepted_name": "Narcissus tazetta var. chinensis",
+  "taxonomy_note": "科属按常用分类整理；品种名以购买标签为准。",
+  "taxonomy_url": "https://www.gbif.org/species/search?q=Narcissus%20tazetta%20var.%20chinensis",
+  "taxonomy_extra": null,
+  "relations": {},
+  "planting": "按 4.1 选种球分级、备好栽植地；开槽深 8～12 cm、宽 8～10 cm，行距 30 cm。；9 月下旬～10 月下旬，日均温稳定 22℃以下时定植。",
+  "care": "定植后灌溉按 4.3.1；家庭水培 2～3 天换水（建议）。；定植后管理 4.3.3 追肥（原文）；家庭水培一般不需施肥（编辑提示）。",
+  "harvest": "按 5.1 采收；商品球贮存温度 25～28℃、相对湿度 60%～70%。；贮存期间每 5～7 天检查 1 次，挑出病球；7 月中下旬烟熏促花（原文 5.2）。",
+  "observe": "每周记录株高、叶片、花苞和开花日期；花后记录养球与休眠。",
+  "low_carbon": "记录基质、种球/苗木、水肥用量与花期，比较不同处理的损耗。",
+  "sources": [
+   {
+    "title": "崇明水仙生产技术规程",
+    "url": "https://dbba.sacinfo.org.cn/stdDetail/b4f5a5ece7a6ee9fce3a986897dd20e9ec9d4fb69c16ab6f06a788e6d4632e34",
+    "scope": "协议《上海 · 崇明水仙生产参考》原文"
+   },
+   {
+    "title": "崇明水仙生产技术规程",
+    "url": "https://dbba.sacinfo.org.cn/stdDetail/b4f5a5ece7a6ee9fce3a986897dd20e9ec9d4fb69c16ab6f06a788e6d4632e34",
+    "scope": "协议《上海 · 崇明水仙生产参考》原文"
+   },
+   {
+    "title": "崇明水仙生产技术规程",
+    "url": "https://dbba.sacinfo.org.cn/stdDetail/b4f5a5ece7a6ee9fce3a986897dd20e9ec9d4fb69c16ab6f06a788e6d4632e34",
+    "scope": "协议《上海 · 崇明水仙生产参考》原文"
+   }
+  ],
+  "trial": null
+ },
+ "cyclamen": {
+  "balcony_start": {
+   "today": "按花型选容器口径；小花型用细泥炭，中大花型用较粗泥炭。",
+   "observe_next": "每周记录叶片数、花苞与开花日期，拍照对照。"
+  },
+  "balcony_goal": "看到第一朵花，记录花期与花后处理。",
+  "family": "报春花科",
+  "family_latin": "Primulaceae",
+  "genus": "仙客来属",
+  "genus_latin": "Cyclamen",
+  "scientific_name": "Cyclamen persicum",
+  "accepted_name": "Cyclamen persicum",
+  "taxonomy_note": "科属按常用分类整理；品种名以购买标签为准。",
+  "taxonomy_url": "https://www.gbif.org/species/search?q=Cyclamen%20persicum",
+  "taxonomy_extra": null,
+  "relations": {},
+  "planting": "按花型选容器口径；小花型用细泥炭，中大花型用较粗泥炭。；去病残叶、保根系完整，栽入新盆；按表 2 环境管理。",
+  "care": "上盆后按表 2 环境管理；越夏减少水肥、上午浇水、少浇勤浇（原文 8.2）。；按表 2 肥水管理；越夏减少水肥。",
+  "harvest": "花后保留叶片养球、及时剪残花，记录花期。",
+  "observe": "每周记录株高、叶片、花苞和开花日期；花后记录养球与休眠。",
+  "low_carbon": "记录基质、种球/苗木、水肥用量与花期，比较不同处理的损耗。",
+  "sources": [
+   {
+    "title": "仙客来",
+    "url": "https://hbba.sacinfo.org.cn/portal/download/b6d405ac24c3897eb8d08ea42672360714aada6518a7b31e91c021843b26fcea",
+    "scope": "协议《家庭阳台 · 仙客来盆花》原文"
+   },
+   {
+    "title": "仙客来",
+    "url": "https://hbba.sacinfo.org.cn/portal/download/b6d405ac24c3897eb8d08ea42672360714aada6518a7b31e91c021843b26fcea",
+    "scope": "协议《家庭阳台 · 仙客来盆花》原文"
+   },
+   {
+    "title": "仙客来",
+    "url": "https://hbba.sacinfo.org.cn/portal/download/b6d405ac24c3897eb8d08ea42672360714aada6518a7b31e91c021843b26fcea",
+    "scope": "协议《家庭阳台 · 仙客来盆花》原文"
+   }
+  ],
+  "trial": null
+ },
+ "rose": {
+  "balcony_start": {
+   "today": "阳台选微型月季等株型适合的品种（原文列微型月季适合窗台）；放在向阳、背风、空气流通处。",
+   "observe_next": "每周记录叶片数、花苞与开花日期，拍照对照。"
+  },
+  "balcony_goal": "看到第一朵花，记录花期与花后处理。",
+  "family": "蔷薇科",
+  "family_latin": "Rosaceae",
+  "genus": "蔷薇属",
+  "genus_latin": "Rosa",
+  "scientific_name": "Rosa chinensis",
+  "accepted_name": "Rosa chinensis",
+  "taxonomy_note": "科属按常用分类整理；品种名以购买标签为准。",
+  "taxonomy_url": "https://www.gbif.org/species/search?q=Rosa%20chinensis",
+  "taxonomy_extra": null,
+  "relations": {},
+  "planting": "阳台选微型月季等株型适合的品种（原文列微型月季适合窗台）；放在向阳、背风、空气流通处。；用 pH 6～6.8、疏松排水、富含腐殖质的土壤；栽植时扶正植株、填土、轻提使根系舒展、浇透水。",
+  "care": "根部保持湿润但不积水；清晨浇水，酷暑傍晚浇。；5 月大量开花前、6 月底花后、10 月开花前追肥；薄肥勤施每半月一次；7 月中旬至 8 月中旬、10 月花后至入冬前不追肥。；清晨浇水使叶片及时晒干，减轻黑斑病发生。",
+  "harvest": "花后保留叶片养球、及时剪残花，记录花期。",
+  "observe": "每周记录株高、叶片、花苞和开花日期；花后记录养球与休眠。",
+  "low_carbon": "记录基质、种球/苗木、水肥用量与花期，比较不同处理的损耗。",
+  "sources": [
+   {
+    "title": "月季花的栽培技术及其管理",
+    "url": "https://lyj.hunan.gov.cn/lyj/tslm_71206/lykp/syjs/201512/t20151227_2606486.html",
+    "scope": "协议《家庭阳台 · 月季盆栽养护（参考省级林业部门指导）》原文"
+   },
+   {
+    "title": "月季花的栽培技术及其管理",
+    "url": "https://lyj.hunan.gov.cn/lyj/tslm_71206/lykp/syjs/201512/t20151227_2606486.html",
+    "scope": "协议《家庭阳台 · 月季盆栽养护（参考省级林业部门指导）》原文"
+   },
+   {
+    "title": "月季花的栽培技术及其管理",
+    "url": "https://lyj.hunan.gov.cn/lyj/tslm_71206/lykp/syjs/201512/t20151227_2606486.html",
+    "scope": "协议《家庭阳台 · 月季盆栽养护（参考省级林业部门指导）》原文"
+   }
+  ],
+  "trial": null
+ },
+ "hydrangea": {
+  "balcony_start": {
+   "today": "选株型紧凑、无病虫害的盆栽绣球；用疏松、肥沃、排水透气良好的基质。",
+   "observe_next": "每周记录叶片数、花苞与开花日期，拍照对照。"
+  },
+  "balcony_goal": "看到第一朵花，记录花期与花后处理。",
+  "family": "绣球科",
+  "family_latin": "Hydrangeaceae",
+  "genus": "绣球属",
+  "genus_latin": "Hydrangea",
+  "scientific_name": "Hydrangea macrophylla",
+  "accepted_name": "Hydrangea macrophylla",
+  "taxonomy_note": "科属按常用分类整理；品种名以购买标签为准。",
+  "taxonomy_url": "https://www.gbif.org/species/search?q=Hydrangea%20macrophylla",
+  "taxonomy_extra": null,
+  "relations": {},
+  "planting": "选株型紧凑、无病虫害的盆栽绣球；用疏松、肥沃、排水透气良好的基质。；冷库 2～10℃，按原文进行低温处理。",
+  "care": "缓苗后浇透水，日常 5～7 天浇 1 次；冬季保持土壤湿润（原文 7.2.4）。；每 7～10 天施 1 次稀释 900 倍的肥（原文 7.2.5）。；病虫害防治按原文第 8 章。",
+  "harvest": "花后保留叶片养球、及时剪残花，记录花期。",
+  "observe": "每周记录株高、叶片、花苞和开花日期；花后记录养球与休眠。",
+  "low_carbon": "记录基质、种球/苗木、水肥用量与花期，比较不同处理的损耗。",
+  "sources": [
+   {
+    "title": "绣球花期调控技术规范",
+    "url": "https://dbba.sacinfo.org.cn/stdDetail/522e308c897eab16c0e66878c5bd38317d924fe599b07075ec0d7a9ab9eff465",
+    "scope": "协议《陕西 · 绣球花期调控参考》原文"
+   },
+   {
+    "title": "绣球花期调控技术规范",
+    "url": "https://dbba.sacinfo.org.cn/stdDetail/522e308c897eab16c0e66878c5bd38317d924fe599b07075ec0d7a9ab9eff465",
+    "scope": "协议《陕西 · 绣球花期调控参考》原文"
+   },
+   {
+    "title": "绣球花期调控技术规范",
+    "url": "https://dbba.sacinfo.org.cn/stdDetail/522e308c897eab16c0e66878c5bd38317d924fe599b07075ec0d7a9ab9eff465",
+    "scope": "协议《陕西 · 绣球花期调控参考》原文"
+   }
+  ],
+  "trial": null
+ },
+ "jasmine": {
+  "balcony_start": {
+   "today": "喜炎热、潮湿、通风透气，需充足光照；畏寒，冬季入室朝南。",
+   "observe_next": "每周记录叶片数、花苞与开花日期，拍照对照。"
+  },
+  "balcony_goal": "看到第一朵花，记录花期与花后处理。",
+  "family": "木犀科",
+  "family_latin": "Oleaceae",
+  "genus": "素馨属",
+  "genus_latin": "Jasminum",
+  "scientific_name": "Jasminum sambac",
+  "accepted_name": "Jasminum sambac",
+  "taxonomy_note": "科属按常用分类整理；品种名以购买标签为准。",
+  "taxonomy_url": "https://www.gbif.org/species/search?q=Jasminum%20sambac",
+  "taxonomy_extra": null,
+  "relations": {},
+  "planting": "喜炎热、潮湿、通风透气，需充足光照；畏寒，冬季入室朝南。；pH 6～6.5 微酸性沙质土；夏季晴天每天早晚各一次，忌积水。",
+  "care": "夏季晴天每天早晚各浇水一次；忌积水。；旺期每月 2 次有机肥+磷钾肥；氮肥过多徒长不开花。；注意螟蛾、介壳虫、红蜘蛛；花期不喷花，雨天避雨。",
+  "harvest": "花后保留叶片养球、及时剪残花，记录花期。",
+  "observe": "每周记录株高、叶片、花苞和开花日期；花后记录养球与休眠。",
+  "low_carbon": "记录基质、种球/苗木、水肥用量与花期，比较不同处理的损耗。",
+  "sources": [
+   {
+    "title": "茉莉花的管理",
+    "url": "https://lyj.hunan.gov.cn/lyj/tslm_71206/lykp/syjs/201512/t20151227_2604404.html",
+    "scope": "协议《家庭阳台 · 茉莉盆栽》原文"
+   },
+   {
+    "title": "茉莉花的管理",
+    "url": "https://lyj.hunan.gov.cn/lyj/tslm_71206/lykp/syjs/201512/t20151227_2604404.html",
+    "scope": "协议《家庭阳台 · 茉莉盆栽》原文"
+   },
+   {
+    "title": "茉莉花的管理",
+    "url": "https://lyj.hunan.gov.cn/lyj/tslm_71206/lykp/syjs/201512/t20151227_2604404.html",
+    "scope": "协议《家庭阳台 · 茉莉盆栽》原文"
+   }
+  ],
+  "trial": null
+ },
+ "bougainvillea": {
+  "balcony_start": {
+   "today": "喜高温强日照，盆栽始终放阳光充足处。",
+   "observe_next": "每周记录叶片数、花苞与开花日期，拍照对照。"
+  },
+  "balcony_goal": "看到第一朵花，记录花期与花后处理。",
+  "family": "紫茉莉科",
+  "family_latin": "Nyctaginaceae",
+  "genus": "叶子花属",
+  "genus_latin": "Bougainvillea",
+  "scientific_name": "Bougainvillea spectabilis",
+  "accepted_name": "Bougainvillea spectabilis",
+  "taxonomy_note": "科属按常用分类整理；品种名以购买标签为准。",
+  "taxonomy_url": "https://www.gbif.org/species/search?q=Bougainvillea%20spectabilis",
+  "taxonomy_extra": null,
+  "relations": {},
+  "planting": "喜高温强日照，盆栽始终放阳光充足处。；春夏季修剪，去内膛枝、纤弱枝、徒长枝；8 月中旬后不再修剪。",
+  "care": "越冬期约 10 天浇一次，不能过湿；开花前控水催花。；控水催花前 45 天追 1:1:1 复合肥（原文全花式催花）。",
+  "harvest": "花后保留叶片养球、及时剪残花，记录花期。",
+  "observe": "每周记录株高、叶片、花苞和开花日期；花后记录养球与休眠。",
+  "low_carbon": "记录基质、种球/苗木、水肥用量与花期，比较不同处理的损耗。",
+  "sources": [
+   {
+    "title": "如何让三角梅盆景多开花",
+    "url": "http://lyj.hunan.gov.cn/tslm_71206/lykp/syjs/201703/t20170316_4103979.html",
+    "scope": "协议《家庭阳台 · 三角梅盆栽》原文"
+   },
+   {
+    "title": "如何让三角梅盆景多开花",
+    "url": "http://lyj.hunan.gov.cn/tslm_71206/lykp/syjs/201703/t20170316_4103979.html",
+    "scope": "协议《家庭阳台 · 三角梅盆栽》原文"
+   },
+   {
+    "title": "如何让三角梅盆景多开花",
+    "url": "http://lyj.hunan.gov.cn/tslm_71206/lykp/syjs/201703/t20170316_4103979.html",
+    "scope": "协议《家庭阳台 · 三角梅盆栽》原文"
+   }
+  ],
+  "trial": null
+ },
+ "pelargonium": {
+  "balcony_start": {
+   "today": "春秋多晒；夏季高温避免暴晒。",
+   "observe_next": "每周记录叶片数、花苞与开花日期，拍照对照。"
+  },
+  "balcony_goal": "看到第一朵花，记录花期与花后处理。",
+  "family": "牻牛儿苗科",
+  "family_latin": "Geraniaceae",
+  "genus": "天竺葵属",
+  "genus_latin": "Pelargonium",
+  "scientific_name": "Pelargonium hortorum",
+  "accepted_name": "Pelargonium hortorum",
+  "taxonomy_note": "科属按常用分类整理；品种名以购买标签为准。",
+  "taxonomy_url": "https://www.gbif.org/species/search?q=Pelargonium%20hortorum",
+  "taxonomy_extra": null,
+  "relations": {},
+  "planting": "春秋多晒；夏季高温避免暴晒。；沙质土；见干见湿，忌积水。",
+  "care": "喜燥恶湿，见干见湿；忌积水闷根。；忌一次施肥过多；氮肥过量徒长不开花。；夏季高温避免暴晒；大风大雨注意防护。",
+  "harvest": "花后保留叶片养球、及时剪残花，记录花期。",
+  "observe": "每周记录株高、叶片、花苞和开花日期；花后记录养球与休眠。",
+  "low_carbon": "记录基质、种球/苗木、水肥用量与花期，比较不同处理的损耗。",
+  "sources": [
+   {
+    "title": "每天认识一种植物——天竺葵",
+    "url": "http://www.isenlin.cn/shidi/sf_6728352ABEE64273A455C6C499CD23D4_209_7505ED03741.html",
+    "scope": "协议《家庭阳台 · 天竺葵盆栽》原文"
+   },
+   {
+    "title": "每天认识一种植物——天竺葵",
+    "url": "http://www.isenlin.cn/shidi/sf_6728352ABEE64273A455C6C499CD23D4_209_7505ED03741.html",
+    "scope": "协议《家庭阳台 · 天竺葵盆栽》原文"
+   },
+   {
+    "title": "每天认识一种植物——天竺葵",
+    "url": "http://www.isenlin.cn/shidi/sf_6728352ABEE64273A455C6C499CD23D4_209_7505ED03741.html",
+    "scope": "协议《家庭阳台 · 天竺葵盆栽》原文"
+   }
+  ],
+  "trial": null
+ },
+ "phalaenopsis": {
+  "balcony_start": {
+   "today": "白天 25～28℃、晚间 18～20℃；花芽分化 15～18℃；夏季 36℃以上、冬季 10℃以下停止生长。",
+   "observe_next": "每周记录叶片数、花苞与开花日期，拍照对照。"
+  },
+  "balcony_goal": "看到第一朵花，记录花期与花后处理。",
+  "family": "兰科",
+  "family_latin": "Orchidaceae",
+  "genus": "蝴蝶兰属",
+  "genus_latin": "Phalaenopsis",
+  "scientific_name": "Phalaenopsis aphrodite",
+  "accepted_name": "Phalaenopsis aphrodite",
+  "taxonomy_note": "科属按常用分类整理；品种名以购买标签为准。",
+  "taxonomy_url": "https://www.gbif.org/species/search?q=Phalaenopsis%20aphrodite",
+  "taxonomy_extra": null,
+  "relations": {},
+  "planting": "白天 25～28℃、晚间 18～20℃；花芽分化 15～18℃；夏季 36℃以上、冬季 10℃以下停止生长。；水草浸泡甩干后使用；移栽不包裹心叶，包裹松紧适宜；随生长换水草、换大盆。",
+  "care": "喜湿忌积水；浇到盆底流出，叶心不积水。；薄肥勤施（原文科普）。；温室通风、清洁，病虫害防治按标准/原文。",
+  "harvest": "花后保留叶片养球、及时剪残花，记录花期。",
+  "observe": "每周记录株高、叶片、花苞和开花日期；花后记录养球与休眠。",
+  "low_carbon": "记录基质、种球/苗木、水肥用量与花期，比较不同处理的损耗。",
+  "sources": [
+   {
+    "title": "蝴蝶兰日光温室的栽培技术",
+    "url": "https://lyj.yzcity.gov.cn/lyj/031001/201602/fac21af572b14eb694cc754a1e1445a7.shtml",
+    "scope": "协议《永州 · 蝴蝶兰温室栽培参考》原文"
+   },
+   {
+    "title": "蝴蝶兰日光温室的栽培技术",
+    "url": "https://lyj.yzcity.gov.cn/lyj/031001/201602/fac21af572b14eb694cc754a1e1445a7.shtml",
+    "scope": "协议《永州 · 蝴蝶兰温室栽培参考》原文"
+   },
+   {
+    "title": "蝴蝶兰日光温室的栽培技术",
+    "url": "https://lyj.yzcity.gov.cn/lyj/031001/201602/fac21af572b14eb694cc754a1e1445a7.shtml",
+    "scope": "协议《永州 · 蝴蝶兰温室栽培参考》原文"
+   }
+  ],
+  "trial": null
+ },
+ "kalanchoe": {
+  "balcony_start": {
+   "today": "腐叶土、园土、河沙等量配合。",
+   "observe_next": "每周记录叶片数、花苞与开花日期，拍照对照。"
+  },
+  "balcony_goal": "看到第一朵花，记录花期与花后处理。",
+  "family": "景天科",
+  "family_latin": "Crassulaceae",
+  "genus": "伽蓝菜属",
+  "genus_latin": "Kalanchoe",
+  "scientific_name": "Kalanchoe blossfeldiana",
+  "accepted_name": "Kalanchoe blossfeldiana",
+  "taxonomy_note": "科属按常用分类整理；品种名以购买标签为准。",
+  "taxonomy_url": "https://www.gbif.org/species/search?q=Kalanchoe%20blossfeldiana",
+  "taxonomy_extra": null,
+  "relations": {},
+  "planting": "腐叶土、园土、河沙等量配合。；以扦插为主，枝插/叶插均可，春秋为宜。",
+  "care": "耐旱，间干间湿，不宜浇水过多。；生长旺期每月 1 次含磷高的液肥。",
+  "harvest": "花后保留叶片养球、及时剪残花，记录花期。",
+  "observe": "每周记录株高、叶片、花苞和开花日期；花后记录养球与休眠。",
+  "low_carbon": "记录基质、种球/苗木、水肥用量与花期，比较不同处理的损耗。",
+  "sources": [
+   {
+    "title": "长寿花的栽培",
+    "url": "http://lyj.hunan.gov.cn/lyj/tslm_71206/lykp/syjs/201512/t20151227_2619144.html",
+    "scope": "协议《家庭阳台 · 长寿花盆栽》原文"
+   },
+   {
+    "title": "长寿花的栽培",
+    "url": "http://lyj.hunan.gov.cn/lyj/tslm_71206/lykp/syjs/201512/t20151227_2619144.html",
+    "scope": "协议《家庭阳台 · 长寿花盆栽》原文"
+   },
+   {
+    "title": "长寿花的栽培",
+    "url": "http://lyj.hunan.gov.cn/lyj/tslm_71206/lykp/syjs/201512/t20151227_2619144.html",
+    "scope": "协议《家庭阳台 · 长寿花盆栽》原文"
+   }
+  ],
+  "trial": null
+ }
+}

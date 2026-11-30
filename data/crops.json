@@ -1,0 +1,1993 @@
+[
+  {
+    "key": "lettuce",
+    "name": "生菜",
+    "category": "叶菜类",
+    "aliases": [
+      "叶用莴苣"
+    ],
+    "botanical": "Lactuca sativa",
+    "description": "生菜档案汇集散叶和结球类型的区域种植资料。查看协议时可按栽培类型与地域挑选。",
+    "priority": true
+  },
+  {
+    "key": "bok-choy",
+    "name": "小白菜",
+    "category": "叶菜类",
+    "aliases": [
+      "不结球白菜"
+    ],
+    "botanical": "Brassica rapa",
+    "description": "本档案收录以不结球叶菜为主的小白菜。",
+    "priority": true
+  },
+  {
+    "key": "napa-cabbage",
+    "name": "大白菜",
+    "category": "叶菜类",
+    "aliases": [
+      "结球白菜"
+    ],
+    "botanical": "Brassica rapa",
+    "description": "本档案收录以叶球为采收对象的大白菜。",
+    "priority": true
+  },
+  {
+    "key": "spinach",
+    "name": "菠菜",
+    "category": "叶菜类",
+    "aliases": [],
+    "botanical": "Spinacia oleracea",
+    "description": "按季节和地区查看菠菜的种植资料。",
+    "priority": true
+  },
+  {
+    "key": "stem-lettuce-leaf",
+    "name": "油麦菜",
+    "category": "叶菜类",
+    "aliases": [],
+    "botanical": "",
+    "description": "",
+    "priority": false
+  },
+  {
+    "key": "water-spinach",
+    "name": "空心菜",
+    "category": "叶菜类",
+    "aliases": [
+      "蕹菜",
+      "通菜"
+    ],
+    "botanical": "Ipomoea aquatica",
+    "description": "空心菜档案保留不同种植环境的资料。",
+    "priority": true
+  },
+  {
+    "key": "crown-daisy",
+    "name": "茼蒿",
+    "category": "叶菜类",
+    "aliases": [],
+    "botanical": "",
+    "description": "",
+    "priority": false
+  },
+  {
+    "key": "mustard-greens",
+    "name": "芥菜",
+    "category": "叶菜类",
+    "aliases": [],
+    "botanical": "",
+    "description": "",
+    "priority": false
+  },
+  {
+    "key": "amaranth",
+    "name": "苋菜",
+    "category": "叶菜类",
+    "aliases": [],
+    "botanical": "",
+    "description": "",
+    "priority": false
+  },
+  {
+    "key": "celery",
+    "name": "芹菜",
+    "category": "叶菜类",
+    "aliases": [],
+    "botanical": "",
+    "description": "",
+    "priority": false
+  },
+  {
+    "key": "garlic-chives",
+    "name": "韭菜",
+    "category": "叶菜类",
+    "aliases": [],
+    "botanical": "",
+    "description": "",
+    "priority": false
+  },
+  {
+    "key": "kale",
+    "name": "羽衣甘蓝",
+    "category": "叶菜类",
+    "aliases": [],
+    "botanical": "",
+    "description": "",
+    "priority": false
+  },
+  {
+    "key": "tomato",
+    "name": "番茄",
+    "category": "茄果类",
+    "aliases": [
+      "西红柿"
+    ],
+    "botanical": "Solanum lycopersicum",
+    "description": "番茄档案按品种、露地和设施条件组织种植资料。",
+    "priority": true
+  },
+  {
+    "key": "cherry-tomato",
+    "name": "樱桃番茄",
+    "category": "茄果类",
+    "aliases": [],
+    "botanical": "",
+    "description": "",
+    "priority": false
+  },
+  {
+    "key": "eggplant",
+    "name": "茄子",
+    "category": "茄果类",
+    "aliases": [],
+    "botanical": "",
+    "description": "",
+    "priority": false
+  },
+  {
+    "key": "chili-pepper",
+    "name": "辣椒",
+    "category": "茄果类",
+    "aliases": [],
+    "botanical": "Capsicum spp.",
+    "description": "本档案以辛辣型辣椒为主，甜椒另列。",
+    "priority": true
+  },
+  {
+    "key": "sweet-pepper",
+    "name": "甜椒",
+    "category": "茄果类",
+    "aliases": [],
+    "botanical": "",
+    "description": "",
+    "priority": false
+  },
+  {
+    "key": "cucumber",
+    "name": "黄瓜",
+    "category": "瓜类",
+    "aliases": [],
+    "botanical": "Cucumis sativus",
+    "description": "黄瓜档案区分露地和设施栽培资料。",
+    "priority": true
+  },
+  {
+    "key": "luffa",
+    "name": "丝瓜",
+    "category": "瓜类",
+    "aliases": [],
+    "botanical": "",
+    "description": "",
+    "priority": false
+  },
+  {
+    "key": "bitter-melon",
+    "name": "苦瓜",
+    "category": "瓜类",
+    "aliases": [],
+    "botanical": "",
+    "description": "",
+    "priority": false
+  },
+  {
+    "key": "wax-gourd",
+    "name": "冬瓜",
+    "category": "瓜类",
+    "aliases": [],
+    "botanical": "",
+    "description": "",
+    "priority": false
+  },
+  {
+    "key": "pumpkin",
+    "name": "南瓜",
+    "category": "瓜类",
+    "aliases": [],
+    "botanical": "",
+    "description": "",
+    "priority": false
+  },
+  {
+    "key": "zucchini",
+    "name": "西葫芦",
+    "category": "瓜类",
+    "aliases": [],
+    "botanical": "",
+    "description": "",
+    "priority": false
+  },
+  {
+    "key": "chayote",
+    "name": "佛手瓜",
+    "category": "瓜类",
+    "aliases": [],
+    "botanical": "",
+    "description": "",
+    "priority": false
+  },
+  {
+    "key": "bottle-gourd",
+    "name": "瓠瓜",
+    "category": "瓜类",
+    "aliases": [],
+    "botanical": "",
+    "description": "",
+    "priority": false
+  },
+  {
+    "key": "daikon",
+    "name": "白萝卜",
+    "category": "根茎薯芋类",
+    "aliases": [],
+    "botanical": "Raphanus sativus",
+    "description": "本档案收录以白色肉质根为采收对象的萝卜。",
+    "priority": true
+  },
+  {
+    "key": "carrot",
+    "name": "胡萝卜",
+    "category": "根茎薯芋类",
+    "aliases": [],
+    "botanical": "",
+    "description": "",
+    "priority": false
+  },
+  {
+    "key": "potato",
+    "name": "马铃薯",
+    "category": "根茎薯芋类",
+    "aliases": [],
+    "botanical": "",
+    "description": "",
+    "priority": false
+  },
+  {
+    "key": "sweet-potato",
+    "name": "红薯",
+    "category": "根茎薯芋类",
+    "aliases": [],
+    "botanical": "",
+    "description": "",
+    "priority": false
+  },
+  {
+    "key": "taro",
+    "name": "芋头",
+    "category": "根茎薯芋类",
+    "aliases": [],
+    "botanical": "",
+    "description": "",
+    "priority": false
+  },
+  {
+    "key": "chinese-yam",
+    "name": "山药",
+    "category": "根茎薯芋类",
+    "aliases": [],
+    "botanical": "",
+    "description": "",
+    "priority": false
+  },
+  {
+    "key": "ginger",
+    "name": "生姜",
+    "category": "根茎薯芋类",
+    "aliases": [],
+    "botanical": "",
+    "description": "",
+    "priority": false
+  },
+  {
+    "key": "stem-lettuce",
+    "name": "莴笋",
+    "category": "根茎薯芋类",
+    "aliases": [],
+    "botanical": "",
+    "description": "",
+    "priority": false
+  },
+  {
+    "key": "lotus-root",
+    "name": "莲藕",
+    "category": "根茎薯芋类",
+    "aliases": [],
+    "botanical": "",
+    "description": "",
+    "priority": false
+  },
+  {
+    "key": "green-bean",
+    "name": "四季豆",
+    "category": "豆类",
+    "aliases": [
+      "菜豆"
+    ],
+    "botanical": "Phaseolus vulgaris",
+    "description": "本档案以嫩荚为主要采收对象的菜豆为主。",
+    "priority": true
+  },
+  {
+    "key": "yardlong-bean",
+    "name": "豇豆",
+    "category": "豆类",
+    "aliases": [],
+    "botanical": "",
+    "description": "",
+    "priority": false
+  },
+  {
+    "key": "pea",
+    "name": "豌豆",
+    "category": "豆类",
+    "aliases": [],
+    "botanical": "",
+    "description": "",
+    "priority": false
+  },
+  {
+    "key": "fava-bean",
+    "name": "蚕豆",
+    "category": "豆类",
+    "aliases": [],
+    "botanical": "",
+    "description": "",
+    "priority": false
+  },
+  {
+    "key": "edamame",
+    "name": "毛豆",
+    "category": "豆类",
+    "aliases": [],
+    "botanical": "",
+    "description": "",
+    "priority": false
+  },
+  {
+    "key": "hyacinth-bean",
+    "name": "扁豆",
+    "category": "豆类",
+    "aliases": [],
+    "botanical": "",
+    "description": "",
+    "priority": false
+  },
+  {
+    "key": "cabbage",
+    "name": "结球甘蓝",
+    "category": "甘蓝及花菜类",
+    "aliases": [],
+    "botanical": "",
+    "description": "",
+    "priority": false
+  },
+  {
+    "key": "cauliflower",
+    "name": "花椰菜",
+    "category": "甘蓝及花菜类",
+    "aliases": [],
+    "botanical": "",
+    "description": "",
+    "priority": false
+  },
+  {
+    "key": "broccoli",
+    "name": "西兰花",
+    "category": "甘蓝及花菜类",
+    "aliases": [],
+    "botanical": "",
+    "description": "",
+    "priority": false
+  },
+  {
+    "key": "red-cabbage",
+    "name": "紫甘蓝",
+    "category": "甘蓝及花菜类",
+    "aliases": [],
+    "botanical": "",
+    "description": "",
+    "priority": false
+  },
+  {
+    "key": "kohlrabi",
+    "name": "苤蓝",
+    "category": "甘蓝及花菜类",
+    "aliases": [],
+    "botanical": "",
+    "description": "",
+    "priority": false
+  },
+  {
+    "key": "welsh-onion",
+    "name": "大葱",
+    "category": "葱蒜及香辛类",
+    "aliases": [],
+    "botanical": "",
+    "description": "",
+    "priority": false
+  },
+  {
+    "key": "scallion",
+    "name": "小葱",
+    "category": "葱蒜及香辛类",
+    "aliases": [],
+    "botanical": "",
+    "description": "",
+    "priority": false
+  },
+  {
+    "key": "garlic",
+    "name": "大蒜",
+    "category": "葱蒜及香辛类",
+    "aliases": [],
+    "botanical": "",
+    "description": "",
+    "priority": false
+  },
+  {
+    "key": "onion",
+    "name": "洋葱",
+    "category": "葱蒜及香辛类",
+    "aliases": [],
+    "botanical": "",
+    "description": "",
+    "priority": false
+  },
+  {
+    "key": "cilantro",
+    "name": "香菜",
+    "category": "葱蒜及香辛类",
+    "aliases": [],
+    "botanical": "",
+    "description": "",
+    "priority": false
+  },
+  {
+    "key": "perilla",
+    "name": "紫苏",
+    "category": "葱蒜及香辛类",
+    "aliases": [],
+    "botanical": "",
+    "description": "",
+    "priority": false
+  },
+  {
+    "key": "mint",
+    "name": "薄荷",
+    "category": "葱蒜及香辛类",
+    "aliases": [],
+    "botanical": "",
+    "description": "",
+    "priority": false
+  },
+  {
+    "key": "basil",
+    "name": "罗勒",
+    "category": "葱蒜及香辛类",
+    "aliases": [],
+    "botanical": "",
+    "description": "",
+    "priority": false
+  },
+  {
+    "key": "strawberry",
+    "name": "草莓",
+    "category": "水果类",
+    "aliases": [],
+    "botanical": "Fragaria × ananassa",
+    "description": "浙江阳台家庭试种，从健康带土苗开始，观察开花、坐果与采收。",
+    "image": "",
+    "priority": false
+  },
+  {
+    "key": "mimosa",
+    "name": "含羞草",
+    "category": "观赏植物",
+    "aliases": [
+      "知羞草"
+    ],
+    "botanical": "Mimosa pudica",
+    "description": "豆科含羞草属，触碰叶片即闭合的互动观赏植物。",
+    "priority": false
+  },
+  {
+    "key": "petunia",
+    "name": "矮牵牛",
+    "category": "观赏植物",
+    "aliases": [
+      "碧冬茄"
+    ],
+    "botanical": "Petunia × hybrida",
+    "description": "茄科碧冬茄属，花色丰富的长日照观花植物。",
+    "priority": false
+  },
+  {
+    "key": "marigold",
+    "name": "万寿菊",
+    "category": "观赏植物",
+    "aliases": [
+      "臭芙蓉"
+    ],
+    "botanical": "Tagetes erecta",
+    "description": "菊科万寿菊属，耐热粗放的观花植物，有驱虫作用。",
+    "priority": false
+  },
+  {
+    "key": "blueberry",
+    "name": "蓝莓",
+    "category": "水果类",
+    "aliases": []
+  },
+  {
+    "key": "raspberry",
+    "name": "覆盆子",
+    "category": "水果类",
+    "aliases": [
+      "树莓"
+    ]
+  },
+  {
+    "key": "blackberry",
+    "name": "黑莓",
+    "category": "水果类",
+    "aliases": []
+  },
+  {
+    "key": "fig",
+    "name": "无花果",
+    "category": "水果类",
+    "aliases": []
+  },
+  {
+    "key": "grape",
+    "name": "葡萄",
+    "category": "水果类",
+    "aliases": []
+  },
+  {
+    "key": "passionfruit",
+    "name": "百香果",
+    "category": "水果类",
+    "aliases": [
+      "西番莲"
+    ]
+  },
+  {
+    "key": "pomegranate",
+    "name": "石榴",
+    "category": "水果类",
+    "aliases": []
+  },
+  {
+    "key": "calamondin",
+    "name": "四季橘",
+    "category": "水果类",
+    "aliases": []
+  },
+  {
+    "key": "kumquat",
+    "name": "金柑",
+    "category": "水果类",
+    "aliases": [
+      "金桔"
+    ]
+  },
+  {
+    "key": "lemon",
+    "name": "柠檬",
+    "category": "水果类",
+    "aliases": []
+  },
+  {
+    "key": "apple",
+    "name": "苹果",
+    "category": "水果类",
+    "aliases": []
+  },
+  {
+    "key": "pear",
+    "name": "梨",
+    "category": "水果类",
+    "aliases": []
+  },
+  {
+    "key": "peach",
+    "name": "桃",
+    "category": "水果类",
+    "aliases": []
+  },
+  {
+    "key": "nectarine",
+    "name": "油桃",
+    "category": "水果类",
+    "aliases": []
+  },
+  {
+    "key": "plum",
+    "name": "李",
+    "category": "水果类",
+    "aliases": []
+  },
+  {
+    "key": "apricot",
+    "name": "杏",
+    "category": "水果类",
+    "aliases": []
+  },
+  {
+    "key": "persimmon",
+    "name": "柿",
+    "category": "水果类",
+    "aliases": []
+  },
+  {
+    "key": "sweet-cherry",
+    "name": "甜樱桃",
+    "category": "水果类",
+    "aliases": [
+      "车厘子"
+    ]
+  },
+  {
+    "key": "jujube",
+    "name": "枣",
+    "category": "水果类",
+    "aliases": []
+  },
+  {
+    "key": "kiwifruit",
+    "name": "猕猴桃",
+    "category": "水果类",
+    "aliases": []
+  },
+  {
+    "key": "loquat",
+    "name": "枇杷",
+    "category": "水果类",
+    "aliases": []
+  },
+  {
+    "key": "mulberry",
+    "name": "桑葚",
+    "category": "水果类",
+    "aliases": []
+  },
+  {
+    "key": "chinese-bayberry",
+    "name": "杨梅",
+    "category": "水果类",
+    "aliases": []
+  },
+  {
+    "key": "litchi",
+    "name": "荔枝",
+    "category": "水果类",
+    "aliases": []
+  },
+  {
+    "key": "longan",
+    "name": "龙眼",
+    "category": "水果类",
+    "aliases": []
+  },
+  {
+    "key": "mango",
+    "name": "芒果",
+    "category": "水果类",
+    "aliases": []
+  },
+  {
+    "key": "banana",
+    "name": "香蕉",
+    "category": "水果类",
+    "aliases": []
+  },
+  {
+    "key": "pineapple",
+    "name": "菠萝",
+    "category": "水果类",
+    "aliases": []
+  },
+  {
+    "key": "papaya",
+    "name": "番木瓜",
+    "category": "水果类",
+    "aliases": []
+  },
+  {
+    "key": "guava",
+    "name": "番石榴",
+    "category": "水果类",
+    "aliases": []
+  },
+  {
+    "key": "pitaya",
+    "name": "火龙果",
+    "category": "水果类",
+    "aliases": []
+  },
+  {
+    "key": "avocado",
+    "name": "牛油果",
+    "category": "水果类",
+    "aliases": [
+      "鳄梨"
+    ]
+  },
+  {
+    "key": "pomelo",
+    "name": "柚",
+    "category": "水果类",
+    "aliases": []
+  },
+  {
+    "key": "mandarin",
+    "name": "宽皮柑橘",
+    "category": "水果类",
+    "aliases": []
+  },
+  {
+    "key": "sweet-orange",
+    "name": "甜橙",
+    "category": "水果类",
+    "aliases": []
+  },
+  {
+    "key": "coconut",
+    "name": "椰子",
+    "category": "水果类",
+    "aliases": []
+  },
+  {
+    "key": "durian",
+    "name": "榴莲",
+    "category": "水果类",
+    "aliases": []
+  },
+  {
+    "key": "mangosteen",
+    "name": "山竹",
+    "category": "水果类",
+    "aliases": []
+  },
+  {
+    "key": "rambutan",
+    "name": "红毛丹",
+    "category": "水果类",
+    "aliases": []
+  },
+  {
+    "key": "olive",
+    "name": "油橄榄",
+    "category": "水果类",
+    "aliases": []
+  },
+  {
+    "key": "rosemary",
+    "name": "迷迭香",
+    "category": "葱蒜及香辛类",
+    "aliases": []
+  },
+  {
+    "key": "thyme",
+    "name": "百里香",
+    "category": "葱蒜及香辛类",
+    "aliases": []
+  },
+  {
+    "key": "oregano",
+    "name": "牛至",
+    "category": "葱蒜及香辛类",
+    "aliases": []
+  },
+  {
+    "key": "parsley",
+    "name": "欧芹",
+    "category": "葱蒜及香辛类",
+    "aliases": []
+  },
+  {
+    "key": "dill",
+    "name": "莳萝",
+    "category": "葱蒜及香辛类",
+    "aliases": []
+  },
+  {
+    "key": "sage-herb",
+    "name": "药用鼠尾草",
+    "category": "葱蒜及香辛类",
+    "aliases": []
+  },
+  {
+    "key": "lemongrass",
+    "name": "柠檬草",
+    "category": "葱蒜及香辛类",
+    "aliases": [
+      "香茅"
+    ]
+  },
+  {
+    "key": "turmeric",
+    "name": "姜黄",
+    "category": "葱蒜及香辛类",
+    "aliases": []
+  },
+  {
+    "key": "lemon-balm",
+    "name": "香蜂草",
+    "category": "葱蒜及香辛类",
+    "aliases": []
+  },
+  {
+    "key": "stevia",
+    "name": "甜叶菊",
+    "category": "葱蒜及香辛类",
+    "aliases": []
+  },
+  {
+    "key": "chervil",
+    "name": "细叶芹",
+    "category": "葱蒜及香辛类",
+    "aliases": []
+  },
+  {
+    "key": "arugula",
+    "name": "芝麻菜",
+    "category": "叶菜类",
+    "aliases": []
+  },
+  {
+    "key": "swiss-chard",
+    "name": "叶用甜菜",
+    "category": "叶菜类",
+    "aliases": [
+      "牛皮菜"
+    ]
+  },
+  {
+    "key": "endive",
+    "name": "苦苣",
+    "category": "叶菜类",
+    "aliases": []
+  },
+  {
+    "key": "tatsoi",
+    "name": "塌菜",
+    "category": "叶菜类",
+    "aliases": [
+      "乌塌菜"
+    ]
+  },
+  {
+    "key": "malabar-spinach",
+    "name": "落葵",
+    "category": "叶菜类",
+    "aliases": [
+      "木耳菜"
+    ]
+  },
+  {
+    "key": "watercress",
+    "name": "豆瓣菜",
+    "category": "叶菜类",
+    "aliases": [
+      "西洋菜"
+    ]
+  },
+  {
+    "key": "asparagus",
+    "name": "芦笋",
+    "category": "叶菜类",
+    "aliases": []
+  },
+  {
+    "key": "celtuce-chicory",
+    "name": "菊苣",
+    "category": "叶菜类",
+    "aliases": []
+  },
+  {
+    "key": "leaf-mustard-tuber",
+    "name": "茎瘤芥",
+    "category": "叶菜类",
+    "aliases": [
+      "榨菜"
+    ]
+  },
+  {
+    "key": "okra",
+    "name": "秋葵",
+    "category": "茄果类",
+    "aliases": []
+  },
+  {
+    "key": "ground-cherry",
+    "name": "毛酸浆",
+    "category": "茄果类",
+    "aliases": []
+  },
+  {
+    "key": "watermelon",
+    "name": "西瓜",
+    "category": "瓜类",
+    "aliases": []
+  },
+  {
+    "key": "muskmelon",
+    "name": "甜瓜",
+    "category": "瓜类",
+    "aliases": []
+  },
+  {
+    "key": "snake-gourd",
+    "name": "蛇瓜",
+    "category": "瓜类",
+    "aliases": []
+  },
+  {
+    "key": "cherry-radish",
+    "name": "樱桃萝卜",
+    "category": "根茎薯芋类",
+    "aliases": []
+  },
+  {
+    "key": "beetroot",
+    "name": "根用甜菜",
+    "category": "根茎薯芋类",
+    "aliases": []
+  },
+  {
+    "key": "turnip",
+    "name": "芜菁",
+    "category": "根茎薯芋类",
+    "aliases": []
+  },
+  {
+    "key": "cassava",
+    "name": "木薯",
+    "category": "根茎薯芋类",
+    "aliases": []
+  },
+  {
+    "key": "konjac",
+    "name": "魔芋",
+    "category": "根茎薯芋类",
+    "aliases": []
+  },
+  {
+    "key": "arrowhead",
+    "name": "慈姑",
+    "category": "根茎薯芋类",
+    "aliases": []
+  },
+  {
+    "key": "water-chestnut",
+    "name": "荸荠",
+    "category": "根茎薯芋类",
+    "aliases": []
+  },
+  {
+    "key": "jerusalem-artichoke",
+    "name": "菊芋",
+    "category": "根茎薯芋类",
+    "aliases": []
+  },
+  {
+    "key": "pachyrhizus",
+    "name": "豆薯",
+    "category": "根茎薯芋类",
+    "aliases": []
+  },
+  {
+    "key": "soybean",
+    "name": "大豆",
+    "category": "豆类",
+    "aliases": [
+      "黄豆"
+    ]
+  },
+  {
+    "key": "peanut",
+    "name": "花生",
+    "category": "豆类",
+    "aliases": []
+  },
+  {
+    "key": "mung-bean",
+    "name": "绿豆",
+    "category": "豆类",
+    "aliases": []
+  },
+  {
+    "key": "adzuki",
+    "name": "小豆",
+    "category": "豆类",
+    "aliases": [
+      "赤小豆"
+    ]
+  },
+  {
+    "key": "chickpea",
+    "name": "鹰嘴豆",
+    "category": "豆类",
+    "aliases": []
+  },
+  {
+    "key": "lentil",
+    "name": "兵豆",
+    "category": "豆类",
+    "aliases": [
+      "小扁豆"
+    ]
+  },
+  {
+    "key": "pigeon-pea",
+    "name": "木豆",
+    "category": "豆类",
+    "aliases": []
+  },
+  {
+    "key": "brussels-sprouts",
+    "name": "抱子甘蓝",
+    "category": "甘蓝及花菜类",
+    "aliases": []
+  },
+  {
+    "key": "chinese-broccoli",
+    "name": "芥蓝",
+    "category": "甘蓝及花菜类",
+    "aliases": []
+  },
+  {
+    "key": "romanesco",
+    "name": "宝塔花菜",
+    "category": "甘蓝及花菜类",
+    "aliases": []
+  },
+  {
+    "key": "rice",
+    "name": "水稻",
+    "category": "粮食作物",
+    "aliases": []
+  },
+  {
+    "key": "wheat",
+    "name": "小麦",
+    "category": "粮食作物",
+    "aliases": []
+  },
+  {
+    "key": "maize",
+    "name": "玉米",
+    "category": "粮食作物",
+    "aliases": []
+  },
+  {
+    "key": "barley",
+    "name": "大麦",
+    "category": "粮食作物",
+    "aliases": []
+  },
+  {
+    "key": "oat",
+    "name": "燕麦",
+    "category": "粮食作物",
+    "aliases": []
+  },
+  {
+    "key": "rye",
+    "name": "黑麦",
+    "category": "粮食作物",
+    "aliases": []
+  },
+  {
+    "key": "sorghum",
+    "name": "高粱",
+    "category": "粮食作物",
+    "aliases": []
+  },
+  {
+    "key": "foxtail-millet",
+    "name": "谷子",
+    "category": "粮食作物",
+    "aliases": [
+      "粟"
+    ]
+  },
+  {
+    "key": "proso-millet",
+    "name": "黍",
+    "category": "粮食作物",
+    "aliases": []
+  },
+  {
+    "key": "buckwheat",
+    "name": "荞麦",
+    "category": "粮食作物",
+    "aliases": []
+  },
+  {
+    "key": "tartary-buckwheat",
+    "name": "苦荞",
+    "category": "粮食作物",
+    "aliases": []
+  },
+  {
+    "key": "coix",
+    "name": "薏苡",
+    "category": "粮食作物",
+    "aliases": []
+  },
+  {
+    "key": "quinoa",
+    "name": "藜麦",
+    "category": "粮食作物",
+    "aliases": []
+  },
+  {
+    "key": "rapeseed",
+    "name": "油菜",
+    "category": "油料作物",
+    "aliases": []
+  },
+  {
+    "key": "sesame",
+    "name": "芝麻",
+    "category": "油料作物",
+    "aliases": []
+  },
+  {
+    "key": "oil-sunflower",
+    "name": "油用向日葵",
+    "category": "油料作物",
+    "aliases": []
+  },
+  {
+    "key": "flax",
+    "name": "亚麻",
+    "category": "油料作物",
+    "aliases": []
+  },
+  {
+    "key": "safflower",
+    "name": "红花",
+    "category": "油料作物",
+    "aliases": []
+  },
+  {
+    "key": "oil-camellia",
+    "name": "油茶",
+    "category": "油料作物",
+    "aliases": []
+  },
+  {
+    "key": "oil-palm",
+    "name": "油棕",
+    "category": "油料作物",
+    "aliases": []
+  },
+  {
+    "key": "cotton",
+    "name": "棉花",
+    "category": "纤维及糖料",
+    "aliases": []
+  },
+  {
+    "key": "ramie",
+    "name": "苎麻",
+    "category": "纤维及糖料",
+    "aliases": []
+  },
+  {
+    "key": "jute",
+    "name": "黄麻",
+    "category": "纤维及糖料",
+    "aliases": []
+  },
+  {
+    "key": "sugarcane",
+    "name": "甘蔗",
+    "category": "纤维及糖料",
+    "aliases": []
+  },
+  {
+    "key": "sugar-beet",
+    "name": "糖用甜菜",
+    "category": "纤维及糖料",
+    "aliases": []
+  },
+  {
+    "key": "tea",
+    "name": "茶树",
+    "category": "茶及饮料作物",
+    "aliases": []
+  },
+  {
+    "key": "arabica",
+    "name": "小粒咖啡",
+    "category": "茶及饮料作物",
+    "aliases": []
+  },
+  {
+    "key": "cocoa",
+    "name": "可可",
+    "category": "茶及饮料作物",
+    "aliases": []
+  },
+  {
+    "key": "hops",
+    "name": "啤酒花",
+    "category": "茶及饮料作物",
+    "aliases": []
+  },
+  {
+    "key": "walnut",
+    "name": "核桃",
+    "category": "坚果作物",
+    "aliases": []
+  },
+  {
+    "key": "chestnut",
+    "name": "板栗",
+    "category": "坚果作物",
+    "aliases": []
+  },
+  {
+    "key": "hazelnut",
+    "name": "榛",
+    "category": "坚果作物",
+    "aliases": []
+  },
+  {
+    "key": "almond",
+    "name": "扁桃",
+    "category": "坚果作物",
+    "aliases": []
+  },
+  {
+    "key": "macadamia",
+    "name": "澳洲坚果",
+    "category": "坚果作物",
+    "aliases": []
+  },
+  {
+    "key": "pistachio",
+    "name": "开心果",
+    "category": "坚果作物",
+    "aliases": []
+  },
+  {
+    "key": "cashew",
+    "name": "腰果",
+    "category": "坚果作物",
+    "aliases": []
+  },
+  {
+    "key": "alfalfa",
+    "name": "紫花苜蓿",
+    "category": "牧草及绿肥",
+    "aliases": []
+  },
+  {
+    "key": "ryegrass",
+    "name": "黑麦草",
+    "category": "牧草及绿肥",
+    "aliases": []
+  },
+  {
+    "key": "white-clover",
+    "name": "白三叶",
+    "category": "牧草及绿肥",
+    "aliases": []
+  },
+  {
+    "key": "milk-vetch",
+    "name": "紫云英",
+    "category": "牧草及绿肥",
+    "aliases": []
+  },
+  {
+    "key": "sweet-sorghum",
+    "name": "甜高粱",
+    "category": "牧草及绿肥",
+    "aliases": []
+  },
+  {
+    "key": "napier-grass",
+    "name": "象草",
+    "category": "牧草及绿肥",
+    "aliases": []
+  },
+  {
+    "key": "forage-oat",
+    "name": "饲用燕麦",
+    "category": "牧草及绿肥",
+    "aliases": []
+  },
+  {
+    "key": "pansy",
+    "name": "三色堇",
+    "category": "草本花卉",
+    "aliases": []
+  },
+  {
+    "key": "viola",
+    "name": "角堇",
+    "category": "草本花卉",
+    "aliases": []
+  },
+  {
+    "key": "snapdragon",
+    "name": "金鱼草",
+    "category": "草本花卉",
+    "aliases": []
+  },
+  {
+    "key": "zinnia",
+    "name": "百日菊",
+    "category": "草本花卉",
+    "aliases": [
+      "百日草"
+    ]
+  },
+  {
+    "key": "cosmos",
+    "name": "波斯菊",
+    "category": "草本花卉",
+    "aliases": []
+  },
+  {
+    "key": "coreopsis",
+    "name": "金鸡菊",
+    "category": "草本花卉",
+    "aliases": []
+  },
+  {
+    "key": "calendula",
+    "name": "金盏菊",
+    "category": "草本花卉",
+    "aliases": []
+  },
+  {
+    "key": "nasturtium",
+    "name": "旱金莲",
+    "category": "草本花卉",
+    "aliases": []
+  },
+  {
+    "key": "balsam",
+    "name": "凤仙花",
+    "category": "草本花卉",
+    "aliases": []
+  },
+  {
+    "key": "impatiens",
+    "name": "非洲凤仙",
+    "category": "草本花卉",
+    "aliases": []
+  },
+  {
+    "key": "begonia",
+    "name": "四季秋海棠",
+    "category": "草本花卉",
+    "aliases": [
+      "四季海棠"
+    ]
+  },
+  {
+    "key": "pelargonium",
+    "name": "天竺葵",
+    "category": "草本花卉",
+    "aliases": []
+  },
+  {
+    "key": "vinca",
+    "name": "长春花",
+    "category": "草本花卉",
+    "aliases": []
+  },
+  {
+    "key": "salvia",
+    "name": "一串红",
+    "category": "草本花卉",
+    "aliases": []
+  },
+  {
+    "key": "torenia",
+    "name": "夏堇",
+    "category": "草本花卉",
+    "aliases": []
+  },
+  {
+    "key": "lobelia",
+    "name": "六倍利",
+    "category": "草本花卉",
+    "aliases": []
+  },
+  {
+    "key": "verbena",
+    "name": "美女樱",
+    "category": "草本花卉",
+    "aliases": []
+  },
+  {
+    "key": "gazania",
+    "name": "勋章菊",
+    "category": "草本花卉",
+    "aliases": []
+  },
+  {
+    "key": "dianthus",
+    "name": "石竹",
+    "category": "草本花卉",
+    "aliases": []
+  },
+  {
+    "key": "carnation",
+    "name": "香石竹",
+    "category": "草本花卉",
+    "aliases": [
+      "康乃馨"
+    ]
+  },
+  {
+    "key": "chrysanthemum",
+    "name": "菊花",
+    "category": "草本花卉",
+    "aliases": []
+  },
+  {
+    "key": "osteospermum",
+    "name": "蓝目菊",
+    "category": "草本花卉",
+    "aliases": []
+  },
+  {
+    "key": "sunflower",
+    "name": "观赏向日葵",
+    "category": "草本花卉",
+    "aliases": []
+  },
+  {
+    "key": "strawflower",
+    "name": "蜡菊",
+    "category": "草本花卉",
+    "aliases": []
+  },
+  {
+    "key": "gomphrena",
+    "name": "千日红",
+    "category": "草本花卉",
+    "aliases": []
+  },
+  {
+    "key": "celosia",
+    "name": "鸡冠花",
+    "category": "草本花卉",
+    "aliases": []
+  },
+  {
+    "key": "portulaca",
+    "name": "大花马齿苋",
+    "category": "草本花卉",
+    "aliases": []
+  },
+  {
+    "key": "gaillardia",
+    "name": "天人菊",
+    "category": "草本花卉",
+    "aliases": []
+  },
+  {
+    "key": "lisianthus",
+    "name": "洋桔梗",
+    "category": "草本花卉",
+    "aliases": []
+  },
+  {
+    "key": "chinese-aster",
+    "name": "翠菊",
+    "category": "草本花卉",
+    "aliases": []
+  },
+  {
+    "key": "delphinium",
+    "name": "飞燕草",
+    "category": "草本花卉",
+    "aliases": []
+  },
+  {
+    "key": "lupin",
+    "name": "羽扇豆",
+    "category": "草本花卉",
+    "aliases": []
+  },
+  {
+    "key": "tulip",
+    "name": "郁金香",
+    "category": "球根花卉",
+    "aliases": []
+  },
+  {
+    "key": "hyacinth",
+    "name": "风信子",
+    "category": "球根花卉",
+    "aliases": []
+  },
+  {
+    "key": "narcissus",
+    "name": "中国水仙",
+    "category": "球根花卉",
+    "aliases": []
+  },
+  {
+    "key": "daffodil",
+    "name": "洋水仙",
+    "category": "球根花卉",
+    "aliases": []
+  },
+  {
+    "key": "lily",
+    "name": "百合",
+    "category": "球根花卉",
+    "aliases": []
+  },
+  {
+    "key": "dutch-iris",
+    "name": "荷兰鸢尾",
+    "category": "球根花卉",
+    "aliases": []
+  },
+  {
+    "key": "freesia",
+    "name": "小苍兰",
+    "category": "球根花卉",
+    "aliases": [
+      "香雪兰"
+    ]
+  },
+  {
+    "key": "dahlia",
+    "name": "大丽花",
+    "category": "球根花卉",
+    "aliases": []
+  },
+  {
+    "key": "amaryllis",
+    "name": "朱顶红",
+    "category": "球根花卉",
+    "aliases": []
+  },
+  {
+    "key": "crocus",
+    "name": "番红花",
+    "category": "球根花卉",
+    "aliases": []
+  },
+  {
+    "key": "gladiolus",
+    "name": "唐菖蒲",
+    "category": "球根花卉",
+    "aliases": [
+      "剑兰"
+    ]
+  },
+  {
+    "key": "ranunculus",
+    "name": "花毛茛",
+    "category": "球根花卉",
+    "aliases": []
+  },
+  {
+    "key": "cyclamen",
+    "name": "仙客来",
+    "category": "球根花卉",
+    "aliases": []
+  },
+  {
+    "key": "anemone",
+    "name": "冠状银莲花",
+    "category": "球根花卉",
+    "aliases": []
+  },
+  {
+    "key": "rain-lily",
+    "name": "韭莲",
+    "category": "球根花卉",
+    "aliases": []
+  },
+  {
+    "key": "oxalis",
+    "name": "花酢浆草",
+    "category": "球根花卉",
+    "aliases": []
+  },
+  {
+    "key": "agapanthus",
+    "name": "百子莲",
+    "category": "球根花卉",
+    "aliases": []
+  },
+  {
+    "key": "rose",
+    "name": "月季",
+    "category": "木本花卉",
+    "aliases": []
+  },
+  {
+    "key": "hydrangea",
+    "name": "绣球",
+    "category": "木本花卉",
+    "aliases": []
+  },
+  {
+    "key": "camellia",
+    "name": "山茶",
+    "category": "木本花卉",
+    "aliases": []
+  },
+  {
+    "key": "azalea",
+    "name": "杜鹃",
+    "category": "木本花卉",
+    "aliases": []
+  },
+  {
+    "key": "gardenia",
+    "name": "栀子",
+    "category": "木本花卉",
+    "aliases": []
+  },
+  {
+    "key": "jasmine",
+    "name": "茉莉",
+    "category": "木本花卉",
+    "aliases": []
+  },
+  {
+    "key": "sweet-osmanthus",
+    "name": "桂花",
+    "category": "木本花卉",
+    "aliases": []
+  },
+  {
+    "key": "hibiscus",
+    "name": "朱槿",
+    "category": "木本花卉",
+    "aliases": [
+      "扶桑"
+    ]
+  },
+  {
+    "key": "bougainvillea",
+    "name": "叶子花",
+    "category": "木本花卉",
+    "aliases": [
+      "三角梅"
+    ]
+  },
+  {
+    "key": "chinese-hibiscus",
+    "name": "木槿",
+    "category": "木本花卉",
+    "aliases": []
+  },
+  {
+    "key": "oleander",
+    "name": "夹竹桃",
+    "category": "木本花卉",
+    "aliases": []
+  },
+  {
+    "key": "loropetalum",
+    "name": "红花檵木",
+    "category": "木本花卉",
+    "aliases": []
+  },
+  {
+    "key": "ixora",
+    "name": "龙船花",
+    "category": "木本花卉",
+    "aliases": []
+  },
+  {
+    "key": "peony",
+    "name": "牡丹",
+    "category": "木本花卉",
+    "aliases": []
+  },
+  {
+    "key": "chinese-peony",
+    "name": "芍药",
+    "category": "草本花卉",
+    "aliases": []
+  },
+  {
+    "key": "wintersweet",
+    "name": "蜡梅",
+    "category": "木本花卉",
+    "aliases": []
+  },
+  {
+    "key": "plum-blossom",
+    "name": "梅花",
+    "category": "木本花卉",
+    "aliases": []
+  },
+  {
+    "key": "cherry-blossom",
+    "name": "观赏樱花",
+    "category": "木本花卉",
+    "aliases": []
+  },
+  {
+    "key": "magnolia",
+    "name": "玉兰",
+    "category": "木本花卉",
+    "aliases": []
+  },
+  {
+    "key": "sunflower-tree",
+    "name": "木芙蓉",
+    "category": "木本花卉",
+    "aliases": []
+  },
+  {
+    "key": "lilac",
+    "name": "丁香",
+    "category": "木本花卉",
+    "aliases": []
+  },
+  {
+    "key": "forsythia",
+    "name": "连翘",
+    "category": "木本花卉",
+    "aliases": []
+  },
+  {
+    "key": "lagerstroemia",
+    "name": "紫薇",
+    "category": "木本花卉",
+    "aliases": []
+  },
+  {
+    "key": "clematis",
+    "name": "铁线莲",
+    "category": "藤本花卉",
+    "aliases": []
+  },
+  {
+    "key": "morning-glory",
+    "name": "牵牛花",
+    "category": "藤本花卉",
+    "aliases": []
+  },
+  {
+    "key": "mandevilla",
+    "name": "飘香藤",
+    "category": "藤本花卉",
+    "aliases": []
+  },
+  {
+    "key": "black-eyed-susan-vine",
+    "name": "翼叶山牵牛",
+    "category": "藤本花卉",
+    "aliases": []
+  },
+  {
+    "key": "wisteria",
+    "name": "紫藤",
+    "category": "藤本花卉",
+    "aliases": []
+  },
+  {
+    "key": "trumpet-vine",
+    "name": "凌霄",
+    "category": "藤本花卉",
+    "aliases": []
+  },
+  {
+    "key": "honeysuckle",
+    "name": "忍冬",
+    "category": "藤本花卉",
+    "aliases": []
+  },
+  {
+    "key": "phalaenopsis",
+    "name": "蝴蝶兰",
+    "category": "兰科花卉",
+    "aliases": []
+  },
+  {
+    "key": "cymbidium",
+    "name": "大花蕙兰",
+    "category": "兰科花卉",
+    "aliases": []
+  },
+  {
+    "key": "oncidium",
+    "name": "文心兰",
+    "category": "兰科花卉",
+    "aliases": []
+  },
+  {
+    "key": "dendrobium",
+    "name": "观赏石斛",
+    "category": "兰科花卉",
+    "aliases": []
+  },
+  {
+    "key": "orchid-cattleya",
+    "name": "卡特兰",
+    "category": "兰科花卉",
+    "aliases": []
+  },
+  {
+    "key": "paphiopedilum",
+    "name": "兜兰",
+    "category": "兰科花卉",
+    "aliases": []
+  },
+  {
+    "key": "pothos",
+    "name": "绿萝",
+    "category": "观叶及多肉",
+    "aliases": []
+  },
+  {
+    "key": "monstera",
+    "name": "龟背竹",
+    "category": "观叶及多肉",
+    "aliases": []
+  },
+  {
+    "key": "spider-plant",
+    "name": "吊兰",
+    "category": "观叶及多肉",
+    "aliases": []
+  },
+  {
+    "key": "snake-plant",
+    "name": "虎尾兰",
+    "category": "观叶及多肉",
+    "aliases": []
+  },
+  {
+    "key": "rubber-plant",
+    "name": "橡皮树",
+    "category": "观叶及多肉",
+    "aliases": []
+  },
+  {
+    "key": "zz-plant",
+    "name": "雪铁芋",
+    "category": "观叶及多肉",
+    "aliases": [
+      "金钱树"
+    ]
+  },
+  {
+    "key": "peace-lily",
+    "name": "白鹤芋",
+    "category": "观叶及多肉",
+    "aliases": [
+      "一帆风顺"
+    ]
+  },
+  {
+    "key": "calathea",
+    "name": "观赏竹芋",
+    "category": "观叶及多肉",
+    "aliases": []
+  },
+  {
+    "key": "coleus",
+    "name": "彩叶草",
+    "category": "观叶及多肉",
+    "aliases": []
+  },
+  {
+    "key": "fittonia",
+    "name": "网纹草",
+    "category": "观叶及多肉",
+    "aliases": []
+  },
+  {
+    "key": "boston-fern",
+    "name": "波士顿蕨",
+    "category": "观叶及多肉",
+    "aliases": []
+  },
+  {
+    "key": "maidenhair",
+    "name": "铁线蕨",
+    "category": "观叶及多肉",
+    "aliases": []
+  },
+  {
+    "key": "aloe",
+    "name": "库拉索芦荟",
+    "category": "观叶及多肉",
+    "aliases": []
+  },
+  {
+    "key": "echeveria",
+    "name": "拟石莲花类",
+    "category": "观叶及多肉",
+    "aliases": []
+  },
+  {
+    "key": "jade-plant",
+    "name": "玉树",
+    "category": "观叶及多肉",
+    "aliases": []
+  },
+  {
+    "key": "haworthia",
+    "name": "十二卷类",
+    "category": "观叶及多肉",
+    "aliases": []
+  },
+  {
+    "key": "lithops",
+    "name": "生石花",
+    "category": "观叶及多肉",
+    "aliases": []
+  },
+  {
+    "key": "holiday-cactus",
+    "name": "蟹爪兰",
+    "category": "观叶及多肉",
+    "aliases": []
+  },
+  {
+    "key": "kalanchoe",
+    "name": "长寿花",
+    "category": "观叶及多肉",
+    "aliases": []
+  },
+  {
+    "key": "cactus",
+    "name": "仙人掌类",
+    "category": "观叶及多肉",
+    "aliases": []
+  },
+  {
+    "key": "ornamental-lotus",
+    "name": "观赏荷花",
+    "category": "观赏水生植物",
+    "aliases": []
+  },
+  {
+    "key": "water-lily",
+    "name": "睡莲",
+    "category": "观赏水生植物",
+    "aliases": []
+  },
+  {
+    "key": "pickerelweed",
+    "name": "梭鱼草",
+    "category": "观赏水生植物",
+    "aliases": []
+  }
+]

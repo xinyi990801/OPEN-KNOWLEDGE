@@ -1,0 +1,92 @@
+{% extends 'base.html' %}
+{% block title %}查种植方案 · 知耕{% endblock %}
+{% block content %}
+<div class="wrap page">
+  {% if farm_starter %}
+  <h1>种第一茬自己的蔬菜</h1>
+  <p class="lead">想种菜给自己吃，先了解土壤，再从少量试种开始。</p>
+  <section class="panel section">
+    <h2>第一步 · 了解土壤，再决定怎么养</h2>
+    <ol>
+      <li>先了解地块过去的用途和灌溉水来源。请当地农技人员或检测机构协助确定采样方式和检测项目。</li>
+      <li>肥力检测可从酸碱度、有机质和养分看起。根据报告建议决定是否施用腐熟堆肥或有机肥，并记下材料、用量和复查时间。</li>
+      <li>若有污染疑虑或报告提示风险，先请当地农业农村部门或专业人员评估，再决定是否种食用蔬菜。堆肥用于养护肥力，污染风险需要单独评估。</li>
+    </ol>
+    <div class="actions">
+      {% if site %}<a class="outline" href="{% url 'growing_site' site.pk %}#soil">返回这块地的土壤记录</a>
+      {% else %}
+      <a class="outline" href="{% url 'growing_sites' %}">打开我的地块，记录检测和养护</a>
+      <a class="outline" href="{% url 'growing_site_new' %}?kind=farm">新建农场地块</a>
+      {% endif %}
+    </div>
+    <p class="meta">
+      <a href="https://agri.jl.gov.cn/yw/kjtg/202501/t20250113_3355037.html">测土配方施肥</a>
+      · <a href="https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/trhj/201807/t20180703_446029.shtml">农用地土壤污染风险管控标准</a>
+    </p>
+  </section>
+  {% else %}<h1>查阳台与小院种植方案</h1>{% endif %}
+  <form class="panel editor" method="get">
+    {% if farm_starter %}
+      <h2>第二步 · 按地块查蔬菜方案</h2>
+      <input type="hidden" name="goal" value="farm-home">
+      {% if site %}<p>{{ site.name }} · {{ site.province }} {{ site.city }} {{ site.county }}</p>
+      {% else %}{{ form.city.as_field_group }}{% endif %}
+      {{ form.scenario.as_field_group }}
+      {{ form.crop.as_field_group }}{{ form.date.as_field_group }}
+      <button>找自家吃的种植方案</button>
+    {% else %}
+    {% if by_crop %}
+      <h2>按作物查地区</h2>
+      {{ form.crop.as_field_group }}{{ form.city.as_field_group }}
+    {% else %}
+      <h2>按地区查作物</h2>
+      {{ form.city.as_field_group }}{{ form.crop.as_field_group }}
+    {% endif %}
+    {{ form.variety.as_field_group }}{{ form.date.as_field_group }}
+    <div class="actions">
+      <button name="mode" value="{% if by_crop %}crop{% else %}region{% endif %}">查方案</button>
+      <button class="outline" name="mode" value="{% if by_crop %}region{% else %}crop{% endif %}">{% if by_crop %}切换为按地区查{% else %}切换为按作物查{% endif %}</button>
+    </div>
+    {% endif %}
+  </form>
+  {% if form.is_valid %}
+    <section class="section">
+      <h2>匹配的协议版本</h2>
+      {% if province %}<p>所选地点 {{ province }}{% if site.city %} · {{ site.city }}{% elif values.city %} · {{ values.city }}{% endif %}。省级资料请结合城市和地块条件核实。</p>{% endif %}
+      {% if values.date %}<p>计划日期 {{ values.date|date:"Y-m-d" }}。当前数据不足以自动判断该日是否适种，请查看协议农时。</p>{% endif %}
+      <div class="stack">
+        {% for version in rows %}
+          <div>
+          <a class="protocol-card" href="{% url 'version' version.protocol_id version.number %}">
+            <div><strong>{{ version.document.protocol_title }}</strong>
+            <span class="sub">{{ version.protocol.crop }} · {{ version.document.region.province|default:"地区资料待补" }}{% if version.document.region.city %} · {{ version.document.region.city }}{% endif %}</span>
+            </div><span class="meta">v{{ version.number }} · {{ version.protocol.get_visibility_display }}</span>
+          </a>
+          {% if site and version.document.licensing.modification_allowed and version.protocol.method_id != "supplement" %}
+          <div class="actions"><a class="outline" href="{% url 'copy' version.protocol_id version.number %}?growing_site={{ site.pk }}">复制到这块地</a></div>
+          {% endif %}
+          </div>
+        {% empty %}
+          {% if farm_starter %}
+          <p>目前没有与你所选地点和地块类型匹配的蔬菜方案。选了具体蔬菜的话，可以改为「帮我找蔬菜」再查。</p>
+          {% else %}
+          <p>当前条件下没有匹配的协议版本。可放宽地区、品种或栽培场景条件再查。</p>
+          {% endif %}
+        {% endfor %}
+      </div>
+      {% if not farm_starter %}<a class="outline" href="{% url 'balcony' %}">查看阳台选种参考</a>{% endif %}
+    </section>
+  {% endif %}
+  {% if farm_starter %}
+  <section class="panel section">
+    <h2>种给自己吃，这一茬怎么记</h2>
+    <ol>
+      <li>打开一份方案，先看当地农时、播栽、养护和采收步骤。</li>
+      <li>复制到「我的种植法」，记录品种、播栽日期、施肥和防治等农事。用到投入品时记下名称、日期和用量。</li>
+      <li>记录实际采收的日期和数量。使用过有采收间隔要求的投入品时，按产品标签核对最早可采收日。</li>
+    </ol>
+    <a class="outline" href="{% url 'growing_sites' %}">查看我的地点与种植记录</a>
+  </section>
+  {% endif %}
+</div>
+{% endblock %}

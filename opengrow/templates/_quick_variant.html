@@ -1,0 +1,11 @@
+<form method="get" class="variant-card quick-variant-card">
+  {% for key,value in params.items %}{% if key != 'variant' %}<input type="hidden" name="{{ key }}" value="{{ value }}">{% endif %}{% endfor %}
+  <input type="hidden" name="variant" value="{{ v.key }}">
+  <div class="variant-top"><span class="pill">{{ v.scene_label }}</span>{% if v.scene == setup %}<span class="variant-match">适合你现在</span>{% endif %}<span class="variant-source">{{ v.source_type }}</span></div>
+  <h3>{{ v.name }}</h3><p class="variant-best">{{ v.best_for }}</p>
+  <div class="variant-facts"><span>{{ v.months|join:"、" }} 月</span><span>{{ v.days }} 天</span><span>难度 {% for i in "123"|make_list %}{% if forloop.counter <= v.difficulty %}●{% else %}○{% endif %}{% endfor %}</span></div>
+  <p class="variant-container">{{ v.container }}</p>
+  <ol class="variant-steps">{% for step in v.steps|slice:":3" %}<li>{{ step }}</li>{% endfor %}</ol>
+  <p class="variant-source-note">{{ v.source_title }} · {{ v.source_note }}</p>
+  <div class="variant-actions"><button class="outline">选这套种法</button><a class="variant-edit" href="{% url 'quick_variant_edit' %}?{% for key,value in params.items %}{% if key != 'variant' %}{{ key }}={{ value|urlencode }}&amp;{% endif %}{% endfor %}variant={{ v.key }}">修改</a></div>
+</form>

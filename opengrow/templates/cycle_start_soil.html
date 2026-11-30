@@ -1,0 +1,10 @@
+{% extends 'base.html' %}{% block title %}开始一茬 · 土壤前置处理 · 知耕{% endblock %}{% block content %}
+<div class="wrap page narrow"><p class="crumb"><a href="{% url 'growing_site' site.pk %}">{{ site.name }}</a> / 开始一茬</p>
+<h1>土壤前置处理</h1>
+<p class="lead">第 2 步 / 共 3 步：播栽前做过哪些土壤处理？有现成堆肥也可以直接选。</p>
+<ol class="stepper"><li class="done">1 选方案</li><li class="active">2 土壤前置处理</li><li>3 确认开始</li></ol>
+<form class="panel editor" method="post">{% csrf_token %}{{ form.non_field_errors }}
+{% for field in form %}<div class="field {% if field.field.widget.input_type == 'checkbox' %}check-field{% endif %}">{{ field.label_tag }}{{ field }}{% if field.help_text %}<small>{{ field.help_text }}</small>{% endif %}{{ field.errors }}</div>{% endfor %}
+<p class="meta">还没有堆肥批次？<a href="{% url 'compost_new' %}" target="_blank" rel="noopener">先新建一批（新窗口打开）</a>，回来再选；也可以这次不选，之后再记录。</p>
+<div class="actions"><button>下一步：确认开始</button><a class="outline" href="{% url 'growing_cycle_new' site.pk %}">上一步</a><a class="outline" href="{% url 'growing_site' site.pk %}">取消</a></div></form>
+</div>{% endblock %}

@@ -1,0 +1,12 @@
+{% load static %}<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% block title %}知耕 OpenGrow{% endblock %}</title><link rel="stylesheet" href="{% static 'site.css' %}?v=20261130-v3-1">{% block extra_head %}{% endblock %}<link rel="stylesheet" href="{% static 'field-atlas.css' %}?v=20261130-v3"><link rel="stylesheet" href="{% static 'field-journal.css' %}?v=20261130-v3-10"><link rel="stylesheet" href="{% static 'crop-atlas-v4.css' %}?v=1795998452"></head>
+<body class="field-journal"><header class="top"><div class="wrap nav">
+<a class="brand" href="{% url 'home' %}"><span class="mark" aria-hidden="true"><svg viewBox="0 0 32 32" width="23" height="23"><path d="M16 26V16" fill="none" stroke="#f6f0df" stroke-width="2" stroke-linecap="round"/><path d="M16 19c-4.5-.6-7.5-3.5-8-8 4.6.6 7.4 3.4 8 8Z" fill="none" stroke="#f6f0df" stroke-width="1.8" stroke-linejoin="round"/><path d="M16 16c4.5-.6 7.5-3.5 8-8-4.6.6-7.4 3.4-8 8Z" fill="none" stroke="#f6f0df" stroke-width="1.8" stroke-linejoin="round"/><path d="M10 28h12M13 30.5h6" fill="none" stroke="#f6f0df" stroke-width="1.6" stroke-linecap="round"/></svg></span><span>知耕 <small>OpenGrow</small></span></a>
+<nav aria-label="主导航"><a href="{% url 'home' %}">首页</a><a href="{% url 'map_explore' %}">种植地图</a><a href="{% url 'knowledge' %}">知识库</a><a href="{% url 'community' %}">知识共创</a></nav>
+<div class="account">{% if user.is_authenticated %}<a class="outline" href="{% url 'mine' %}">我的</a><form method="post" action="{% url 'logout' %}">{% csrf_token %}<button class="outline" type="submit">退出</button></form>{% else %}<a class="outline" href="{% url 'login' %}">登录</a>{% endif %}</div>
+</div></header>
+{% if user.is_authenticated and user.username|slice:":6" == "guest-" %}<div class="wrap guest-banner">访客模式 · 临时账号，可以先用；正式记录建议登录后保存。</div>{% endif %}{% for message in messages %}<div class="wrap message" role="status">{{ message }}</div>{% endfor %}
+<main>{% block content %}{% endblock %}</main>
+<footer><div class="wrap foot"><div><a class="brand" href="{% url 'home' %}">知耕 <small>OpenGrow</small></a><p>身土不二，因地适种。</p></div><div>{% if user.is_staff %}<a href="{% url 'intake' %}">数据管理</a>{% endif %}</div></div></footer>
+</body></html>

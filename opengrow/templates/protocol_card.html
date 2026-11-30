@@ -1,0 +1,2 @@
+<a class="protocol-card" href="{% url 'detail' v.protocol_id %}"><div><span class="pill {{ v.protocol.method_id }}">{{ v.protocol.method }}</span>
+<strong>{{ v.document.protocol_title }}</strong><span class="sub">{{ v.protocol.crop }}{% if v.document.region.province %} · {{ v.document.region.province }}{% endif %}{% if v.document.region.regional_description %} · {{ v.document.region.regional_description }}{% endif %}</span></div><span class="meta">v{{ v.number }} · {{ v.protocol.get_visibility_display }}</span></a>

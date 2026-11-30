@@ -1,0 +1,73 @@
+{% extends 'base.html' %}{% load static %}{% block title %}{{ crop.name }}怎么种 · 知耕{% endblock %}
+{% block content %}
+<div class="wrap page teaching-page">
+  <p class="crumb"><a href="{% url 'map_explore' %}">种植地图</a> / <a href="{% url 'crop' crop.pk %}">{{ crop.name }}作物档案</a></p>
+  <header class="teaching-hero">
+    <p class="home-kicker">指定作物 · 试种教学</p>
+    <h1>在{{ province|default:"你所在地区" }}{% if city %} · {{ city }}{% endif %}{% if county %} · {{ county }}{% endif %}，怎么种{{ crop.name }}？</h1>
+    <p class="lead">这个页面不要求作物在本地推荐里。先看适用性，再按容器、土、种法、水肥、采收一步步做；找不到本地来源时，会明确写出缺口。</p>
+    <div class="actions">
+      <a class="outline" href="{% url 'crop' crop.pk %}">打开{{ crop.name }}作物档案</a>
+      <a class="outline" href="{% url 'map_explore' %}{% if region_code %}?region={{ region_code }}{% endif %}">回到种植地图</a>
+    </div>
+  </header>
+
+  <section class="teaching-warning">
+    <strong>{% if is_local_recommendation %}有阳台参考窗口，但仍要按当地天气核对。{% else %}这不是本地推荐作物。{% endif %}</strong>
+    {{ local_window_note }}
+    {% if sources %}<p>找到的来源可能来自其他地区（比如内蒙古/新疆的标准）；<strong>有标准 ≠ 福建适种</strong>，只能作为栽培步骤参考。</p>{% endif %}
+  </section>
+
+  <section class="section teaching-grid">
+    <div class="teaching-main">
+      <div class="panel">
+        <h2>先看你的条件</h2>
+        <dl>
+          <dt>地区</dt><dd>{{ province|default:"未选择" }}{% if city %} · {{ city }}{% endif %}{% if county %} · {{ county }}{% endif %}</dd>
+          <dt>计划月份</dt><dd>{{ month }} 月</dd>
+          <dt>本地窗口</dt><dd>{% if local_window %}{% for row in local_window %}{{ row.region }}：{{ row.months|join:"、" }} 月{% if not forloop.last %}；{% endif %}{% endfor %}{% else %}暂无本地参考窗口{% endif %}</dd>
+          {% if climate %}<dt>最近气候城市</dt><dd>{{ climate.city }}（2020–2024 月平均，详见作物档案/地图）</dd>{% endif %}
+        </dl>
+        <p class="meta">没有本地窗口不代表不能种，而是没有经过本地验证的数据；下面按通用管理 + 来源线索给试种步骤。</p>
+      </div>
+
+      <div class="panel teaching-steps">
+        <h2>一步步种{{ crop.name }}</h2>
+        <div class="teach-step"><span>01</span><div><strong>容器</strong><p>{{ guide.potText }}</p></div></div>
+        <div class="teach-step"><span>02</span><div><strong>土与底肥</strong><p>{{ guide.soil }}</p></div></div>
+        <div class="teach-step"><span>03</span><div><strong>种法</strong>{% for key,label,detail in guide.methods %}<p>{% if key == guide.recommend %}<span class="pill">推荐</span> {% endif %}<strong>{{ label }}</strong>：{{ detail }}</p>{% endfor %}</div></div>
+        <div class="teach-step"><span>04</span><div><strong>水肥与日常管理</strong><p>{{ production.care|default:guide.care }}</p><p class="meta">参考生长周期约 {{ guide.days }} 天；以实际品种标签和天气为准。</p></div></div>
+        <div class="teach-step"><span>05</span><div><strong>采收</strong><p>{{ production.harvest|default:"按品种成熟度采收；豆类一般在豆荚饱满但未老熟时分批采。" }}</p></div></div>
+      </div>
+
+      <div class="panel">
+        <h2>堆肥怎么安排</h2>
+        {% if compost %}<p><strong>{{ compost.method_title }}</strong>：{{ compost.amount }}{% if compost.budget %} · 预算{{ compost.budget }}{% endif %}</p><p><strong>怎么用：</strong>{{ compost.usage.title }}</p><ol class="steps">{% for step in compost.usage.steps %}<li>{{ step }}</li>{% endfor %}</ol><p class="meta">按 3 盆、还没种估算；到向导里可改成你的盆/槽/地栽和数量。</p>{% else %}<p class="empty">暂无堆肥方案，可先按“成熟堆肥少量混土”处理。</p>{% endif %}
+        <div class="actions"><a class="outline" href="{% url 'start_plan' %}?crop={{ crop.pk }}">按这个作物一步一步种</a></div>
+      </div>
+
+      <div class="panel">
+        <h2>风险与失败点</h2>
+        <p>{{ guide.fail }}</p>
+        <p>{{ guide.why }}</p>
+        {% if not is_local_recommendation %}<p class="message">这个作物没有本地验证数据。第一次建议小面积试种、记录出苗/开花/结荚/失败点，不要把通用步骤当成当地保证。</p>{% endif %}
+      </div>
+    </div>
+
+    <aside class="teaching-side">
+      <div class="panel">
+        <h3>科证法 / 来源</h3>
+        {% if protocols %}<p><strong>已有协议：</strong></p>{% for v in protocols %}<p><a href="{% url 'version' v.protocol.pk v.number %}">{{ v.document.protocol_title }}（v{{ v.number }}）</a></p>{% endfor %}{% else %}<p>没有整理成 OGP 的科证法协议。</p>{% endif %}
+        {% if sources %}<p><strong>已找到的资料线索：</strong></p><ul class="teach-sources">{% for item in sources %}<li><a href="{{ item.url }}" target="_blank" rel="noopener">{{ item.title }}</a><small>{{ item.kind }} · {{ item.scope }}</small></li>{% endfor %}</ul>{% else %}<p class="meta">暂时没有找到可核对的来源；可到知识共创补充。</p>{% endif %}
+        <p class="meta">线索不是已审核协议；引用前请核对标准状态、适用范围和原文。</p>
+      </div>
+      <div class="panel">
+        <h3>这个作物在知耕</h3>
+        <p><a href="{% url 'crop' crop.pk %}">作物档案与地区窗口</a></p>
+        <p><a href="{% url 'community' %}">去知识共创补充经验</a></p>
+      </div>
+    </aside>
+  </section>
+  <p class="meta">本页是“非推荐作物试种教学”，不替代当地农技部门指导；用药、食用和销售请按当地法规与标签。</p>
+</div>
+{% endblock %}

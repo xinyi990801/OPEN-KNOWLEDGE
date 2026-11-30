@@ -1,0 +1,105 @@
+"""Six-topic knowledge library content. Summaries are written for the app and cite sources."""
+from __future__ import annotations
+
+TOPICS = {
+    "soil": {
+        "visual": {"image": "knowledge/soil-profile.svg", "alt": "土壤剖面示意", "caption": "土壤剖面：腐殖质层、表土、心土、母质与地下水。"},
+        "title": "土壤与肥力",
+        "intro": "先养土，再种菜。土壤不是装根的容器；排水、空气、有机质和微生物一起决定根系能不能活。",
+        "sections": [
+            {"heading": "先判断你的土", "body": "盆土和地土不是一回事。地土要看排水、板结、前茬和污染历史；盆土要看是否轻、透气、保水。",
+             "bullets": ["抓一把湿土握紧，松手后能散开、不滴水，通常排水尚可；黏成团、发臭，先改良或换土。", "盆底必须有排水孔；地栽先看雨后是否积水，低洼处起垄。", "不确定污染历史（旧工业地、油漆、除草剂）的地，不种入口作物。"]},
+            {"heading": "有机质和堆肥怎么用", "body": "有机质改善团粒结构、保水和微生物环境，但一次加太多也会盐分高、氮被固定。",
+             "bullets": ["成熟堆肥作基肥：盆土约 1 份堆肥配 9–10 份土；地栽每㎡ 2–4kg，翻入 10–20cm。", "未腐熟堆肥不直接贴根；先堆到闻起来像森林土、原料看不出形状。", "覆盖（mulch）能保水、压草、缓冲温度；覆盖物不紧贴茎。"]},
+            {"heading": "pH、养分和测土", "body": "大多数蔬菜喜欢 pH 6–7；过酸过碱会影响养分可用性。家庭种植不必追求精确数字，但要避免盲目加肥。",
+             "bullets": ["叶色黄不一定是缺肥：先看浇水、排水、根和虫。", "每年做一次土壤测试或至少记录前茬、施肥和长势；测土报告比猜更可靠。", "不要用“多施肥”解决重茬或烂根；病土、积水优先换土和排水。"]},
+        ],
+        "sources": [
+            {"title": "University of Minnesota Extension · Promote healthy soil in your garden", "url": "https://extension.umn.edu/gardening-minnesota/living-soil-healthy-garden"},
+            {"title": "UGA Extension · Is Your Soil Healthy?", "url": "https://site.extension.uga.edu/fultonag/2024/08/is-your-soil-healthy-most-home-gardeners-dont-know/"},
+            {"title": "Penn State Extension · Using Organic Nutrient Sources", "url": "https://extension.psu.edu/catalog/product/view/id/9925/s/using-organic-nutrient-sources/"},
+        ],
+        "links": [("盆与土", "/learn/#container"), ("施肥", "/learn/#fert"), ("堆肥方法", "/growing/compost/match/")],
+    },
+    "growing": {
+        "visual": {"image": "knowledge/growth-timeline.svg", "alt": "生长时间轴", "caption": "从种子到采收的生长时间轴。"},
+        "title": "种植技术",
+        "intro": "播种、间苗、移栽、浇水、轮作：把每一步做对，比买更多肥料更重要。",
+        "sections": [
+            {"heading": "播种：深度、温度和光", "body": "种子发芽靠温度、水分和氧气；覆土太深、土太湿是新手最常见的失败原因。",
+             "bullets": ["小种子覆土 0.3–1cm，大种子 2–3cm；按种子包装，不凭感觉。", "多数常见蔬菜发芽适温约 18–25℃；低温时先室内育苗，别直接下地。", "出苗后立刻见光，否则徒长；苗期宁可稍干，不要长期积水。"]},
+            {"heading": "间苗与移栽", "body": "间苗不是浪费，是给留下的植株空间。移栽要带土坨、保护根，别埋住心叶。",
+             "bullets": ["2–3 片真叶时间苗，留壮苗；剪掉而不是硬拔，避免伤邻株根。", "移栽前 3–5 天逐步见风见光炼苗；定植后浇透定根水。", "栽后遮阴 1–2 天，缓苗后再正常晒。"]},
+            {"heading": "浇水：深浇、少浇、看土", "body": "浇水看土不看表。表土湿、下面干，根会浅；长期小水勤浇容易烂根和病害。",
+             "bullets": ["手指或木签插入 2–5cm，干了再浇；浇到盆底流出。", "早晨浇水，叶面尽快干；避免傍晚长期湿叶。", "覆盖能减少蒸发；高温时遮阴，不要在中午浇冷水。"]},
+            {"heading": "轮作与记录", "body": "同科作物连作会积累土传病害和缺素。家庭小菜园也尽量按科轮换。",
+             "bullets": ["叶菜 → 果菜 → 豆类/根菜轮换；同科 2–4 年不回到同一块地。", "豆类能固氮，但不要因此完全不补堆肥。", "记录播期、数量、浇水、堆肥、病虫和产量；下一茬才有依据。"]},
+        ],
+        "sources": [
+            {"title": "RHS · How to sow seeds indoors", "url": "https://www.rhs.org.uk/propagation/how-to-sow-seeds-indoors"},
+            {"title": "RHS · How to sow seeds outdoors", "url": "https://www.rhs.org.uk/propagation/how-to-sow-seeds-outdoors"},
+            {"title": "University of Minnesota Extension · Watering the vegetable garden", "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/watering-the-vegetable-garden"},
+            {"title": "RHS · Crop rotation", "url": "https://www.rhs.org.uk/vegetables/crop-rotation"},
+        ],
+        "links": [("完整播种定植", "/learn/#sow"), ("浇水", "/learn/#water"), ("轮作", "/learn/#rotation")],
+    },
+    "compost": {
+        "visual": {"image": "knowledge/compost-cycle.svg", "alt": "堆肥循环流程", "caption": "厨余、堆肥箱、成熟堆肥与土壤的循环。"},
+        "title": "堆肥与循环",
+        "intro": "把厨余和园林废弃物留在本地，变成成熟堆肥再回土；关键是碳氮比、水分和空气。",
+        "sections": [
+            {"heading": "碳氮比与家庭配比", "body": "微生物分解需要碳（干叶、纸板、木屑）和氮（厨余、鲜草）。家庭通气箱常用体积约 3 份碳料配 1 份氮料。",
+             "bullets": ["伯克利热堆肥参考碳氮比约 25–30:1，体积干料:湿料约 2–3:1。", "太湿、发臭：加干料、翻堆；太干、不升温：加水、加氮料。", "肉、油、盐、宠物粪便不进家庭堆肥；病株和杂草种子不进低温堆肥。"]},
+            {"heading": "水分、空气和温度", "body": "堆肥不是“闷着就会烂”。需要氧气，湿度像拧过的海绵。",
+             "bullets": ["每 1–2 周翻堆一次；中心温度下降后再翻。", "堆体太小难保温，家庭箱至少装到 2/3；冬天会变慢，不是坏了。", "成熟标志：原料看不出形状、闻起来像森林土、温度接近环境。"]},
+            {"heading": "怎么用", "body": "成熟堆肥是土壤改良和缓释养分，不是速效肥；用量按土和作物调整。",
+             "bullets": ["盆栽拌土约 1:9–1:10；地栽每㎡ 2–4kg，翻入 10–20cm。", "不直接贴根；幼苗先少量试。", "厨余酵素是液体发酵，不是堆肥，不能替代成熟堆肥。"]},
+        ],
+        "sources": [
+            {"title": "Penn State Extension · Home Composting: A Guide for Home Gardeners", "url": "https://extension.psu.edu/downloadable/download/sample/sample_id/131518/"},
+            {"title": "Penn State Extension · Compost Guide", "url": "https://extension.psu.edu/montgomery/Horticulture/compost/CompostGuide.pdf"},
+            {"title": "FAO · Compost application enhances soil health and maintains crop yield", "url": "https://agris.fao.org/search/zh/records/67dabcb5677d8be0233b9d79"},
+        ],
+        "links": [("按材料选堆肥方法", "/growing/compost/match/"), ("我的堆肥批次", "/compost/"), ("新手堆肥", "/learn/#compost")],
+    },
+    "season": {
+        "visual": {"image": "knowledge/season-wheel.svg", "alt": "农时与环境示意", "caption": "先看土温、光照和霜期，再看月份窗口。"},
+        "title": "农时与环境",
+        "intro": "看土温、气温、光照和当地霜期，不照搬别人的播期；同一作物在不同地方不是一套时间表。",
+        "sections": [
+            {"heading": "土温比气温更重要", "body": "空气暖了不代表土暖。冷季蔬菜土温约 10℃ 以上可播，喜温果菜通常要等土温 15–18℃ 以上。",
+             "bullets": ["喜温作物（番茄、黄瓜、辣椒、豆类）怕晚霜；先看当地终霜日。", "冷季叶菜可早播，但高温会抽薹；避开盛夏。", "阳台盆土比地温变化快，夏天更热、冬天更冷，要单独判断。"]},
+            {"heading": "光照和温度", "body": "直射光少于 2 小时只能选耐阴叶菜/香草；2–5 小时选叶菜、草莓、部分草花；6 小时以上再考虑果菜。",
+             "bullets": ["高温时遮阴、覆盖、早浇水；低温时覆盖或移入室内。", "极端天气先保命，不施肥、不修剪。", "阳台朝向和遮挡会改变实际光照，别只看城市。"]},
+            {"heading": "本地窗口怎么用", "body": "作物页的月份窗口是参考，不是保证；要看品种、当年天气和设施。",
+             "bullets": ["先小面积试 1–2 盆，记录 2–4 周。", "同一作物早熟/晚熟品种差异大；买种子先看包装。", "有霜冻、台风、暴雨时，按当地预警调整。"]},
+        ],
+        "sources": [
+            {"title": "UGA Extension · Warm Air Doesn’t Mean Warm Soil", "url": "https://site.extension.uga.edu/evansag/2026/03/warm-air-doesnt-mean-warm-soil/"},
+            {"title": "UGA Extension · Plant It?", "url": "https://site.extension.uga.edu/townsandunionag/2021/02/plant-it/"},
+            {"title": "University of Minnesota Extension · Keep gardens thriving through the heat", "url": "https://extension.umn.edu/about/our-stories/news/yard-and-garden-news/keep-gardens-thriving-through-the-heat"},
+        ],
+        "links": [("地区与季节", "/map/"), ("看作物季节窗口", "/crops/"), ("查地区方案", "/discover/")],
+    },
+    "pest": {
+        "visual": {"image": "knowledge/symptom-chart.svg", "alt": "病虫害症状对照", "caption": "症状对照只能帮助定位，不能单独确诊。"},
+        "title": "病虫与养护",
+        "intro": "先认虫、先隔离、先物理；生物和自制方法先试一盆。家庭食用作物不用化学农药。",
+        "sections": [
+            {"heading": "先观察，不急着喷", "body": "很多“病”其实是浇水、通风、根系或天气问题。先拍整株、叶背、嫩梢和盆土，记日期和最近操作。",
+             "bullets": ["每周检查叶背、花器、盆土和根颈；新买的苗先隔离 2–3 天。", "发现异常盆先移开，工具消毒，病残体装袋丢掉。", "不确定就发社区，写清地区、环境、症状和已做处理。"]},
+            {"heading": "生物防治", "body": "天敌需要一定的害虫数量和合适温度；不是喷了就立刻清零。",
+             "bullets": ["蚜虫：瓢虫、草蛉、寄生蜂；白粉虱：丽蚜小蜂、黄板；红蜘蛛：捕食螨。", "保护天敌：少用广谱杀虫剂，保留少量花蜜植物和庇护。", "买天敌先确认适合阳台、当前温度和释放方法。"]},
+            {"heading": "自制低风险处理", "body": "肥皂水、植物油乳、清水冲洗、黄板、防虫网；先在一盆一小片叶试 24 小时。",
+             "bullets": ["1–2% 肥皂水喷叶背，30 分钟后清水冲；不要用洗涤剂。", "植物油+肥皂乳约 1% 油，喷叶背；高温时不喷。", "小苏打/牛奶对白粉病证据有限，先试一片叶，不保证。"]},
+            {"heading": "病害靠管理", "body": "白粉病、灰霉、根腐多数和通风、湿度、密植、积水有关；先改环境。",
+             "bullets": ["摘病叶、通风、降湿、避雨、减少叶面水。", "同科轮作 2–4 年，病土换掉，不重复用。", "严重或持续不好转，找当地农技/植保人员，不用来路不明药剂。"]},
+        ],
+        "sources": [
+            {"title": "UC ANR · Plant Pests and Diseases", "url": "https://class.ucanr.edu/site/uc-master-gardener-program-alameda-county/plant-pests-and-diseases"},
+            {"title": "UC IPM · Lady Beetles", "url": "https://ipm.ucanr.edu/legacy_assets/pdf/qt/qtladybeetles.pdf"},
+            {"title": "University of Minnesota Extension · Managing plant diseases in the home garden", "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/yard-and-garden-problems/managing-plant-diseases-in-the-home-garden"},
+        ],
+        "links": [("生物/自制防治", "/learn/pest/"), ("发照片求助", "/community/")],
+    },
+}

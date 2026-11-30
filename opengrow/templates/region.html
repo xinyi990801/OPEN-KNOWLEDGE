@@ -1,0 +1,12 @@
+<form method="get" class="filters" autocomplete="off" data-region-filter>{% if method %}<input type="hidden" name="method" value="{{ method.pk }}">{% endif %}{% if methods and not crop %}<label for="method">方法</label><select id="method" name="method"><option value="">全部方法</option>{% for m in methods %}<option value="{{ m.pk }}" {% if m.pk == method_key %}selected{% endif %}>{{ m.label }}</option>{% endfor %}</select>{% endif %}<label for="region">适用地区</label><select id="region" name="region" autocomplete="off"><option value="">全部地区</option>{% for r in regions %}<option {% if r == region %}selected{% endif %}>{{ r }}</option>{% endfor %}</select><button class="outline">筛选</button><a class="filter-clear" href="?{% if method %}method={{ method.pk }}{% endif %}">全部地区</a></form>
+<script>
+(function () {
+  var form = document.currentScript.previousElementSibling;
+  if (!form || !form.matches('[data-region-filter]')) return;
+  var select = form.querySelector('select[name="region"]');
+  if (!select) return;
+  if (!new URLSearchParams(window.location.search).has('region')) {
+    select.value = '';
+  }
+})();
+</script>

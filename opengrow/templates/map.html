@@ -1,0 +1,97 @@
+{% extends 'base.html' %}{% load static %}{% block title %}中国种植地图 · 知耕{% endblock %}
+{% block extra_head %}<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.css"><link rel="stylesheet" href="{% static 'map.css' %}?v=20261130-v5">{% endblock %}
+{% block content %}
+<div class="atlas-shell fj-map">
+  <header class="atlas-head">
+    <div class="atlas-brand">
+      <span class="atlas-mark">知</span>
+      <div><strong>知耕</strong><span>OpenGrow / FIELD ATLAS</span></div>
+    </div>
+    <span class="atlas-edition">中国种植地理图鉴</span>
+  </header>
+
+  <section class="atlas-intro">
+    <p class="atlas-kicker">EXPLORE YOUR LAND</p>
+    <h1>从土地出发。</h1>
+    <p class="atlas-lead">点击地图上的任意节点，探索当地的农时与种植知识。省份 → 城市 → 区县，逐级深入；也可以在地图任意位置落点。</p>
+  </section>
+
+  <section class="atlas-workbench">
+    <div class="atlas-toolbar">
+      <div class="atlas-search">
+        <span aria-hidden="true">⌕</span>
+        <input id="atlas-search" type="search" autocomplete="off" placeholder="搜索省、市或区县，例如：杭州、大理、寿光" aria-label="搜索省、市或区县">
+        <div id="atlas-suggest" class="atlas-suggest" hidden></div>
+      </div>
+      <div class="atlas-modes" role="group" aria-label="地图模式">
+        <button id="mode-region" class="is-on" type="button">地区探索</button>
+        <button id="mode-free" type="button">自由落点</button>
+      </div>
+    </div>
+
+    <div class="atlas-canvas-wrap">
+      <div class="atlas-canvas-head">
+        <span id="atlas-crumb">全国 · 点击节点探索</span>
+        <span class="atlas-head-hint" id="atlas-mode-hint">地区探索</span>
+      </div>
+      <div id="atlas-map" class="atlas-map" role="application" aria-label="中国种植地图"
+           data-children-url="{% url 'map_children' '000000' %}"
+           data-region-url="{% url 'map_region' '000000' %}"
+           data-weather-url="{% url 'map_weather' '000000' %}"
+           data-search-url="{% url 'map_search' %}"
+           data-reverse-url="{% url 'map_reverse' %}"
+           data-crop-search-url="{% url 'map_crop_search' %}"></div>
+      <div class="atlas-controls" aria-label="地图缩放">
+        <button type="button" data-map-action="in" aria-label="放大">+</button>
+        <button type="button" data-map-action="out" aria-label="缩小">−</button>
+        <button type="button" data-map-action="home" aria-label="回到全国">⌂</button>
+      </div>
+      <div class="atlas-compass" aria-hidden="true"><span>N</span><i></i></div>
+      <div class="atlas-legend"><span><i class="dot province"></i>地区节点</span><span><i class="dot selected"></i>当前选区</span><span><i class="cross"></i>自由落点</span></div>
+    </div>
+
+    <div class="atlas-stats-line"><span>{{ stats.provinces }} 个省级地区 · {{ stats.cities }} 个市级节点 · {{ stats.counties }} 个县级节点</span><a href="#atlas-data-note">数据说明</a></div>
+  </section>
+
+  <section class="atlas-detail" aria-live="polite">
+    <div id="atlas-empty" class="atlas-empty">
+      <p class="atlas-kicker">SELECT A PLACE</p>
+      <h2>你想去哪里种植？</h2>
+      <p>点击省份节点进入城市，再点城市看区县；或切到「自由落点」在任意位置点一下。地图只做地区探索，没有本地资料的地方会明确显示空状态。</p>
+    </div>
+    <div id="atlas-detail" hidden>
+      <div class="atlas-detail-head">
+        <div>
+          <p class="atlas-kicker" id="detail-kicker">SELECTED REGION</p>
+          <h2 id="detail-name">—</h2>
+          <p class="atlas-coords" id="detail-coords">—</p>
+          <p class="atlas-breadcrumb" id="detail-crumb">—</p>
+        </div>
+        <div class="atlas-actions" id="detail-actions"></div>
+      </div>
+      <section class="atlas-crop-recs" id="detail-crops" aria-live="polite"></section>
+      <details class="atlas-extra">
+        <summary>天气、气候与行政区信息</summary>
+        <div class="atlas-extra-grid">
+          <dl class="atlas-facts" id="detail-facts"></dl>
+          <div id="detail-weather" class="atlas-weather"><p class="meta">正在读取天气…</p></div>
+          <div id="detail-knowledge"></div>
+          <div class="atlas-want" id="detail-want" hidden>
+            <label for="atlas-want-input">非要种别的作物？在这里搜</label>
+            <input id="atlas-want-input" type="search" autocomplete="off" placeholder="例如：鹰嘴豆">
+            <div id="atlas-want-results" class="atlas-want-results"></div>
+          </div>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <footer class="atlas-foot">
+    <p id="atlas-data-note"><strong>数据说明：</strong>{{ source.note|default:"行政边界仅用于地区探索与知识索引，非测绘或审图成果；以官方最新区划为准。" }} 气象数据来自 Open-Meteo，模型预报不是官方预警；气候常年值为 2020–2024 平均。</p>
+    <span>OPENGROW / 地理探索 · 知识覆盖与行政区覆盖分开呈现</span>
+  </footer>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<script>if(!window.maplibregl){document.write('<script src="{% static 'vendor/maplibre-gl.js' %}"><\/script>')}</script>
+<script src="{% static 'map.js' %}?v=20261130-v6" defer></script>
+{% endblock %}

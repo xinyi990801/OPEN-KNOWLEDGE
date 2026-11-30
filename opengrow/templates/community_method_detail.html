@@ -1,0 +1,12 @@
+{% extends 'base.html' %}{% block title %}{{ item.title }} · 补充法 · 知耕{% endblock %}{% block content %}
+<div class="wrap page narrow">
+  <p class="crumb"><a href="{% url 'community_methods' %}">补充法</a> / {{ item.crop.name }}</p>
+  <div class="heading"><div><p class="pill">{{ item.crop.name }}</p><h1>{{ item.title }}</h1><p class="lead">{{ item.summary }}</p></div>{% if can_edit %}<a class="outline" href="{% url 'community_method_edit' item.pk %}">编辑</a>{% endif %}</div>
+  <p class="meta">{{ item.author.username }} 发布 · {{ item.updated|date:"Y-m-d" }}{% if item.region %} · {{ item.region }}{% endif %}{% if item.environment %} · {{ item.environment }}{% endif %}{% if item.months %} · 适用 {{ item.months|join:"、" }} 月{% endif %}</p>
+  <section class="panel"><h2>材料与准备</h2><p>{{ item.materials|linebreaksbr|default:"未写" }}</p></section>
+  <section class="panel"><h2>具体步骤</h2><p>{{ item.steps|linebreaksbr }}</p></section>
+  <section class="panel"><h2>风险与失败点</h2><p>{{ item.risks|linebreaksbr|default:"未写" }}</p></section>
+  <section class="panel"><h2>经验来源 / 依据</h2><p>{{ item.source_note|linebreaksbr|default:"未写" }}</p></section>
+  <p class="meta">这是社区成员发布的个人方法，不代表科证法结论；采用前请结合自己的地块和天气判断。</p>
+</div>
+{% endblock %}

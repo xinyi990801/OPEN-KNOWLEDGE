@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block title %}帮我排查 · 知耕{% endblock %}
+{% block content %}
+<div class="wrap page narrow">
+  <h1>{{ record.version.protocol.crop }} · 帮我排查</h1>
+  <p>已保存的观察 {{ record.date|date:"Y-m-d" }} · {{ record.observation_labels|join:"、" }}</p>
+  {% if record.observation %}<p>{{ record.observation|linebreaksbr }}</p>{% endif %}
+  {% if worsening_detail %}
+  <section class="panel">
+    <h2>本次补充</h2>
+    {% if worsening_detail.observation_labels %}<p>{{ worsening_detail.observation_labels|join:"、" }}</p>{% endif %}
+    {% if worsening_detail.notes %}<p>{{ worsening_detail.notes|linebreaksbr }}</p>{% endif %}
+    {% if worsening_detail.has_photo %}<p><a href="{% url 'trial_worsening_photo' worsening_detail.pk %}">查看补充照片</a></p>{% endif %}
+  </section>
+  {% endif %}
+  <p>对照线索，选最像的一项。你的选择会作为待核实的个人判断保存。</p>
+  <form method="post">
+    {% csrf_token %}
+    <fieldset>
+    <legend>最符合我观察到的情况</legend>
+    {{ form.choice.errors }}
+    {% for option in options %}
+  <article class="panel">
+    <h2><label><input type="radio" name="choice" value="{{ option.key }}"{% if form.choice.value == option.key %} checked{% endif %} required> {{ option.title }}</label></h2>
+    <p><strong>怎么辨别</strong> {{ option.clue }}</p>
+    <p><strong>可以先做</strong> {{ option.action }}</p>
+    <p><a href="{{ option.source_url }}">{{ option.source_title }}</a></p>
+  </article>
+    {% endfor %}
+    <p><label><input type="radio" name="choice" value="uncertain"{% if form.choice.value == "uncertain" %} checked{% endif %} required> 暂不确定</label></p>
+    </fieldset>
+    <button>保存我的判断</button>
+  </form>
+  {% if record.troubleshooting_choice == "uncertain" %}
+  <div class="actions">
+    <a class="outline" href="{% url 'trial_next_observation' record.pk %}">继续观察</a>
+    <a class="outline" href="{% url 'trial_help_create' record.pk %}">向社区求助</a>
+  </div>
+  {% endif %}
+  {% if record.cycle_id %}<p><a href="{% url 'growing_cycle' record.cycle_id %}">返回本茬记录</a></p>
+  {% else %}<p><a href="{% url 'version' record.version.protocol_id record.version.number %}">返回种植法</a></p>{% endif %}
+</div>
+{% endblock %}

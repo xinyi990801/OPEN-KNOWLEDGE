@@ -1,0 +1,22 @@
+{% extends 'base.html' %}{% block title %}修改种法 · 知耕{% endblock %}
+{% block content %}
+<div class="wrap page edit-page">
+  <p class="crumb"><a href="{{ back_url }}">← 回到选种法</a></p>
+  <h1>修改这套种法</h1>
+  <p class="lead">把「{{ variant.name }}」改成更适合你的版本；只影响你自己，不改原始种法。</p>
+  {% if custom %}<p class="message">这套已经改过；可以恢复默认。</p>{% endif %}
+  <form method="post" class="panel edit-form">
+    {% csrf_token %}
+    <label>种法名称<input name="name" value="{{ current.name }}" required></label>
+    <label>适合季节（月份，用顿号或逗号分隔）<input name="months" value="{{ months_text }}" placeholder="4、5、6"></label>
+    <label>生长天数<input name="days" value="{{ current.days }}" placeholder="50–70 天"></label>
+    <label>容器与空间<textarea name="container" rows="3" required>{{ current.container }}</textarea></label>
+    <label>步骤（一行一步）<textarea name="steps" rows="7" required>{{ steps_text }}</textarea></label>
+    <label>堆肥与肥料<textarea name="compost" rows="3">{{ current.compost }}</textarea></label>
+    <label>风险与注意<textarea name="risks" rows="3">{{ current.risks }}</textarea></label>
+    <label>来源说明<input name="source_note" value="{{ current.source_note }}"></label>
+    <div class="actions"><button class="button">保存修改</button><a class="outline" href="{{ back_url }}">取消</a></div>
+  </form>
+  {% if custom %}<form method="post" class="edit-reset">{% csrf_token %}<button class="outline" name="reset" value="1">恢复默认种法</button></form>{% endif %}
+</div>
+{% endblock %}

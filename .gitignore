@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.sqlite3
+*.sqlite3-*
+.env
+staticfiles/
+*.pyc
+.DS_Store
+
+submission/
+backup/
+data/geo/
+opengrow/static/field-atlas/watercolor/
+.venv/
+.env
+*.sqlite3

@@ -1,0 +1,29 @@
+{% extends 'base.html' %}{% block title %}互动积分 → 稻米 · 知耕{% endblock %}
+{% block content %}
+<div class="wrap page narrow dao-points-page">
+  <p class="crumb"><a href="{% url 'community' %}">知识共创</a> / 互动积分</p>
+  <p class="home-kicker">COMMUNITY POINTS / 互动积分</p>
+  <h1>一条有用回答，怎么变成稻米？</h1>
+  <p class="lead">现在，知耕先记录本地互动积分；下一步接入 Rice 稻米积分，用于发放、结算和兑换。下面有一部分是演示，不会产生真实资产。</p>
+
+  <section class="panel points-ledger"><div class="heading"><div><h2>本地互动积分</h2><p>农友问答里，被求助者标记为“有用”的回答。</p></div><strong class="points-total">+{{ total }}</strong></div>
+    {% for row in ledger %}<div class="points-row"><span>{{ row.get_action_display }}</span><strong>+{{ row.points }}</strong><small>{{ row.note }} · {{ row.created|date:"Y-m-d H:i" }}</small></div>{% empty %}<p class="empty">还没有积分记录；去社区问答看看。</p>{% endfor %}
+    <p class="meta">这是知耕本地的贡献账本，不等于 Rice 链上稻米。</p>
+  </section>
+
+  <section class="panel points-demo"><div class="heading"><div><h2>稻米积分演示</h2><p>模拟“有用回答结算为稻米”，只在本页演示，不会扣款或增发。</p></div><a class="outline" href="https://point-demo.xjdao.net/" target="_blank" rel="noopener">打开官方积分 Demo</a></div>
+    <div class="points-demo-card"><div><span>演示账户</span><strong>{{ helper.first_name|default:helper.username|default:"老周" }}</strong><small>一条被标记为有用的回答</small></div><div class="points-demo-amount"><strong id="demo-rice">0</strong><small>稻米（演示）</small></div><button class="button" type="button" id="claim-demo">模拟结算 +10</button></div>
+    <p class="points-receipt" id="points-receipt" aria-live="polite"></p>
+    <p class="meta">真实接入需要 Rice 商户应用、积分资产、收款钱包/发放预算和服务端凭证；当前应用只有本地账本。</p>
+  </section>
+
+  <section class="panel points-steps"><h2>真实接入的顺序</h2><ol class="steps"><li>在 Rice 注册积分应用，拿到积分资产 ID、收款钱包或 Faucet 应用凭证。</li><li>把凭证放在服务端环境变量，不在浏览器或 Git 里出现。</li><li>服务端建单/发放前写本地唯一操作记录，使用幂等键防止重复。</li><li>用户跳转 Rice 收银台或领取页，服务端查单核验成功后再交付。</li><li>把成功交易号写回本地账本，页面才显示“已结算”。</li></ol><div class="actions"><a class="button" href="https://point-demo.xjdao.net/" target="_blank" rel="noopener">体验官方积分流程</a><a class="outline" href="https://github.com/xjdao2025/integration/blob/main/point-payments.md" target="_blank" rel="noopener">积分接入文档</a><a class="outline" href="{% url 'community_help_detail' 1 %}">回农友求助</a></div></section>
+</div>
+<script>
+document.getElementById('claim-demo').addEventListener('click', function () {
+  var field = document.getElementById('demo-rice');
+  field.textContent = String(Number(field.textContent || 0) + 10);
+  document.getElementById('points-receipt').textContent = '演示结算：+10 稻米。仅本页模拟，未调用 Rice，不产生真实资产。';
+});
+</script>
+{% endblock %}

@@ -1,0 +1,9 @@
+{% extends 'base.html' %}{% block title %}开始一茬 · 选方案 · 知耕{% endblock %}{% block content %}
+<div class="wrap page narrow"><p class="crumb"><a href="{% url 'growing_site' site.pk %}">{{ site.name }}</a> / 开始一茬</p>
+<h1>开始一茬种植</h1>
+<p class="lead">第 1 步 / 共 3 步：选好这一茬采用的种植方案与开始日期。</p>
+<ol class="stepper"><li class="active">1 选方案</li><li>2 土壤前置处理</li><li>3 确认开始</li></ol>
+<form class="panel editor" method="post">{% csrf_token %}{{ form.non_field_errors }}
+{% for field in form %}<div class="field">{{ field.label_tag }}{{ field }}{% if field.help_text %}<small>{{ field.help_text }}</small>{% endif %}{{ field.errors }}</div>{% endfor %}
+<div class="actions"><button>下一步：土壤前置处理</button><a class="outline" href="{% url 'growing_site' site.pk %}">取消</a></div></form>
+</div>{% endblock %}

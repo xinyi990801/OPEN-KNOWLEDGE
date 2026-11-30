@@ -1,0 +1,24 @@
+{% extends 'base.html' %}{% block title %}分享到乡建 DAO · 知耕{% endblock %}{% block content %}
+<div class="wrap page">
+  <p class="crumb"><a href="{% url 'version' version.protocol_id version.number %}">{{ version.document.protocol_title }}</a> / 分享</p>
+  <h1>分享到乡建 DAO</h1>
+  {% if not configured %}
+  <p class="message">尚未配置 xjdao 凭证：服务端需要 <code>XJDAO_CLIENT_ID</code>、<code>XJDAO_CLIENT_SECRET</code>、<code>XJDAO_REDIRECT_URI</code>。下面是将会发布的内容预览。</p>
+  {% else %}
+  <p class="meta">发布后作者由当前 xjdao 授权身份确定；相同操作重试不会重复发帖。</p>
+  {% endif %}
+  <form method="post" class="panel editor">{% csrf_token %}
+    <label>正文（最多 300 字）<textarea name="text" rows="5">{{ text }}</textarea></label>
+    <label>文章链接（可选，HTTPS）<input type="url" name="article_url" value="{{ article_url }}" placeholder="https://..."></label>
+    <div class="actions"><button {% if not configured %}disabled{% endif %}>发布到社区广场</button>
+      {% if publish_url %}<a class="outline" href="{{ publish_url }}" target="_blank" rel="noopener">打开乡建发布页（粘贴文案）</a>{% endif %}
+      <a class="outline" href="{% url 'version' version.protocol_id version.number %}">返回协议</a></div>
+    {% if not configured %}<p class="meta">未配置凭证时，可复制上方正文，打开乡建发布页由用户在乡建 DAO 内粘贴并确认发布（官方允许的接入形态）。</p>{% endif %}
+  </form>
+  {% if posts %}
+  <section class="panel"><h2>最近分享</h2>
+    {% for post in posts %}<p>{{ post.created_at|date:"Y-m-d H:i" }} · {{ post.get_status_display }}{% if post.post_url %} · <a href="{{ post.post_url }}" target="_blank" rel="noopener">查看帖子</a>{% endif %}{% if post.error %}<small>{{ post.error|truncatechars:120 }}</small>{% endif %}</p>{% endfor %}
+  </section>
+  {% endif %}
+</div>
+{% endblock %}

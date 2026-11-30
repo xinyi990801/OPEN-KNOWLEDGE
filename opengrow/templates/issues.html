@@ -1,0 +1,25 @@
+{% extends 'base.html' %}{% block content %}<div class="wrap page">
+<p class="crumb"><a href="{% url 'crop' p.crop_id %}">{{ p.crop.name }}</a> / <a href="{% url 'version' p.pk v.number %}">{{ v.document.protocol_title }} v{{ v.number }}</a> / 问题记录</p>
+<h1>问题记录</h1>
+<p class="lead">这里记录的是"照着这一版种，出了什么问题"，不是修订建议。修订请走「提交补充」。</p>
+
+{% if user.is_authenticated %}<form class="panel" method="post">{% csrf_token %}
+<fieldset><legend>记录一条问题</legend>
+<label>生育阶段<input name="stage" maxlength="40" placeholder="如：定植后第 3 周"></label>
+<label>观察到的症状<textarea name="symptom" rows="3" required placeholder="叶片、根系、天气、水肥情况"></textarea></label>
+<label>怎么处理的<textarea name="treatment" rows="2"></textarea></label>
+<label>结果如何<textarea name="conclusion" rows="2"></textarea></label>
+<label class="check"><input type="checkbox" name="is_anonymous"> 匿名展示</label>
+</fieldset>
+<button>提交问题</button>
+</form>{% else %}<p class="panel"><a href="{% url 'login' %}?next={{ request.path|urlencode }}">登录</a>后可以记录问题。</p>{% endif %}
+
+<section class="panel"><h2>已记录的问题（{{ issues|length }}）</h2>
+{% for row in issues %}<div class="contribution">
+<p><strong>{{ row.get_status_display }} · v{{ row.version.number }}{% if row.stage %} · {{ row.stage }}{% endif %}</strong><br>{{ row.symptom|linebreaksbr }}</p>
+{% if row.treatment %}<p><small>处理：{{ row.treatment }}</small></p>{% endif %}
+{% if row.conclusion %}<p><small>结果：{{ row.conclusion }}</small></p>{% endif %}
+<small class="evidence">{{ row.created|date:"Y-m-d" }} · {% if row.is_anonymous or not row.reporter %}匿名{% else %}{{ row.reporter.get_username }}{% endif %}</small>
+</div>{% empty %}<p class="meta">还没有人记录问题。</p>{% endfor %}
+</section>
+</div>{% endblock %}

@@ -1,0 +1,24 @@
+{% extends 'base.html' %}{% load static %}{% block title %}作物图鉴 · 知识库 · 知耕{% endblock %}{% block content %}
+<div class="wrap page fj-catalog"><p class="crumb"><a href="{% url 'knowledge' %}">知识库</a> / 作物图鉴</p><header class="fj-chapter fj-catalog-head"><h1>作物图鉴</h1><p class="lead">按类别、名称、别名、科属或学名查找作物；这是知识库里的作物入口。</p></header>
+<figure class="crop-anatomy-banner"><img src="{% static 'knowledge/plant-anatomy.svg' %}" alt="植物根、茎、叶、花、果结构示意"><figcaption>先认识植株结构，再判断黄叶、徒长、落花和根系问题。</figcaption></figure>
+
+{% if show_directory %}
+<div class="catalog-directory">
+  <nav class="catalog-tabs-horizontal" aria-label="大目录">
+    {% for section in overview %}<a class="{% if selected_section.key == section.key %}active{% endif %}" href="{% url 'crops' %}?catalog={{ section.key }}"><strong>{{ section.label }}</strong><span>{{ section.count }} 种</span></a>{% endfor %}
+  </nav>
+  {% if selected_section %}<section class="catalog-section"><div class="catalog-section-head"><h2>{{ selected_section.label }}</h2><span>选一个小分类</span></div><div class="catalog-group-grid">{% for item in selected_section.groups %}<a class="catalog-group-card" href="{% url 'crops' %}?catalog={{ selected_section.key }}&amp;group={{ item.key }}"><strong>{{ item.label }}</strong><span>{{ item.count }} 种作物</span><em>查看 →</em></a>{% endfor %}</div></section>{% endif %}
+</div>
+{% else %}
+<nav class="tabs big-categories" aria-label="大目录">
+  {% for key, label in catalogs.items %}<a href="{% url 'crops' %}?catalog={{ key }}"{% if key == catalog_key %} aria-current="page" class="active"{% endif %}>{{ label }}</a>{% endfor %}
+</nav>
+<form class="crop-filter-bar" method="get">
+
+  {% if catalog_key %}<input type="hidden" name="catalog" value="{{ catalog_key }}">{% endif %}
+  <div class="crop-search"><label for="q">搜索作物</label><input id="q" name="q" value="{{ q }}" placeholder="名称、别名、科属或学名"></div>
+  <button class="button">查找</button>
+</form>
+<p class="meta">{{ crops|length }} 种作物</p><div class="crop-grid">{% for crop in crops %}<div class="fj-catalog-entry" data-plant="{{ crop.pk }}">{% include 'crop_card.html' %}</div>{% empty %}<p class="empty">没有找到匹配的作物。</p>{% endfor %}</div>
+{% endif %}
+{% endblock %}

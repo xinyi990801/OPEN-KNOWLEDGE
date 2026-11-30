@@ -1,0 +1,42 @@
+{% extends 'base.html' %}{% block title %}记录这一茬 · 知耕{% endblock %}
+{% block content %}
+<div class="wrap page diary-page">
+  <p class="crumb"><a href="{% url 'quick_plan' %}">回到方案</a> / 农事记录</p>
+  <header class="diary-hero"><p class="home-kicker">FARM DIARY · 农事记录</p><h1>记录{{ crop.name }}这一茬</h1><p class="lead">写下什么时候种的、用了什么肥，什么时候该追肥；照片可以一起公开到知识共创。</p></header>
+  <section class="panel diary-calendar-panel">
+    <h2>这茬的时间表</h2>
+    <p class="meta">先看日历；今天的记录直接填在下面这一步里。</p>
+    {% include '_diary_calendar.html' %}
+    <div class="diary-inline-record">
+      <h3>记录这一步{% if next_task %} · {{ next_task.date|date:"n 月 j 日" }} {{ next_task.title }}{% endif %}</h3>
+      <form method="post" enctype="multipart/form-data" class="diary-form">{% csrf_token %}
+        <input type="hidden" name="crop" value="{{ crop.pk }}">
+        <input type="hidden" name="province" value="{{ province }}"><input type="hidden" name="city" value="{{ city }}">
+        <input type="hidden" name="county" value="{{ county }}"><input type="hidden" name="region_code" value="{{ region_code }}">
+        <input type="hidden" name="setup" value="{{ setup }}"><input type="hidden" name="scale" value="{{ scale }}">
+        <div class="diary-field">{{ form.planted_on.label_tag }}{{ form.planted_on }}{{ form.planted_on.errors }}</div>
+        <div class="diary-field note-field"><label for="id_notes">{{ form.notes.label }}</label>
+          <div class="note-presets"><span>快捷记录：</span>{% for preset in note_presets %}<button type="button" data-note="{{ preset.text }}">{{ preset.label }}</button>{% endfor %}{% if last_note %}<button type="button" class="last-note" data-note="{{ last_note }}">沿用上次记录</button>{% endif %}</div>
+          {{ form.notes }}{{ form.notes.errors }}<small>点一个快捷项会填入下面，也可以直接自己写、再改。</small>
+        </div>
+        <div class="diary-field">{{ form.photo.label_tag }}{{ form.photo }}{{ form.photo.errors }}<small>{{ form.photo.help_text }}</small></div>
+        <div class="diary-field check-field">{{ form.publish }} {{ form.publish.label_tag }}{{ form.publish.errors }}<small>{{ form.publish.help_text }}</small></div>
+        <button class="button">保存这一条记录</button>
+      </form>
+    </div>
+    <p class="meta">追肥只给“什么时候做”，用量按成熟堆肥少量、先试一盆；不买化肥。</p>
+  </section>
+</div>
+<script>
+document.querySelectorAll('[data-note]').forEach(function (button) {
+  button.addEventListener('click', function () {
+    var field = document.getElementById('id_notes');
+    if (!field) return;
+    var text = button.dataset.note || '';
+    if (!field.value.trim()) field.value = text;
+    else if (!field.value.includes(text)) field.value = field.value.replace(/\s*$/, '') + '\n' + text;
+    field.focus();
+  });
+});
+</script>
+{% endblock %}

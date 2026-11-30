@@ -1,0 +1,5 @@
+{% extends 'base.html' %}{% block title %}{{ guide.title }} · 知耕{% endblock %}{% block content %}
+<div class="wrap page"><p class="crumb"><a href="{% url 'guide_list' %}">种植指南</a> / {{ guide.title }}</p>
+<article class="panel guide-body">{{ body|safe }}</article>
+<p class="meta">来源文件：{{ guide.vault_path }}</p>
+<p><a class="outline" href="{% url 'guide_list' %}">返回指南列表</a></p></div>{% endblock %}

@@ -1,0 +1,112 @@
+{% extends 'base.html' %}{% load static %}{% block title %}{{ crop.name }} · 知耕{% endblock %}{% block content %}
+<div class="wrap page fj-crop"><p class="crumb"><a href="{% url 'knowledge' %}">知识库</a> / <a href="{% url 'knowledge_crops' %}">作物图鉴</a> / {{ crop.category }}</p>
+<div class="actions"><a class="outline" href="{% url 'discover' %}?mode=crop&amp;crop={{ crop.pk|urlencode }}">查{{ crop.name }}的地区方案</a><a class="button" href="{% url 'quick_plan' %}?crop={{ crop.pk }}">就想这样种</a></div>
+<div class="crop-hero fj-crop-hero" data-plant="{{ crop.pk }}"><div><span class="pill">{{ crop.category }}</span><h1>{{ crop.name }}</h1>{% if production.scientific_name or crop.botanical %}<p class="scientific">{{ production.scientific_name|default:crop.botanical }}</p>{% endif %}
+{% if crop.aliases %}<p>别名 · {{ crop.aliases|join:"、" }}</p>{% endif %}<p class="lead">{{ crop.description|default:"已收录名称与分类，科属和栽培资料待补。" }}</p></div><div class="fj-crop-art" aria-hidden="true"></div>
+</div>
+<nav class="crop-info-tabs" aria-label="作物信息导航"><a href="#overview" class="active">种植概览</a><a href="#methods">种植方法</a><a href="#care">水肥养护</a><a href="#pest">病虫害</a><a href="#profile">植物档案</a><a href="#evidence">证据来源</a></nav>
+<section class="crop-season-card" id="overview" data-crop-panel="overview">
+  <div class="crop-season-head"><div><p class="home-kicker">适合什么时候种</p><h2>一年里的参考窗口</h2></div><span class="crop-season-region">{{ season_region }} · {{ season_source }}</span></div>
+  <div class="season-strip" aria-label="按月适种窗口">
+    {% for m in month_numbers %}<div class="season-month{% if m in season_months %} is-on{% endif %}{% if m == current_month %} is-now{% endif %}"><span>{{ m }}</span><small>{{ m }} 月</small></div>{% endfor %}
+  </div>
+  <div class="growth-mini" aria-label="生长过程示意"><div class="growth-mini-head"><strong>生长过程</strong><span>播种 → 出苗 → 生长 → 采收</span></div><div class="growth-mini-track"><span>播种</span><i></i><span>出苗</span><i></i><span>生长</span><i></i><span>采收</span></div><p>阶段示意，实际时间根据品种与种植环境确定。</p></div>
+  <div class="crop-season-facts">
+    <span><strong>光照</strong>{% if balcony %}不少于 {{ balcony.sun_hours_min }} 小时{% else %}按品种和地区核对{% endif %}</span>
+    <span><strong>支架</strong>{% if balcony %}{{ balcony.needs_support|yesno:"需要,不需要" }}{% else %}按品种{% endif %}</span>
+    <span><strong>标签</strong>{% if balcony %}{% for trait in balcony.traits %}{% if trait == 'taste' %}好吃{% elif trait == 'fun' %}好玩{% else %}好看{% endif %}{% if not forloop.last %} / {% endif %}{% endfor %}{% else %}待补{% endif %}</span>
+  </div>
+</section>
+{% if method_variants %}<section class="section crop-variants" id="methods" data-crop-panel="methods"><div class="heading"><div><h2>种法对照</h2><p>同一个作物，按你的地方和投入选一套；点进去只走这一套。</p></div></div><div class="variant-grid">{% for v in method_variants %}<article class="variant-card"><div class="variant-top"><span class="pill">{{ v.scene_label }}</span><span class="variant-source">{{ v.source_type }}</span></div><h3>{{ v.name }}</h3><p class="variant-best">{{ v.best_for }}</p><div class="variant-facts"><span>{{ v.months|join:"、" }} 月</span><span>{{ v.days }} 天</span><span>难度 {% for i in "123"|make_list %}{% if forloop.counter <= v.difficulty %}●{% else %}○{% endif %}{% endfor %}</span></div><p class="variant-container">{{ v.container }}</p><ol class="variant-steps">{% for step in v.steps|slice:":3" %}<li>{{ step }}</li>{% endfor %}</ol><p class="variant-source-note">{{ v.source_title }} · {{ v.source_note }}</p><a class="outline" href="{% url 'quick_plan' %}?crop={{ crop.pk }}&amp;variant={{ v.key }}">用这个种法 →</a></article>{% endfor %}</div></section>{% endif %}
+{% if home_fertilizer %}<section class="section crop-care" id="care" data-crop-panel="care"><div class="heading"><div><h2>水肥养护</h2><p>执行时优先成熟堆肥和自制肥；原文追肥写法保留在协议原文。</p></div><a class="outline" href="{% url 'compost_match' %}">按家里材料选堆肥 →</a></div><div class="detail-grid"><div><section class="panel"><h3>底肥</h3><p>{{ home_fertilizer.base }}</p><h3>追肥</h3><p>{{ home_fertilizer.top }}</p><h3>原则</h3><p>{{ home_fertilizer.avoid }}</p><p class="message">{{ home_fertilizer.warning }}</p></section></div><aside><section class="panel"><h3>容器</h3><p>{{ home_fertilizer.pot }}</p><a class="outline" href="{% url 'learn' %}#compost">堆肥与养护基础 →</a></section></aside></div></section>{% endif %}
+<section class="section" id="pest" data-crop-panel="pest">{% include '_pest_help.html' %}</section>
+
+<div data-crop-panel="methods"><div class="tabs" id="{% if not method_variants %}methods{% endif %}" aria-label="种植方法">{% for m in methods %}<a class="{% if m == method %}active{% endif %}" href="?method={{ m.pk }}{% if region %}&amp;region={{ region|urlencode }}{% endif %}">{{ m.label }}</a>{% endfor %}</div>
+<div class="heading"><div><h2>{{ method.label }}</h2><p>{{ method.description }}</p></div>{% if compare_count > 1 %}<a class="outline" href="{% url 'compare' crop.pk %}{% if region %}?region={{ region|urlencode }}{% endif %}">比较协议</a>{% endif %}</div>
+{% include 'region.html' %}{% for v in versions %}{% include 'protocol_card.html' %}{% empty %}<p class="empty">这个分类目前没有符合条件的协议。<a href="{% url 'community' %}">参与知识共创</a></p>{% endfor %}
+</div>
+{% if production %}
+<section class="section" id="profile" data-crop-panel="profile"><div class="heading"><div><h2>种植与亲缘档案</h2><p>结合品种、土壤和当季天气选择具体做法。</p></div></div>
+<div class="detail-grid"><div><section class="panel"><h2>如何种植</h2><ol class="steps">
+<li><strong>准备与播栽</strong><p>{{ production.planting }}</p></li><li><strong>田间管理</strong><p>{{ production.care }}</p></li><li><strong>采收与处理</strong><p>{{ production.harvest }}</p></li></ol></section>
+
+<section class="panel"><h2>低碳农场记录</h2><p>{{ production.low_carbon }}</p></section></div>
+<aside><section class="panel"><h2>科属与亲缘</h2><p>{{ production.family }} · {{ production.genus }}</p><p><i>{{ production.scientific_name }}</i></p>
+{% if production.scientific_name != production.accepted_name %}<p>分类库接受名 · <i>{{ production.accepted_name }}</i></p>{% endif %}
+{% if production.taxonomy_note %}<p>{{ production.taxonomy_note }}</p>{% endif %}
+{% for label, siblings in production.relations.items %}{% if siblings %}<p><strong>{{ label }}</strong><br>{% for sibling in siblings %}<a href="{% url 'crop' sibling.key %}">{{ sibling.name }}</a>{% if not forloop.last %}、{% endif %}{% endfor %}</p>{% endif %}{% endfor %}
+<p><a href="{{ production.taxonomy_url }}" target="_blank" rel="noopener">GBIF 分类记录</a></p>{% if production.taxonomy_extra %}<p><a href="{{ production.taxonomy_extra.url }}" target="_blank" rel="noopener">{{ production.taxonomy_extra.title }}</a></p>{% endif %}</section>
+<section class="panel"><h2>栽培原文</h2>{% for source in production.sources %}<p><a href="{{ source.url }}" target="_blank" rel="noopener">{{ source.title }}</a><small class="evidence">{{ source.scope }}</small></p>{% endfor %}</section></aside></div></section>
+{% endif %}
+
+{% if nutrient_profile %}
+<section class="section" data-crop-panel="profile"><div class="heading"><div><h2>元素需求与堆肥加料</h2><p>需求等级用来判断“可能缺什么”，不是施肥量；先看症状、少量试、记录 7–10 天。数据为初版，逐作物仍待按地区/品种核实。</p></div></div>
+<div class="table-scroll"><table><thead><tr><th>元素</th><th>需求等级</th><th>作用</th><th>观察到的信号</th><th>堆肥可用材料</th></tr></thead><tbody>
+{% for item in nutrient_profile.elements %}<tr><td><strong>{{ item.name }}（{{ item.symbol }}）</strong></td><td>{{ item.demand }}</td><td>{{ item.role }}</td><td>{{ item.symptom }}</td><td>{{ item.compost }}</td></tr>{% endfor %}
+</tbody></table></div>
+{% if nutrient_profile.note %}<p class="message">{{ nutrient_profile.note }}</p>{% endif %}
+<p class="meta">{{ nutrient_profile.basis }} 依据：{% for source in nutrient_profile.sources %}<a href="{{ source.url }}" target="_blank" rel="noopener">{{ source.title }}</a>{% if not forloop.last %} · {% endif %}{% endfor %}</p>
+</section>
+{% endif %}
+
+{% if not has_protocol %}
+<section class="section" id="evidence" data-crop-panel="evidence"><div class="heading"><div><h2>科证法来源线索</h2><p>还没有整理成 OGP 协议，但已找到这些可核对的资料；它们目前只是线索，不能算已审核科证法。</p></div></div>
+{% if science_sources %}<div class="table-scroll"><table><thead><tr><th>资料</th><th>类型</th><th>适用范围</th></tr></thead><tbody>{% for item in science_sources %}<tr><td><a href="{{ item.url }}" target="_blank" rel="noopener">{{ item.title }}</a></td><td>{{ item.kind }}</td><td>{{ item.scope }}</td></tr>{% endfor %}</tbody></table></div>{% else %}<p class="empty">暂未找到可核对的科证法来源；可以到<a href="{% url 'community' %}">知识共创</a>补充。</p>{% endif %}
+</section>
+{% endif %}
+{% if research_guides or registry_candidates %}
+<details class="panel section">
+  <summary>更多协议来源</summary>
+  <p class="meta">这些资料用于后续整理。采用前需核对正文与当地栽培条件。</p>
+  {% for guide in research_guides %}
+  <p><a href="{{ guide.url }}">{{ guide.title }}</a><small class="evidence">{{ guide.scope }}</small></p>
+  {% endfor %}
+  {% if registry_count %}<h3>地方标准候选（{{ registry_count }}）</h3>{% endif %}
+  {% for candidate in registry_candidates %}
+  <p><a href="{{ candidate.url }}">{{ candidate.title }}</a><small class="evidence">{{ candidate.number }} · {{ candidate.registry_region }} · 目录显示{{ candidate.status }}</small></p>
+  {% endfor %}
+</details>
+{% endif %}
+{% if balcony %}
+<section class="section" data-crop-panel="profile"><div class="heading"><div><h2>阳台种植卡</h2><p>这是“这个作物在阳台大概什么时候能开始种”的参考卡：先看光照和支架，再看地区月份。省份窗口来自具体资料；没有本省资料时，用“通用窗口”兜底，不保证适用于所有地区。</p></div></div>
+<div class="detail-grid"><div><section class="panel"><h2>适配条件</h2><dl>
+<dt>三维标签</dt><dd>{% for trait in balcony.traits %}{% if trait == 'taste' %}好吃{% elif trait == 'fun' %}好玩{% else %}好看{% endif %}{% if not forloop.last %}、{% endif %}{% endfor %}</dd>
+<dt>每天直射光</dt><dd>不少于 {{ balcony.sun_hours_min }} 小时</dd>
+<dt>需要支架</dt><dd>{{ balcony.needs_support|yesno:"是,否" }}</dd>
+</dl><p>{{ balcony.reason }}</p></section>
+<section class="panel"><h2>地区开始窗口</h2><table><thead><tr><th>地区</th><th>参考开始月份</th><th>出处</th></tr></thead><tbody>
+{% for w in balcony_windows %}<tr><td>{% if w.region == 'default' %}通用{% else %}{{ w.region }}{% endif %}</td><td>{{ w.months|join:"、" }} 月</td><td>{% if w.source == "checked" %}{% if w.source_url %}<a href="{{ w.source_url }}" target="_blank" rel="noopener">{{ w.source_note|truncatechars:40 }}</a>{% else %}{{ w.source_note }}{% endif %}{% else %}通用窗口{% endif %}</td></tr>{% endfor %}
+</tbody></table></section></div>
+<aside><section class="panel"><h2>怎么用这张卡</h2><p>先按城市查地区方案；有出处的窗口优先，没有本省来源时回退通用窗口，种前按当地天气核对。</p></section></aside></div>
+</section>
+{% endif %}
+<section class="section crop-observe" data-crop-panel="profile">
+  <div class="heading"><div><h2>你在这里看到什么？</h2><p>不用带队、不用集合。按你自己的盆和地观察；卡片上的月份只是参考，记下实际出苗、开花、采收、天气和问题。</p></div></div>
+  {% if activities %}{% for activity in activities %}<article class="panel crop-observation-card"><span class="pill">自己观察</span><h3>{{ activity.title }}</h3><p>{{ activity.setting }}</p><p>{{ activity.objective }}</p><ol>{% for step in activity.steps %}<li>{{ step }}</li>{% endfor %}</ol><p><strong>记录内容</strong> {{ activity.record_prompt }}</p></article>{% endfor %}{% endif %}
+  <div class="actions"><a class="button" href="{% url 'diary_new' %}?crop={{ crop.pk }}">记录这一茬</a><a class="outline" href="{% url 'community' %}">看知识共创里的观察</a></div>
+  <p class="meta">记录时可以勾选“同步到知识共创”，让别的种植者也能参考；不想公开就只留给自己。</p>
+</section>
+<span id="evidence" aria-hidden="true"></span>
+{% if environment_facts %}
+<section class="section" data-crop-panel="evidence"><div class="heading"><div><h2>环境与天气要点</h2><p>汇总自本作物 {{ environment_protocols }} 份协议原文；实时天气在地块页与首页查看，播种前仍请核对当地预报。</p></div></div>
+<div class="table-scroll"><table><thead><tr><th>要素</th><th>协议原文要求</th></tr></thead><tbody>
+{% for label, value in environment_facts %}<tr><th>{{ label }}</th><td>{{ value }}</td></tr>{% endfor %}
+</tbody></table></div></section>
+{% endif %}
+</div>
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.crop-info-tabs a'));
+  var panels=[].slice.call(document.querySelectorAll('[data-crop-panel]'));
+  function show(name){
+    if(!name) name='overview';
+    var found=false;
+    panels.forEach(function(p){var on=p.getAttribute('data-crop-panel')===name; p.hidden=!on; if(on) found=true;});
+    tabs.forEach(function(a){var on=a.getAttribute('href')==='#'+name; a.classList.toggle('active',on);});
+    if(!found){panels.forEach(function(p){p.hidden=false;});}
+  }
+  tabs.forEach(function(a){a.addEventListener('click',function(e){e.preventDefault(); var n=a.getAttribute('href').slice(1); show(n); try{history.replaceState(null,'','#'+n);}catch(err){}});});
+  show(location.hash ? location.hash.slice(1) : 'overview');
+})();
+</script>
+{% endblock %}

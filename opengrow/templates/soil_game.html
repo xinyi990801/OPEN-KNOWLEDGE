@@ -1,0 +1,42 @@
+{% extends 'base.html' %}{% load static %}{% block title %}一步一步学种 · 知耕{% endblock %}{% block content %}
+<div class="wrap page soil-game-page">
+  {% if not city_selected and not crop %}
+  <section class="game-location">
+    <p class="home-kicker">STEP 0 · 先选你在的地方</p>
+    <h1>你在哪里种？</h1>
+    <p class="lead">先选城市、月份和日照，我们按你的地方推荐作物。你也可以不选推荐的，自己挑，但会先告诉你风险。</p>
+    <form method="get" class="panel game-location-form">
+      <div class="game-location-grid">
+        <div class="field"><label for="id_city">所在城市</label><select name="city" id="id_city" required><option value="">请选择城市</option>{% for province, city_list in cities %}<optgroup label="{{ province }}">{% for city, _ in city_list %}<option value="{{ city }}">{{ city }}</option>{% endfor %}</optgroup>{% endfor %}</select></div>
+        <div class="field"><label for="id_month">计划月份</label><select name="month" id="id_month">{% for m in months %}<option value="{{ m }}"{% if m == month %} selected{% endif %}>{{ m }} 月</option>{% endfor %}</select></div>
+        <div class="field"><label for="id_sun">每天直射光</label><select name="sun" id="id_sun"><option value="0"{% if sun == 0 %} selected{% endif %}>少于 2 小时</option><option value="2"{% if sun == 2 %} selected{% endif %}>2–5 小时</option><option value="6"{% if sun == 6 %} selected{% endif %}>6 小时或更多</option></select></div>
+      </div>
+      <button>看我这里能种什么</button>
+    </form>
+    <p class="game-foot">先看地方，再看作物；推荐不是限制。</p>
+  </section>
+{% else %}
+  <header class="game-head">
+    <p class="home-kicker">MY GROWING PREP · SOIL &amp; COMPOST</p>
+    <h1>一步一步，把这一茬种下去</h1>
+    <p class="lead">选盆 → 选土 → 堆肥 → 怎么种。每一步都会告诉你为什么这样选、会发生什么。</p>
+    {% if city_selected %}<p class="game-crop-line">你在：<strong>{{ city_selected }}</strong><span>{{ city_province }} · {{ month }} 月 · {% if sun == 6 %}6 小时以上{% elif sun == 2 %}2–5 小时{% else %}少于 2 小时{% endif %}</span></p>{% endif %}
+    <p class="game-crop-line" id="game-crop-line">{% if crop %}这一茬：<strong>{{ crop.name }}</strong><span>{{ crop.category }}</span>{% endif %}</p>
+  </header>
+  <div class="game-shell">
+    <ol class="game-progress" id="game-progress"{% if not crop %} hidden{% endif %}>
+      <li data-dot="pot" class="is-active"><span>1</span>选盆</li>
+      <li data-dot="soil"><span>2</span>选土</li>
+      <li data-dot="compost"><span>3</span>堆肥</li>
+      <li data-dot="planting"><span>4</span>怎么种</li>
+    </ol>
+    <div id="soil-game-stage" class="game-stage" aria-live="polite" data-city="{{ city_selected }}" data-province="{{ city_province }}" data-month="{{ month }}" data-sun="{{ sun }}" data-crop="{{ crop.pk|default:"" }}" data-crop-name="{{ crop.name|default:"" }}" data-crop-category="{{ crop.category|default:"" }}"></div>
+    <div class="game-nav" id="game-nav" hidden><button type="button" class="outline" id="game-back">← 上一步</button><button type="button" class="outline" id="game-restart">重新开始</button></div>
+    <noscript><p class="message">需要开启 JavaScript 才能使用这个教程。也可以直接阅读：<a href="{% url 'guide_detail' 'my-first-growing-cycle' %}">测土·堆肥·种一茬</a> · <a href="{% url 'guide_detail' 'my-compost-methods' %}">堆肥方法手册</a>。</p></noscript>
+  </div>
+  <p class="game-foot">内容来自我的种植与堆肥记录；土壤污染与食品安全问题请按当地专业意见处理。</p>
+{% endif %}
+{{ recommendations|json_script:"game-recommendations" }}
+{{ crop_choices|json_script:"crop-choices" }}
+<script src="{% static 'soil-game.js' %}" defer></script>
+{% endblock %}

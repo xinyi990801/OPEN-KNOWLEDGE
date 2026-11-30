@@ -1,0 +1,1923 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "OGP 1.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "ogp_version",
+    "protocol_id",
+    "protocol_version",
+    "protocol_title",
+    "method_type",
+    "crop_id",
+    "variety_id",
+    "author_id",
+    "parent_protocol_id",
+    "parent_version_id",
+    "created_at",
+    "updated_at",
+    "region",
+    "environment",
+    "timing",
+    "cultivation",
+    "planting",
+    "management",
+    "harvest",
+    "verification",
+    "versioning",
+    "licensing",
+    "sources",
+    "steps"
+  ],
+  "properties": {
+    "ogp_version": {
+      "const": "1.0"
+    },
+    "protocol_id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "protocol_version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "protocol_title": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 255
+    },
+    "method_type": {
+      "enum": [
+        "scientific",
+        "personal",
+        "supplement"
+      ]
+    },
+    "crop_id": {
+      "type": "string",
+      "pattern": "^[-a-z0-9_]+$"
+    },
+    "variety_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "author_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "parent_protocol_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "uuid"
+    },
+    "parent_version_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "region": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "country",
+        "province",
+        "city",
+        "county",
+        "climate_zone",
+        "latitude",
+        "longitude",
+        "altitude_min",
+        "altitude_max",
+        "regional_description"
+      ],
+      "properties": {
+        "country": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "province": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "city": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "county": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "climate_zone": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "latitude": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "longitude": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "altitude_min": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "altitude_max": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "regional_description": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "environment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "air_temperature",
+        "soil_temperature",
+        "germination_temperature",
+        "frost_conditions",
+        "light_requirements",
+        "rainfall_requirements",
+        "humidity_requirements",
+        "soil_type",
+        "soil_ph",
+        "soil_fertility",
+        "drainage_requirements"
+      ],
+      "properties": {
+        "air_temperature": {
+          "anyOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "original_value",
+                "original_unit",
+                "standard_value",
+                "standard_unit",
+                "min",
+                "max",
+                "conditions",
+                "notes"
+              ],
+              "properties": {
+                "original_value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "original_unit": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "standard_value": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "standard_unit": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "min": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "max": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "conditions": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "notes": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "soil_temperature": {
+          "anyOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "original_value",
+                "original_unit",
+                "standard_value",
+                "standard_unit",
+                "min",
+                "max",
+                "conditions",
+                "notes"
+              ],
+              "properties": {
+                "original_value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "original_unit": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "standard_value": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "standard_unit": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "min": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "max": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "conditions": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "notes": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "germination_temperature": {
+          "anyOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "original_value",
+                "original_unit",
+                "standard_value",
+                "standard_unit",
+                "min",
+                "max",
+                "conditions",
+                "notes"
+              ],
+              "properties": {
+                "original_value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "original_unit": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "standard_value": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "standard_unit": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "min": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "max": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "conditions": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "notes": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "frost_conditions": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "light_requirements": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "rainfall_requirements": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "humidity_requirements": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "soil_type": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "soil_ph": {
+          "anyOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "original_value",
+                "original_unit",
+                "standard_value",
+                "standard_unit",
+                "min",
+                "max",
+                "conditions",
+                "notes"
+              ],
+              "properties": {
+                "original_value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "original_unit": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "standard_value": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "standard_unit": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "min": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "max": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "conditions": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "notes": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "soil_fertility": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "drainage_requirements": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "timing": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sowing_window",
+        "seedling_window",
+        "transplanting_window",
+        "harvest_window",
+        "growing_days",
+        "seasonal_conditions",
+        "traditional_solar_terms",
+        "phenological_indicators",
+        "timing_notes"
+      ],
+      "properties": {
+        "sowing_window": {
+          "anyOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "start_date",
+                "end_date",
+                "months",
+                "description",
+                "conditions"
+              ],
+              "properties": {
+                "start_date": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "format": "date"
+                },
+                "end_date": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "format": "date"
+                },
+                "months": {
+                  "type": [
+                    "array",
+                    "null"
+                  ],
+                  "items": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 12
+                  }
+                },
+                "description": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "conditions": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "seedling_window": {
+          "anyOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "start_date",
+                "end_date",
+                "months",
+                "description",
+                "conditions"
+              ],
+              "properties": {
+                "start_date": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "format": "date"
+                },
+                "end_date": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "format": "date"
+                },
+                "months": {
+                  "type": [
+                    "array",
+                    "null"
+                  ],
+                  "items": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 12
+                  }
+                },
+                "description": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "conditions": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "transplanting_window": {
+          "anyOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "start_date",
+                "end_date",
+                "months",
+                "description",
+                "conditions"
+              ],
+              "properties": {
+                "start_date": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "format": "date"
+                },
+                "end_date": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "format": "date"
+                },
+                "months": {
+                  "type": [
+                    "array",
+                    "null"
+                  ],
+                  "items": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 12
+                  }
+                },
+                "description": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "conditions": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "harvest_window": {
+          "anyOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "start_date",
+                "end_date",
+                "months",
+                "description",
+                "conditions"
+              ],
+              "properties": {
+                "start_date": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "format": "date"
+                },
+                "end_date": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "format": "date"
+                },
+                "months": {
+                  "type": [
+                    "array",
+                    "null"
+                  ],
+                  "items": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 12
+                  }
+                },
+                "description": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "conditions": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "growing_days": {
+          "anyOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "original_value",
+                "original_unit",
+                "standard_value",
+                "standard_unit",
+                "min",
+                "max",
+                "conditions",
+                "notes"
+              ],
+              "properties": {
+                "original_value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "original_unit": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "standard_value": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "standard_unit": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "min": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "max": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "conditions": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "notes": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "seasonal_conditions": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "traditional_solar_terms": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "string"
+          }
+        },
+        "phenological_indicators": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "timing_notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "cultivation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "cultivation_type",
+        "open_field",
+        "greenhouse",
+        "container",
+        "balcony",
+        "hydroponics",
+        "other_conditions"
+      ],
+      "properties": {
+        "cultivation_type": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "open_field": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "greenhouse": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "container": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "balcony": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "hydroponics": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "other_conditions": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "planting": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "soil_preparation",
+        "bed_width",
+        "bed_height",
+        "sowing_depth",
+        "seed_quantity",
+        "seed_treatment",
+        "sowing_method",
+        "plant_spacing",
+        "row_spacing",
+        "planting_density"
+      ],
+      "properties": {
+        "soil_preparation": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "bed_width": {
+          "anyOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "original_value",
+                "original_unit",
+                "standard_value",
+                "standard_unit",
+                "min",
+                "max",
+                "conditions",
+                "notes"
+              ],
+              "properties": {
+                "original_value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "original_unit": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "standard_value": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "standard_unit": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "min": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "max": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "conditions": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "notes": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "bed_height": {
+          "anyOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "original_value",
+                "original_unit",
+                "standard_value",
+                "standard_unit",
+                "min",
+                "max",
+                "conditions",
+                "notes"
+              ],
+              "properties": {
+                "original_value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "original_unit": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "standard_value": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "standard_unit": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "min": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "max": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "conditions": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "notes": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "sowing_depth": {
+          "anyOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "original_value",
+                "original_unit",
+                "standard_value",
+                "standard_unit",
+                "min",
+                "max",
+                "conditions",
+                "notes"
+              ],
+              "properties": {
+                "original_value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "original_unit": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "standard_value": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "standard_unit": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "min": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "max": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "conditions": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "notes": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "seed_quantity": {
+          "anyOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "original_value",
+                "original_unit",
+                "standard_value",
+                "standard_unit",
+                "min",
+                "max",
+                "conditions",
+                "notes"
+              ],
+              "properties": {
+                "original_value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "original_unit": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "standard_value": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "standard_unit": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "min": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "max": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "conditions": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "notes": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "seed_treatment": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sowing_method": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "plant_spacing": {
+          "anyOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "original_value",
+                "original_unit",
+                "standard_value",
+                "standard_unit",
+                "min",
+                "max",
+                "conditions",
+                "notes"
+              ],
+              "properties": {
+                "original_value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "original_unit": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "standard_value": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "standard_unit": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "min": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "max": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "conditions": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "notes": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "row_spacing": {
+          "anyOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "original_value",
+                "original_unit",
+                "standard_value",
+                "standard_unit",
+                "min",
+                "max",
+                "conditions",
+                "notes"
+              ],
+              "properties": {
+                "original_value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "original_unit": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "standard_value": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "standard_unit": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "min": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "max": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "conditions": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "notes": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "planting_density": {
+          "anyOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "original_value",
+                "original_unit",
+                "standard_value",
+                "standard_unit",
+                "min",
+                "max",
+                "conditions",
+                "notes"
+              ],
+              "properties": {
+                "original_value": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "original_unit": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "standard_value": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "standard_unit": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "min": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "max": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "conditions": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "notes": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "management": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "irrigation_method",
+        "irrigation_requirements",
+        "fertilization_plan",
+        "pruning_method",
+        "trellis_requirements",
+        "pollination_requirements",
+        "weed_control",
+        "pest_management",
+        "disease_management",
+        "green_control_methods"
+      ],
+      "properties": {
+        "irrigation_method": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "irrigation_requirements": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "fertilization_plan": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "pruning_method": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "trellis_requirements": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "pollination_requirements": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "weed_control": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "pest_management": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "disease_management": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "green_control_methods": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "harvest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "previous_crop",
+        "next_crop",
+        "rotation_rules",
+        "intercropping",
+        "companion_planting",
+        "continuous_cropping_risks",
+        "maturity_indicators",
+        "harvest_method",
+        "storage_conditions"
+      ],
+      "properties": {
+        "previous_crop": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "next_crop": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "rotation_rules": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "intercropping": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "companion_planting": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "continuous_cropping_risks": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "maturity_indicators": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "harvest_method": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "storage_conditions": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "verification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "verification_status",
+        "evidence_type",
+        "review_status",
+        "reviewer",
+        "field_trial_records",
+        "validation_region",
+        "validation_conditions",
+        "limitations",
+        "safety_notes"
+      ],
+      "properties": {
+        "verification_status": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "evidence_type": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "review_status": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "reviewer": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "field_trial_records": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "string"
+          }
+        },
+        "validation_region": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "validation_conditions": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "limitations": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "safety_notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "versioning": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "version_number",
+        "parent_version",
+        "change_log",
+        "contributors",
+        "review_records",
+        "release_date",
+        "superseded_by"
+      ],
+      "properties": {
+        "version_number": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "parent_version": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "change_log": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "contributors": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "string"
+          }
+        },
+        "review_records": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "string"
+          }
+        },
+        "release_date": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "superseded_by": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "licensing": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "visibility",
+        "license_type",
+        "redistribution_allowed",
+        "modification_allowed",
+        "attribution_required",
+        "commercial_use_allowed"
+      ],
+      "properties": {
+        "visibility": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "license_type": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "redistribution_allowed": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "modification_allowed": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "attribution_required": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "commercial_use_allowed": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "source_id",
+          "source_type",
+          "source_title",
+          "publisher",
+          "author",
+          "publication_date",
+          "source_url",
+          "standard_number",
+          "doi",
+          "page_reference",
+          "section_reference",
+          "evidence_record",
+          "license",
+          "access_status",
+          "field_path"
+        ],
+        "properties": {
+          "source_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "source_type": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "source_title": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "publisher": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "author": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "publication_date": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "source_url": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "uri"
+          },
+          "standard_number": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "doi": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "page_reference": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "section_reference": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "evidence_record": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "license": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "access_status": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "field_path": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "steps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "title",
+          "instructions"
+        ],
+        "properties": {
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "instructions": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  }
+}

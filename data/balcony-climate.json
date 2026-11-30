@@ -1,0 +1,470 @@
+{
+ "lettuce": {
+  "temp_min": 4,
+  "temp_max": 24,
+  "frost_tender": false,
+  "heat_tender": true,
+  "indoor_ok": true,
+  "note": "冷凉季作物，高温易抽薹/品质下降",
+  "zone": "cool"
+ },
+ "bok-choy": {
+  "temp_min": 4,
+  "temp_max": 24,
+  "frost_tender": false,
+  "heat_tender": true,
+  "indoor_ok": true,
+  "note": "冷凉季作物，高温易抽薹/品质下降",
+  "zone": "cool"
+ },
+ "spinach": {
+  "temp_min": 4,
+  "temp_max": 24,
+  "frost_tender": false,
+  "heat_tender": true,
+  "indoor_ok": true,
+  "note": "冷凉季作物，高温易抽薹/品质下降",
+  "zone": "cool"
+ },
+ "kale": {
+  "temp_min": 4,
+  "temp_max": 24,
+  "frost_tender": false,
+  "heat_tender": true,
+  "indoor_ok": true,
+  "note": "冷凉季作物，高温易抽薹/品质下降",
+  "zone": "cool"
+ },
+ "stem-lettuce-leaf": {
+  "temp_min": 4,
+  "temp_max": 24,
+  "frost_tender": false,
+  "heat_tender": true,
+  "indoor_ok": true,
+  "note": "冷凉季作物，高温易抽薹/品质下降",
+  "zone": "cool"
+ },
+ "crown-daisy": {
+  "temp_min": 4,
+  "temp_max": 24,
+  "frost_tender": false,
+  "heat_tender": true,
+  "indoor_ok": true,
+  "note": "冷凉季作物，高温易抽薹/品质下降",
+  "zone": "cool"
+ },
+ "mustard-greens": {
+  "temp_min": 4,
+  "temp_max": 24,
+  "frost_tender": false,
+  "heat_tender": true,
+  "indoor_ok": true,
+  "note": "冷凉季作物，高温易抽薹/品质下降",
+  "zone": "cool"
+ },
+ "cilantro": {
+  "temp_min": 4,
+  "temp_max": 24,
+  "frost_tender": false,
+  "heat_tender": true,
+  "indoor_ok": true,
+  "note": "冷凉季作物，高温易抽薹/品质下降",
+  "zone": "cool"
+ },
+ "parsley": {
+  "temp_min": 4,
+  "temp_max": 24,
+  "frost_tender": false,
+  "heat_tender": true,
+  "indoor_ok": true,
+  "note": "冷凉季作物，高温易抽薹/品质下降",
+  "zone": "cool"
+ },
+ "dill": {
+  "temp_min": 4,
+  "temp_max": 24,
+  "frost_tender": false,
+  "heat_tender": true,
+  "indoor_ok": true,
+  "note": "冷凉季作物，高温易抽薹/品质下降",
+  "zone": "cool"
+ },
+ "cherry-radish": {
+  "temp_min": 4,
+  "temp_max": 24,
+  "frost_tender": false,
+  "heat_tender": true,
+  "indoor_ok": true,
+  "note": "根菜，喜冷凉，忌高温",
+  "zone": "cool"
+ },
+ "carrot": {
+  "temp_min": 4,
+  "temp_max": 24,
+  "frost_tender": false,
+  "heat_tender": true,
+  "indoor_ok": true,
+  "note": "根菜，喜冷凉，忌高温",
+  "zone": "cool"
+ },
+ "scallion": {
+  "temp_min": 4,
+  "temp_max": 28,
+  "frost_tender": false,
+  "heat_tender": false,
+  "indoor_ok": true,
+  "note": "耐寒性较好，夏季高温生长放缓",
+  "zone": "cool"
+ },
+ "garlic-chives": {
+  "temp_min": 4,
+  "temp_max": 28,
+  "frost_tender": false,
+  "heat_tender": false,
+  "indoor_ok": true,
+  "note": "耐寒性较好，夏季高温生长放缓",
+  "zone": "cool"
+ },
+ "pea": {
+  "temp_min": 4,
+  "temp_max": 22,
+  "frost_tender": false,
+  "heat_tender": true,
+  "indoor_ok": false,
+  "note": "喜冷凉，花期怕高温",
+  "zone": "cool"
+ },
+ "strawberry": {
+  "temp_min": 5,
+  "temp_max": 26,
+  "frost_tender": false,
+  "heat_tender": true,
+  "indoor_ok": false,
+  "note": "喜凉爽与充足光照，夏季高温需遮阴",
+  "zone": "cool"
+ },
+ "blueberry": {
+  "temp_min": 5,
+  "temp_max": 26,
+  "frost_tender": false,
+  "heat_tender": true,
+  "indoor_ok": false,
+  "note": "喜凉爽与充足光照，夏季高温需遮阴",
+  "zone": "cool"
+ },
+ "cherry-tomato": {
+  "temp_min": 15,
+  "temp_max": 32,
+  "frost_tender": true,
+  "heat_tender": true,
+  "indoor_ok": false,
+  "note": "喜温果菜，低温停止生长，需强光",
+  "zone": "warm"
+ },
+ "tomato": {
+  "temp_min": 15,
+  "temp_max": 32,
+  "frost_tender": true,
+  "heat_tender": true,
+  "indoor_ok": false,
+  "note": "喜温果菜，低温停止生长，需强光",
+  "zone": "warm"
+ },
+ "chili-pepper": {
+  "temp_min": 15,
+  "temp_max": 32,
+  "frost_tender": true,
+  "heat_tender": true,
+  "indoor_ok": false,
+  "note": "喜温果菜，低温停止生长，需强光",
+  "zone": "warm"
+ },
+ "sweet-pepper": {
+  "temp_min": 15,
+  "temp_max": 32,
+  "frost_tender": true,
+  "heat_tender": true,
+  "indoor_ok": false,
+  "note": "喜温果菜，低温停止生长，需强光",
+  "zone": "warm"
+ },
+ "cucumber": {
+  "temp_min": 15,
+  "temp_max": 32,
+  "frost_tender": true,
+  "heat_tender": true,
+  "indoor_ok": false,
+  "note": "喜温果菜，低温停止生长，需强光",
+  "zone": "warm"
+ },
+ "pumpkin": {
+  "temp_min": 15,
+  "temp_max": 32,
+  "frost_tender": true,
+  "heat_tender": true,
+  "indoor_ok": false,
+  "note": "喜温果菜，低温停止生长，需强光",
+  "zone": "warm"
+ },
+ "zucchini": {
+  "temp_min": 15,
+  "temp_max": 32,
+  "frost_tender": true,
+  "heat_tender": true,
+  "indoor_ok": false,
+  "note": "喜温果菜，低温停止生长，需强光",
+  "zone": "warm"
+ },
+ "green-bean": {
+  "temp_min": 15,
+  "temp_max": 32,
+  "frost_tender": true,
+  "heat_tender": true,
+  "indoor_ok": false,
+  "note": "喜温果菜，低温停止生长，需强光",
+  "zone": "warm"
+ },
+ "water-spinach": {
+  "temp_min": 18,
+  "temp_max": 35,
+  "frost_tender": true,
+  "heat_tender": true,
+  "indoor_ok": false,
+  "note": "喜热，低温易受寒",
+  "zone": "tropical"
+ },
+ "amaranth": {
+  "temp_min": 18,
+  "temp_max": 35,
+  "frost_tender": true,
+  "heat_tender": true,
+  "indoor_ok": false,
+  "note": "喜热，低温易受寒",
+  "zone": "tropical"
+ },
+ "basil": {
+  "temp_min": 12,
+  "temp_max": 32,
+  "frost_tender": true,
+  "heat_tender": true,
+  "indoor_ok": false,
+  "note": "喜温暖，低温易黄叶",
+  "zone": "warm"
+ },
+ "perilla": {
+  "temp_min": 12,
+  "temp_max": 32,
+  "frost_tender": true,
+  "heat_tender": true,
+  "indoor_ok": false,
+  "note": "喜温暖，低温易黄叶",
+  "zone": "warm"
+ },
+ "mint": {
+  "temp_min": 8,
+  "temp_max": 30,
+  "frost_tender": false,
+  "heat_tender": true,
+  "indoor_ok": true,
+  "note": "香草，怕积水，夏季需通风",
+  "zone": "temperate"
+ },
+ "lemon-balm": {
+  "temp_min": 8,
+  "temp_max": 30,
+  "frost_tender": false,
+  "heat_tender": true,
+  "indoor_ok": true,
+  "note": "香草，怕积水，夏季需通风",
+  "zone": "temperate"
+ },
+ "thyme": {
+  "temp_min": 8,
+  "temp_max": 30,
+  "frost_tender": false,
+  "heat_tender": true,
+  "indoor_ok": true,
+  "note": "香草，怕积水，夏季需通风",
+  "zone": "temperate"
+ },
+ "rosemary": {
+  "temp_min": 8,
+  "temp_max": 30,
+  "frost_tender": false,
+  "heat_tender": true,
+  "indoor_ok": true,
+  "note": "香草，怕积水，夏季需通风",
+  "zone": "temperate"
+ },
+ "oregano": {
+  "temp_min": 8,
+  "temp_max": 30,
+  "frost_tender": false,
+  "heat_tender": true,
+  "indoor_ok": true,
+  "note": "香草，怕积水，夏季需通风",
+  "zone": "temperate"
+ },
+ "tulip": {
+  "temp_min": 2,
+  "temp_max": 22,
+  "frost_tender": false,
+  "heat_tender": true,
+  "indoor_ok": true,
+  "note": "球根/冷凉花卉，需低温春化或冷凉环境",
+  "zone": "cool"
+ },
+ "hyacinth": {
+  "temp_min": 2,
+  "temp_max": 22,
+  "frost_tender": false,
+  "heat_tender": true,
+  "indoor_ok": true,
+  "note": "球根/冷凉花卉，需低温春化或冷凉环境",
+  "zone": "cool"
+ },
+ "daffodil": {
+  "temp_min": 2,
+  "temp_max": 22,
+  "frost_tender": false,
+  "heat_tender": true,
+  "indoor_ok": true,
+  "note": "球根/冷凉花卉，需低温春化或冷凉环境",
+  "zone": "cool"
+ },
+ "narcissus": {
+  "temp_min": 2,
+  "temp_max": 22,
+  "frost_tender": false,
+  "heat_tender": true,
+  "indoor_ok": true,
+  "note": "球根/冷凉花卉，需低温春化或冷凉环境",
+  "zone": "cool"
+ },
+ "cyclamen": {
+  "temp_min": 2,
+  "temp_max": 22,
+  "frost_tender": false,
+  "heat_tender": true,
+  "indoor_ok": true,
+  "note": "球根/冷凉花卉，需低温春化或冷凉环境",
+  "zone": "cool"
+ },
+ "phalaenopsis": {
+  "temp_min": 18,
+  "temp_max": 30,
+  "frost_tender": true,
+  "heat_tender": true,
+  "indoor_ok": false,
+  "note": "热带兰花，怕冷，室内明亮散射光",
+  "zone": "tropical"
+ },
+ "jasmine": {
+  "temp_min": 18,
+  "temp_max": 34,
+  "frost_tender": true,
+  "heat_tender": true,
+  "indoor_ok": false,
+  "note": "热带/亚热带花木，怕冷，需强光",
+  "zone": "tropical"
+ },
+ "bougainvillea": {
+  "temp_min": 18,
+  "temp_max": 34,
+  "frost_tender": true,
+  "heat_tender": true,
+  "indoor_ok": false,
+  "note": "热带/亚热带花木，怕冷，需强光",
+  "zone": "tropical"
+ },
+ "petunia": {
+  "temp_min": 12,
+  "temp_max": 32,
+  "frost_tender": true,
+  "heat_tender": true,
+  "indoor_ok": false,
+  "note": "喜温花卉，低温需室内",
+  "zone": "warm"
+ },
+ "marigold": {
+  "temp_min": 12,
+  "temp_max": 32,
+  "frost_tender": true,
+  "heat_tender": true,
+  "indoor_ok": false,
+  "note": "喜温花卉，低温需室内",
+  "zone": "warm"
+ },
+ "pelargonium": {
+  "temp_min": 12,
+  "temp_max": 32,
+  "frost_tender": true,
+  "heat_tender": true,
+  "indoor_ok": true,
+  "note": "喜温花卉，低温需室内",
+  "zone": "temperate"
+ },
+ "kalanchoe": {
+  "temp_min": 12,
+  "temp_max": 32,
+  "frost_tender": true,
+  "heat_tender": true,
+  "indoor_ok": false,
+  "note": "喜温花卉，低温需室内",
+  "zone": "warm"
+ },
+ "hydrangea": {
+  "temp_min": 8,
+  "temp_max": 30,
+  "frost_tender": false,
+  "heat_tender": true,
+  "indoor_ok": true,
+  "note": "温带花木，夏季高温需遮阴/通风",
+  "zone": "temperate"
+ },
+ "rose": {
+  "temp_min": 8,
+  "temp_max": 30,
+  "frost_tender": false,
+  "heat_tender": true,
+  "indoor_ok": true,
+  "note": "温带花木，夏季高温需遮阴/通风",
+  "zone": "temperate"
+ },
+ "mimosa": {
+  "temp_min": 15,
+  "temp_max": 32,
+  "frost_tender": true,
+  "heat_tender": true,
+  "indoor_ok": false,
+  "note": "喜温，怕冷",
+  "zone": "warm"
+ },
+ "lemon": {
+  "temp_min": 12,
+  "temp_max": 33,
+  "frost_tender": true,
+  "heat_tender": true,
+  "indoor_ok": false,
+  "note": "亚热带果树，低温需室内/保温",
+  "zone": "tropical"
+ },
+ "kumquat": {
+  "temp_min": 12,
+  "temp_max": 33,
+  "frost_tender": true,
+  "heat_tender": true,
+  "indoor_ok": false,
+  "note": "亚热带果树，低温需室内/保温",
+  "zone": "tropical"
+ },
+ "fig": {
+  "temp_min": 12,
+  "temp_max": 33,
+  "frost_tender": true,
+  "heat_tender": true,
+  "indoor_ok": false,
+  "note": "亚热带果树，低温需室内/保温",
+  "zone": "tropical"
+ }
+}

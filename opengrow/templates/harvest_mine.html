@@ -1,0 +1,6 @@
+{% extends 'base.html' %}{% block content %}<div class="wrap page"><div class="heading"><div><h1>我的采收</h1><p class="lead">从「我的种植法」中的实践记录添加实际采收。</p></div><a class="outline" href="{% url 'mine' %}">回到我的种植法</a></div>
+{% for batch in batches %}<section class="panel"><div class="heading"><div><h2>{{ batch.trial.version.protocol.crop }}{% if batch.variety %} · {{ batch.variety }}{% endif %}</h2><p>{{ batch.date|date:"Y-m-d" }} · 实际采收 {{ batch.quantity }} {{ batch.get_unit_display }}</p></div>
+<div class="actions"><a class="outline" href="{% url 'version' batch.trial.version.protocol_id batch.trial.version.number %}">查看种植记录</a>
+{% if batch.listing %}<a class="button" href="{% url 'listing' batch.listing.pk %}">查看商品</a>{% else %}<a class="button" href="{% url 'new_listing' batch.pk %}">出售这批采收</a>{% endif %}</div></div>
+{% if batch.listing %}<p>上架 {{ batch.listing.quantity }} {{ batch.get_unit_display }} · 可下单 {{ batch.listing.remaining }} {{ batch.get_unit_display }}{% if not batch.listing.is_open %} · 暂停出售{% endif %}</p>{% endif %}</section>{% empty %}<p class="empty">还没有采收批次。打开一份<a href="{% url 'mine' %}">个人种植法</a>，先记录实际种植，再添加采收。</p>{% endfor %}
+</div>{% endblock %}

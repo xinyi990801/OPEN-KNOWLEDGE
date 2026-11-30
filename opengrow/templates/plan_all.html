@@ -1,0 +1,57 @@
+{% extends 'base.html' %}{% load static %}{% block title %}{{ crop.name }} · 本茬方案 · 知耕{% endblock %}{% block content %}
+<div class="wrap page plan-all-page">
+  <form method="get" class="plan-selector panel">
+    <div class="plan-selector-grid">
+      <label>作物<select name="crop">{% for item in crop_choices %}<option value="{{ item.pk }}"{% if item.pk == crop.pk %} selected{% endif %}>{{ item.name }} · {{ item.category }}</option>{% endfor %}</select></label>
+      <label>城市<select name="city">{% for province, city_list in cities %}<optgroup label="{{ province }}">{% for city_name, _ in city_list %}<option value="{{ city_name }}"{% if city_name == city %} selected{% endif %}>{{ city_name }}</option>{% endfor %}</optgroup>{% endfor %}</select></label>
+      <label>月份<select name="month"><option value="1"{% if month == 1 %} selected{% endif %}>1 月</option><option value="2"{% if month == 2 %} selected{% endif %}>2 月</option><option value="3"{% if month == 3 %} selected{% endif %}>3 月</option><option value="4"{% if month == 4 %} selected{% endif %}>4 月</option><option value="5"{% if month == 5 %} selected{% endif %}>5 月</option><option value="6"{% if month == 6 %} selected{% endif %}>6 月</option><option value="7"{% if month == 7 %} selected{% endif %}>7 月</option><option value="8"{% if month == 8 %} selected{% endif %}>8 月</option><option value="9"{% if month == 9 %} selected{% endif %}>9 月</option><option value="10"{% if month == 10 %} selected{% endif %}>10 月</option><option value="11"{% if month == 11 %} selected{% endif %}>11 月</option><option value="12"{% if month == 12 %} selected{% endif %}>12 月</option></select></label>
+      <label>直射光<select name="sun"><option value="0"{% if sun == 0 %} selected{% endif %}>少于 2 小时</option><option value="2"{% if sun == 2 %} selected{% endif %}>2–5 小时</option><option value="6"{% if sun == 6 %} selected{% endif %}>6 小时以上</option></select></label>
+      <button class="button" type="submit">生成我的方案</button>
+    </div>
+  </form>
+
+  <header class="plan-head">
+    <p class="home-kicker">CROP PLAN · 全作物方案生成器</p>
+    <h1>{{ city }}，{{ month }} 月种{{ crop.name }}</h1>
+    <p class="lead">{{ guide.category }} · {% if balcony %}阳台参考窗口 {{ window_months|join:"、" }} 月{% else %}暂未收录阳台窗口，以下为品类通用建议{% endif %} · 参考方案，不替代当地农技判断。</p>
+    <div class="plan-scenario"><span>{{ city }}</span><span>{{ month }} 月</span><span>{% if sun == 6 %}6 小时以上光照{% elif sun == 2 %}2–5 小时光照{% else %}少于 2 小时光照{% endif %}</span><span>{{ crop.name }}</span>{% if climate %}<span>月均温 {{ climate.temp }}℃</span>{% endif %}</div>
+  </header>
+  {% if risk %}<div class="plan-risk-banner">{{ risk }}</div>{% endif %}
+
+  <section class="plan-choice-grid">
+    <article class="panel plan-choice"><p class="plan-num">01 · 选盆</p><h2>容器你说了算</h2>
+      {% for key, label, note in pot_options %}<label class="plan-radio"><input type="radio" name="pot" value="{{ key }}"{% if key == guide.pot %} checked{% endif %}><span><strong>{{ label }}</strong><small>{{ note }}{% if key == guide.pot %} · 推荐{% endif %}</small></span></label>{% endfor %}
+    </article>
+    <article class="panel plan-choice"><p class="plan-num">02 · 选土</p><h2>土与底肥</h2>
+      <label class="plan-radio"><input type="radio" name="soil" value="mix" checked><span><strong>园土 + 珍珠岩</strong><small>成本低；有成熟堆肥时再拌入</small></span></label>
+      <label class="plan-radio"><input type="radio" name="soil" value="bag"><span><strong>买营养土</strong><small>省事；注意疏松排水</small></span></label>
+      <label class="plan-radio"><input type="radio" name="soil" value="custom"><span><strong>椰糠/泥炭 + 珍珠岩</strong><small>更轻；适合阳台盆栽</small></span></label>
+    </article>
+    <article class="panel plan-choice"><p class="plan-num">03 · 堆肥</p><h2>这茬怎么安排堆肥</h2>
+      <label class="plan-radio"><input type="radio" name="compost" value="use" checked><span><strong>有成熟堆肥</strong><small>直接作基肥；少量、腐熟</small></span></label>
+      <label class="plan-radio"><input type="radio" name="compost" value="make"><span><strong>没有，愿意自制/外购</strong><small>这一茬先不用；留给下一茬</small></span></label>
+      <label class="plan-radio"><input type="radio" name="compost" value="none"><span><strong>不用堆肥</strong><small>靠底土和追肥</small></span></label>
+    </article>
+    <article class="panel plan-choice"><p class="plan-num">04 · 怎么种</p><h2>种植方式自己选</h2>
+      {% for key, label, detail in guide.methods %}<label class="plan-radio"><input type="radio" name="method" value="{{ key }}"{% if key == guide.recommend %} checked{% endif %}><span><strong>{{ label }}</strong><small>{{ detail }}{% if key == guide.recommend %} · 推荐{% endif %}</small></span></label>{% endfor %}
+    </article>
+  </section>
+  <div class="plan-choice-summary panel"><div><p class="plan-num">你的选择</p><div id="plan-choice-list"></div></div><button type="button" class="button" id="plan-all-generate-2">按我的选择生成计划</button></div>
+  {% if profile %}
+  <section class="section"><div class="heading"><div><h2>{{ crop.name }}的元素需求</h2><p>需求等级用来判断可能缺什么，不是施肥量；先看症状、少量试、记录 7–10 天。</p></div></div>
+    <div class="table-scroll"><table class="nutrient-table"><thead><tr><th>元素</th><th>需求</th><th>作用</th><th>观察信号</th><th>堆肥材料</th></tr></thead><tbody>{% for item in profile.elements %}<tr><td><strong>{{ item.name }}（{{ item.symbol }}）</strong></td><td>{{ item.demand }}</td><td>{{ item.role }}</td><td>{{ item.symptom }}</td><td>{{ item.compost }}</td></tr>{% endfor %}</tbody></table></div>
+    {% if profile.note %}<p class="message">{{ profile.note }}</p>{% endif %}
+    <p class="meta">{{ profile.basis }} 依据：{% for source in profile.sources %}<a href="{{ source.url }}" target="_blank" rel="noopener">{{ source.title }}</a>{% if not forloop.last %} · {% endif %}{% endfor %}</p>
+  </section>
+  {% endif %}
+
+  <section class="plan-calendar-block">
+    <div class="plan-calendar-head"><div><h3>本茬日历</h3><p>按定植日期自动排任务；下载 .ics 可导入手机/电脑日历，当天和提前一天提醒。</p></div><div class="plan-controls"><label>定植日期<input type="date" id="plan-all-start" value="2026-11-15"></label><button type="button" class="button" id="plan-all-generate">生成计划</button></div></div>
+    <div id="plan-all-result" hidden></div>
+  </section>
+  <div class="actions"><a class="outline" href="{% url 'crop' crop.pk %}">打开{{ crop.name }}作物档案</a><a class="outline" href="{% url 'community_method_new' %}">把我的方法发布为补充法</a><a class="outline" href="{% url 'soil_game' %}?crop={{ crop.pk }}">一步一步怎么种</a></div>
+  <p class="game-foot">方案为品类通用建议；阳台/城市/供暖条件不同，种前请按当地天气与苗况调整。</p>
+</div>
+{{ tasks|json_script:"plan-all-tasks" }}
+<script src="{% static 'plan-all.js' %}" defer></script>
+{% endblock %}

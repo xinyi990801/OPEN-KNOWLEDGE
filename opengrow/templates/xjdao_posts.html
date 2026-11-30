@@ -1,0 +1,8 @@
+{% extends 'base.html' %}{% block title %}我的乡建 DAO 分享 · 知耕{% endblock %}{% block content %}
+<div class="wrap page"><h1>我的乡建 DAO 分享</h1>
+<p class="meta">身份：{% if user.xjdao_identity %}{{ user.xjdao_identity.handle|default:user.xjdao_identity.sub }}{% else %}未绑定（<a href="{% url 'xjdao_start' %}">去绑定</a>）{% endif %}</p>
+{% for post in posts %}<section class="panel"><p>{{ post.created_at|date:"Y-m-d H:i" }} · {{ post.get_status_display }}</p>
+<p>{% if post.version %}协议：<a href="{% url 'version' post.protocol_id post.version.number %}">{{ post.version.document.protocol_title }}</a>{% endif %}</p>
+{% if post.post_url %}<a class="outline" href="{{ post.post_url }}" target="_blank" rel="noopener">查看帖子</a>{% endif %}
+{% if post.error %}<small>{{ post.error|truncatechars:160 }}</small>{% endif %}</section>{% empty %}<p class="empty">还没有分享记录。</p>{% endfor %}</div>
+{% endblock %}

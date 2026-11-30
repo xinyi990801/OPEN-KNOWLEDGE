@@ -1,0 +1,52 @@
+{% extends 'base.html' %}{% block title %}{{ listing.title }} · 知耕{% endblock %}{% block content %}
+<div class="wrap page narrow"><p class="crumb"><a href="{% url 'harvest_market' %}">当季采收</a></p>
+<h1>{{ listing.title }}</h1><p class="lead">采收信息由种植者提供。</p>
+<section class="panel"><h2>批次与价格</h2><dl>
+<dt>作物</dt><dd>{{ listing.batch.trial.version.protocol.crop }}</dd>{% if listing.batch.variety %}<dt>品种</dt><dd>{{ listing.batch.variety }}</dd>{% endif %}
+<dt>采收日期</dt><dd>{{ listing.batch.date|date:"Y-m-d" }}</dd><dt>种植者</dt><dd>{{ listing.batch.trial.author.get_username }}</dd>
+<dt>交付地区</dt><dd>{{ listing.region }}</dd><dt>单价</dt><dd>¥{{ listing.unit_price }} / {{ listing.batch.get_unit_display }}</dd>
+<dt>可购买数量</dt><dd>{% if listing.is_open %}{{ listing.remaining }} {{ listing.batch.get_unit_display }}{% else %}暂停出售{% endif %}</dd></dl>
+{% if listing.description %}<p>{{ listing.description|linebreaksbr }}</p>{% endif %}
+{% if public_version %}<p><a href="{% url 'version' public_version.protocol_id public_version.number %}">查看公开种植法</a></p>{% endif %}
+</section>
+{% if listing.publish_growing_records %}
+<section class="panel">
+<h2>这批作物的种植记录</h2>
+{% with trial=listing.batch.trial %}
+<p>实际采收 {{ listing.batch.quantity }} {{ listing.batch.get_unit_display }}。试种记录日期 {{ trial.date|date:"Y-m-d" }}，结果为{{ trial.get_outcome_display }}。</p>
+{% if trial.observation_labels %}<p>{{ trial.observation_labels|join:"、" }}</p>{% endif %}
+{% if trial.observation %}<p>{{ trial.observation|linebreaksbr }}</p>{% endif %}
+{% endwith %}
+{% for operation in operations %}
+<article>
+<h3>{{ operation.occurred_on|date:"Y-m-d" }} · {{ operation.get_practice_display }}</h3>
+<dl>
+{% if operation.target %}<dt>对象</dt><dd>{{ operation.target }}</dd>{% endif %}
+{% if operation.input_name %}<dt>投入品</dt><dd>{{ operation.input_name }}</dd>{% endif %}
+{% if operation.registration_code %}<dt>登记编号</dt><dd>{{ operation.registration_code }}</dd>{% endif %}
+{% if operation.amount_and_unit %}<dt>用量</dt><dd>{{ operation.amount_and_unit }}</dd>{% endif %}
+{% if operation.earliest_harvest_on %}<dt>记录的最早采收日</dt><dd>{{ operation.earliest_harvest_on|date:"Y-m-d" }}</dd>{% endif %}
+{% if operation.source %}<dt>依据</dt><dd><a href="{{ operation.source.url }}">{{ operation.source.title }}</a></dd>{% endif %}
+{% if operation.observation %}<dt>观察</dt><dd>{{ operation.observation|linebreaksbr }}</dd>{% endif %}
+</dl>
+</article>
+{% empty %}<p>该批次目前没有关联的农事明细。</p>{% endfor %}
+</section>
+{% endif %}
+{% if owner %}
+<form method="post" action="{% url 'listing_record_visibility' listing.pk %}">
+{% csrf_token %}
+{% if listing.publish_growing_records %}<button class="outline" name="publish" value="no">隐藏种植记录</button>
+{% else %}<p>公开将展示本批次的试种观察和采收前农事，包括原始观察文字。</p><button name="publish" value="yes">公开种植记录</button>{% endif %}
+</form>
+{% endif %}
+{{ order_form.non_field_errors }}
+{% if owner %}<div class="actions"><a class="outline" href="{% url 'my_harvest' %}">我的采收</a><a class="outline" href="{% url 'harvest_orders' %}">管理订单</a><form method="post" action="{% url 'listing_state' listing.pk %}">{% csrf_token %}
+{% if listing.is_open %}<button class="outline" name="state" value="pause">暂停出售</button>{% else %}<button name="state" value="open">恢复出售</button>{% endif %}</form></div>
+{% else %}
+{% if listing.is_open and listing.remaining %}
+<section class="panel"><h2>购买这批作物</h2><p>订单提交后等种植者确认。双方按订单里的安排线下交付和结算。</p>
+{% if user.is_authenticated %}<form method="post" class="editor" action="{% url 'listing_checkout' listing.pk %}">{% csrf_token %}{% for field in order_form %}{% if field.is_hidden %}{{ field }}{{ field.errors }}{% else %}<div class="field">{{ field.label_tag }}{{ field }}{{ field.errors }}{% if field.help_text %}<small>{{ field.help_text }}</small>{% endif %}</div>{% endif %}{% endfor %}<button>提交订单</button></form>
+{% else %}<a class="button" href="{% url 'login' %}?next={% url 'listing' listing.pk %}">登录后购买</a>{% endif %}</section>
+{% elif listing.is_open %}<p class="empty">本批次已售完或库存已被待确认订单占用。</p>{% endif %}{% endif %}
+</div>{% endblock %}

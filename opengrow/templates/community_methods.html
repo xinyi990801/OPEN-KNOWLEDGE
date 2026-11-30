@@ -1,0 +1,15 @@
+{% extends 'base.html' %}{% block title %}补充法 · 社区种植方法 · 知耕{% endblock %}{% block content %}
+<div class="wrap page">
+  <div class="heading"><div><p class="crumb"><a href="{% url 'community' %}">知识共创</a></p><h1>补充法 · 社区种植方法</h1><p class="lead">社区成员直接发布自己的一整份种植方法：地区、环境、材料、步骤、风险和经验来源。</p></div><a class="button" href="{% url 'community_method_new' %}">发布我的种植方法</a></div>
+  {% if methods %}
+  <div class="community-method-list">
+    {% for item in methods %}
+    <article class="panel community-method-card">
+      <div class="heading"><div><p class="meta">{{ item.crop.name }}{% if item.region %} · {{ item.region }}{% endif %}{% if item.months %} · {{ item.months|join:"、" }} 月{% endif %}</p><h2><a href="{% url 'community_method_detail' item.pk %}">{{ item.title }}</a></h2><p>{{ item.summary }}</p></div><span class="pill">{{ item.author.username }}</span></div>
+      <p class="meta">{% if item.environment %}环境：{{ item.environment }} · {% endif %}更新于 {{ item.updated|date:"Y-m-d" }}{% if item.visibility != "public" %} · {{ item.get_visibility_display }}{% endif %}</p>
+    </article>
+    {% endfor %}
+  </div>
+  {% else %}<p class="empty">还没有社区发布的种植方法。点右上角发布第一份。</p>{% endif %}
+</div>
+{% endblock %}

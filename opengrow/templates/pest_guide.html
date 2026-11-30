@@ -1,0 +1,18 @@
+{% extends 'base.html' %}{% block title %}生物与自制病虫害防治 · 知耕{% endblock %}
+{% block content %}
+<div class="wrap page pest-guide-page fj-pest">
+  <p class="crumb"><a href="{% url 'learn' %}#pest">新手知识</a> / 病虫害</p>
+  <header class="pest-guide-hero"><p class="home-kicker">不用化学农药</p><h1>先物理、生物、自制</h1><p class="lead">{{ pest.intro }}</p></header>
+  <div class="pest-rule"><span>顺序</span><strong>{{ pest.order|join:" → " }}</strong><p>天敌和自制喷液都不是“喷了就没事”；环境、通风和植株长势才是根。</p></div>
+  <div class="pest-guide-grid">
+    {% for item in pest.items %}
+    <article>
+      <header><span>{{ item.kind }}</span><h2>{{ item.name }}</h2></header>
+      <p class="pest-sign">{{ item.sign }}</p>
+      <dl><dt>生物/物理</dt><dd>{{ item.bio }}</dd><dt>自制</dt><dd>{{ item.homemade }}</dd><dt>别做</dt><dd>{{ item.avoid }}</dd></dl>
+    </article>
+    {% endfor %}
+  </div>
+  <div class="pest-source"><strong>说明</strong><p>这里是家庭低风险处理思路，不是农药登记或剂量建议。自制喷液先试一盆、一小片叶，24 小时无药害再扩大；食用作物采收前用清水冲。严重或持续不好转，拍清楚照片发到知识共创，让农友一起判断。</p><a class="button" href="{% url 'community' %}">发照片求助</a></div>
+</div>
+{% endblock %}

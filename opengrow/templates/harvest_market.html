@@ -1,0 +1,4 @@
+{% extends 'base.html' %}{% block title %}当季采收 · 知耕{% endblock %}{% block content %}
+<div class="wrap page"><div class="heading"><div><h1>当季采收</h1><p class="lead">从种植者实际记录的采收批次下单。</p></div>{% if user.is_authenticated %}<a class="outline" href="{% url 'harvest_orders' %}">查看我的订单</a>{% endif %}</div>
+{% for listing in listings %}<a class="protocol-card" href="{% url 'listing' listing.pk %}"><div><strong>{{ listing.title }}</strong><span class="sub">{{ listing.batch.trial.version.protocol.crop }} · {{ listing.region }} · {{ listing.batch.date|date:"Y-m-d" }} 采收</span></div><span>¥{{ listing.unit_price }} / {{ listing.batch.get_unit_display }}</span></a>
+{% empty %}<p class="empty">现在没有可购买的采收批次。</p>{% endfor %}</div>{% endblock %}

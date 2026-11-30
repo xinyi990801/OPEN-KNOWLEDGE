@@ -1,0 +1,118 @@
+{% extends 'base.html' %}{% block title %}新手知识库 · 知耕{% endblock %}{% block content %}
+<div class="wrap page learn-page fj-learn">
+  <p class="crumb"><a href="{% url 'crops' %}">作物知识库</a> / 新手知识</p>
+  <header class="fj-chapter fj-learn-head"><h1>新手知识库</h1>
+  <p class="lead">从一块土到一茬收成，先把该知道的都放在这里；不用再去别的软件拼零散经验。看完可以从「种植地图」选一块地，再按步骤生成自己的方案。</p></header>
+  <div class="actions"><a class="button" href="{% url 'start_plan' %}">我已经了解，开始一步一步种</a><a class="outline" href="{% url 'home' %}">先回首页</a></div>
+  <nav class="tabs" aria-label="新手知识目录"><a href="#setup">种植场景</a><a href="#start">开始</a><a href="#container">盆与土</a><a href="#water">浇水</a><a href="#fert">施肥</a><a href="#compost">堆肥</a><a href="#carbon">碳氮材料</a><a href="#sow">播种定植</a><a href="#pest">病虫害</a><a href="#rotation">重茬</a><a href="#harvest">采收</a><a href="#faq">常见问题</a><a href="#glossary">术语</a></nav>
+
+
+  <section class="learn-block" id="setup"><h2>0. 先确定：盆、种植槽，还是直接种地上</h2>
+    <p class="lead">这一步决定土量、排水、堆肥用量和管理方式。新手最常犯的错，是先买苗，再发现没有合适的容器或地。</p>
+    <div class="table-scroll"><table class="nutrient-table"><thead><tr><th>方式</th><th>适合谁</th><th>土量/深度</th><th>优点</th><th>要注意</th></tr></thead><tbody>
+      <tr><td><strong>盆</strong></td><td>阳台、窗台、租住房</td><td>叶菜 15–20cm；果菜/草莓 20–25cm；果树 25–30L</td><td>移动方便、土可控、病虫害好隔离</td><td>必须排水；夏天易干；大盆很重</td></tr>
+      <tr><td><strong>种植槽</strong></td><td>阳台/小院，想种一排</td><td>深 20–30cm，长 60–120cm</td><td>比盆稳、土量中等、适合叶菜/草莓/矮生果菜</td><td>底部排水和承重；土一次要配够</td></tr>
+      <tr><td><strong>直接种地上/小院</strong></td><td>有院子、菜地</td><td>耕层 20–30cm；根菜要更深</td><td>土量最大、管理接近地栽</td><td>先看前茬、积水、板结和污染历史；不能随便换土</td></tr>
+    </tbody></table></div>
+    <ul><li><strong>不确定就选盆/槽：</strong>土和排水可控，失败成本低；小院地栽先确认这块地以前种过什么、是否积水、是否用过除草剂。</li><li><strong>地栽不是“直接挖个坑”：</strong>先除草、翻松 20–30cm、看排水；低洼积水要起垄/抬高。有污染疑虑先做专业评估，不种入口作物。</li><li><strong>种植槽先看承重和排水：</strong>装满湿土很重，阳台要确认承重；底部必须有排水孔/排水层。</li><li><strong>记录你的土地：</strong>面积/槽长、朝向、日照、前茬、积水、最近施肥/用药；以后每茬都从这里开始判断。</li></ul>
+  </section>
+  <section class="learn-block" id="start"><h2>1. 先看你的地方和条件</h2>
+    <ul><li><strong>先选城市/月份，再选作物。</strong>同一作物在不同地方、不同月份做法不同；北方冬季有暖气的封闭阳台，和露天/开放阳台要分开判断。</li><li><strong>看直射光：</strong>少于 2 小时只能选耐阴叶菜/香草；2–5 小时选叶菜、草莓、部分草花；6 小时以上再考虑番茄、黄瓜、辣椒等果菜。</li><li><strong>看温度：</strong>低于 5℃ 多数喜温作物会停长；高于 32℃ 很多叶菜会抽薹、果菜坐果差。极端天气先保命，不急着施肥。</li><li><strong>不确定就少种一点：</strong>先 1–2 盆试，记录 2–4 周，再扩大。</li></ul>
+    <p class="meta">直接做：<a href="{% url 'start_plan' %}">一步一步开始种 →</a></p>
+  </section>
+
+  <section class="learn-block" id="container"><h2>2. 选盆与配土</h2>
+    <ul><li><strong>盆必须有排水孔。</strong>没有孔的盆，根很快烂；底部垫陶粒只能辅助，不能替代排水孔。</li><li><strong>尺寸按根和株型选：</strong>叶菜/香草 12–20cm；草莓/草花 18–22cm；番茄/黄瓜/球根 25cm 以上；果树 25–30L。</li><li><strong>土要疏松、透气、保水兼顾：</strong>园土 + 珍珠岩；或椰糠/泥炭 + 珍珠岩。不要用建筑回填土、来源不明的土种入口作物。</li><li><strong>新土也要看来源：</strong>记录前茬、是否用过除草剂/农药，有污染疑虑先做专业评估。</li></ul>
+  </section>
+
+  <section class="learn-block" id="water"><h2>3. 浇水：见干见湿</h2>
+    <ul><li>手指插进表土 2–3cm 或端起盆掂重量；干了再浇，浇就浇透到盆底出水。</li><li>不要每天“浇一点”；表面湿、底下干，根会往上浮。</li><li>早晨浇水最稳；傍晚叶面长期湿容易灰霉。花期/果期避免把水浇到花和果上。</li><li>盆底托盘不要长期积水；发现积水先倒掉、查排水。</li></ul>
+  </section>
+
+  <section class="learn-block" id="fert"><h2>4. 施肥：先养土，再补肥</h2>
+    <ul><li><strong>成熟堆肥是底肥，不是“越多越好”：</strong>20–25cm 盆拌入 0.5–1L，或盆面覆盖 1–2cm；必须充分腐熟。</li><li><strong>看叶判断大概方向：</strong>老叶整体黄多为缺氮/根问题；老叶脉间黄多为缺镁；老叶边缘黄褐多为缺钾；新叶焦边多为缺钙；新叶黄而叶脉绿多为缺铁/pH 偏高。</li><li><strong>一次只改一个变量：</strong>先少量试，拍照记录 7–10 天；不要同时加多种肥。</li><li><strong>元素会拮抗：</strong>钾多会压钙镁，氮多会抑制钙吸收；堆肥不是平衡肥，不能替代全部养分。</li></ul>
+    <p class="meta">每种作物的元素需求与堆肥材料：<a href="{% url 'crops' %}">打开作物知识库 →</a></p>
+  </section>
+
+  <section class="learn-block" id="compost"><h2>5. 堆肥与废弃物处理</h2>
+    <ul><li><strong>先按空间/原料选方法：</strong>小院用家庭通气箱；有地有料用伯克利热堆肥；阳台小空间用蚯蚓箱/波卡西；厨余少可用厨余酵素。</li><li><strong>家庭通气箱记住 3:1：</strong>体积约 3 份干料（干叶/无涂层纸板）+ 1 份湿料（果蔬边角料）；湿度像拧过的海绵；熟化至少 4 周。</li><li><strong>厨余酵素是液体，不是堆肥：</strong>红糖 : 厨余 : 水 ≈ 1:3:10，密封约 3 个月；取清液稀释用，残渣再堆肥。</li><li><strong>波卡西是预处理：</strong>约 2 周后还要转入堆肥/土里继续分解，不能直接种。</li><li><strong>食品安全：</strong>食用作物只用成熟、来源清楚的植物性堆肥；未腐熟会烧根、带病原和杂草籽；堆肥茶/渗滤液不直接喷生食叶果。</li></ul>
+    <p class="meta">方法详情：<a href="{% url 'compost_method' 'box' %}">家庭通气箱</a> · <a href="{% url 'compost_method' 'berkeley' %}">伯克利</a> · <a href="{% url 'compost_method' 'worm' %}">蚯蚓箱</a> · <a href="{% url 'compost_method' 'bokashi' %}">波卡西</a> · <a href="{% url 'compost_method' 'enzymes' %}">厨余酵素</a> · <a href="{% url 'compost_method' 'compost-tea' %}">堆肥茶</a></p>
+  </section>
+
+
+  <section class="learn-block" id="carbon"><h2>5.5 碳料还是氮料？配比和 3 盆的固定用量</h2>
+    <p class="lead">堆肥不是“把厨余倒进去”。先分碳料/氮料，再按体积配，成功率会高很多。</p>
+    <div class="table-scroll"><table class="nutrient-table"><thead><tr><th>类型</th><th>怎么认</th><th>常见材料</th><th>作用</th></tr></thead><tbody>
+      <tr><td><strong>碳料（褐料）</strong></td><td>干、褐、粗、轻</td><td>干叶、秸秆、无涂层纸板、木屑、松针</td><td>提供碳、透气、吸水；太多会慢</td></tr>
+      <tr><td><strong>氮料（绿料）</strong></td><td>湿、绿、软、鲜</td><td>果蔬边角料、鲜草、豆粕、咖啡渣、粪肥</td><td>提供氮和水分；太多会臭、招虫</td></tr>
+    </tbody></table></div>
+    <ul><li><strong>家庭通气箱：体积约 3 份碳料 : 1 份氮料</strong>，湿度像拧过的海绵；这是最常用的起步比例。</li><li><strong>伯克利热堆肥：</strong>按课程参考碳氮比约 25–30:1，约 1m³ 起步，需要翻堆测温。</li><li><strong>蚯蚓箱/波卡西/酵素不是同一套比例：</strong>蚯蚓箱看垫料和投喂；波卡西按产品说明分层；厨余酵素按红糖:厨余:水≈1:3:10。</li><li>判断不了就“少量、混匀、观察”：太湿加碳料，太干/太慢加氮料，有臭味先加碳料并翻松。</li></ul>
+    <p><a class="button" href="{% url 'compost_match' %}">按家里现有材料，帮我选堆肥方式</a></p>
+    <h3>只种 3 盆，固定用量参考</h3>
+    <div class="table-scroll"><table class="nutrient-table"><thead><tr><th>做法</th><th>固定用量</th><th>怎么用</th></tr></thead><tbody>
+      <tr><td>已有成熟堆肥（基肥）</td><td>3 盆共 1.5–3L（每盆 0.5–1L）</td><td>拌入盆土 5–10%，不接触根</td></tr>
+      <tr><td>成熟堆肥（开花/果期追肥）</td><td>3 盆共 0.3–0.6kg（每盆 100–200g）</td><td>盆面浅覆盖 1–2cm，不翻土</td></tr>
+      <tr><td>自制家庭通气箱</td><td>30L 小箱：碳料 18L + 氮料 6L（约 3:1）</td><td>混匀、湿润、熟化至少 4 周；够 3 盆下一茬基肥</td></tr>
+      <tr><td>蚯蚓箱</td><td>20L 箱：垫料 10–15L + 蚯蚓 0.25–0.5kg；每周投 0.5–1L 果蔬料</td><td>阴凉、遮光、分侧收蚓粪</td></tr>
+      <tr><td>厨余酵素</td><td>5L 桶：水 2.5L + 红糖 0.25kg + 厨余 0.75kg</td><td>密封约 3 个月；清液稀释后用，不是堆肥</td></tr>
+      <tr><td>波卡西</td><td>5–10L 桶：发酵麸 0.5–1kg + 厨余装到 1/2–2/3</td><td>约 2 周后转入堆肥/土中继续分解</td></tr>
+      <tr><td>堆肥茶</td><td>5L 水 + 0.5–1L 成熟细堆肥，气泵曝气</td><td>6–8 小时内用完；生食叶果避开</td></tr>
+    </tbody></table></div>
+    <p class="meta">用量是家庭小规模参考；容器、原料含水量和天气都会影响，先少做、记录，再调整。</p>
+    <h3>堆肥怎么用：按容器和作物分开</h3>
+    <div class="table-scroll"><table class="nutrient-table"><thead><tr><th>场景</th><th>使用方法</th><th>注意</th></tr></thead><tbody>
+      <tr><td>盆，开花/结果期</td><td>盆边撒 100–200g/盆，浅耙 1cm，不翻土，浇透水</td><td>避开根颈和花器；每 2–4 周观察后再施</td></tr>
+      <tr><td>盆，播种/定植</td><td>每盆 0.5–1L 与盆土按约 1:9–1:10 混匀，放根系下方/周围</td><td>不直接贴根；只用成熟堆肥</td></tr>
+      <tr><td>种植槽</td><td>槽边开 5–10cm 浅沟，2–4L/槽，与土混匀后覆土</td><td>不贴根颈；槽要排水</td></tr>
+      <tr><td>地栽，空茬/定植</td><td>每㎡ 2–4kg 撒施，翻入 10–20cm 土层</td><td>混匀，隔 3–5 天再种</td></tr>
+      <tr><td>地栽，开花/结果期</td><td>行间/株间浅覆盖每㎡ 2–4kg，不翻根</td><td>雨季减量，防积水</td></tr>
+      <tr><td>根菜类</td><td>混匀、少量，不接触根</td><td>避免高氮和未腐熟，减少分叉</td></tr>
+      <tr><td>叶菜/生食</td><td>表面追施或拌土，采收前清洗</td><td>不用未熟堆肥；生食更谨慎</td></tr>
+      <tr><td>球根/兰花/多肉</td><td>混入种植层或少量覆盖</td><td>球根不接触球体；兰花/多肉宁少勿多</td></tr>
+      <tr><td>茶树/蓝莓</td><td>少量、酸性基质，不用石灰/草木灰</td><td>喜酸，先看 pH</td></tr>
+    </tbody></table></div>
+  </section>
+  <section class="learn-block" id="sow"><h2>6. 播种、育苗、定植</h2>
+    <ul><li><strong>播深按种子标签：</strong>一般小种子覆土 0.3–1cm，大种子 2–3cm；不要埋太深。</li><li><strong>保持湿润但不积水：</strong>出苗前可盖保鲜膜/湿布，出苗后立刻见光，防徒长。</li><li><strong>移栽带土坨：</strong>保护根，别埋住心叶；定植后浇透定根水，缓苗 3–5 天再正常晒。</li><li><strong>买苗看根和叶：</strong>根坨完整、叶色正常、无虫卵；回家先隔离观察 2–3 天。</li></ul>
+  </section>
+
+  <section class="learn-block" id="pest"><h2>7. 病虫害：先观察，再处理</h2>
+    <ul><li><strong>每周检查叶背、花器、盆土和根颈；</strong>发现异常先隔离这一盆，拍照记录。</li><li><strong>先物理：</strong>清理病叶/病果、通风降湿、黄板/防虫网、湿布擦虫；不要一上来就喷药。</li><li><strong>生物防治：</strong>先认虫，再用天敌（瓢虫、草蛉、捕食螨等）、防虫网、黄板/蓝板；买天敌要先看是否适合阳台和当前温度。</li><li><strong>自制低风险喷液：</strong>肥皂水、植物油+肥皂乳、清水冲洗；先在一盆一小片叶上试 24 小时，不整片喷。大蒜/辣椒水效果不稳定，只当辅助。</li><li><strong>不用化学农药：</strong>家庭食用作物优先物理、生物和栽培管理；严重时先隔离、清理病残体，再求助。<a href="{% url 'pest_guide' %}">看生物/自制防治方法 →</a></li><li><strong>不确定就发到社区：</strong>写清地区、环境、症状和已做处理，附清晰照片；<a href="{% url 'community' %}">去知识共创求助 →</a></li></ul>
+  </section>
+
+  <section class="learn-block" id="rotation"><h2>8. 第二茬与重茬</h2>
+    <ul><li><strong>同一种/同一科连作，土传病害和缺素风险会上升。</strong>第二茬开始就要记录前茬、病害和产量。</li><li><strong>能轮作就轮作：</strong>叶菜 → 果菜 → 豆类/根菜轮换；不要年年同一盆种同一种。</li><li><strong>换部分土/补成熟堆肥：</strong>不要只靠加肥解决重茬；病株残体及时清理，工具消毒。</li><li><strong>第三茬以上：</strong>建议换土、换科或做专业检测；连续种同一种不推荐。</li></ul>
+  </section>
+
+  <section class="learn-block" id="harvest"><h2>9. 采收与记录</h2>
+    <ul><li>按作物成熟标志采收，不要只看大小；叶菜可分批采外叶，果菜及时采果促后续开花。</li><li>早晨采收更耐放；采后尽快降温/遮阴。</li><li>记录：播期、数量、盆/土、施肥、天气、病害、产量和口感；下一茬才有依据。</li><li>把过程和结果发到社区，别人能参考，你也能积累自己的种植法。</li></ul>
+  </section>
+
+  <section class="learn-block" id="faq"><h2>10. 常见问题</h2>
+    <dl class="learn-faq">
+      <dt>叶子黄了怎么办？</dt><dd>先看是老叶还是新叶、叶脉是否还绿、盆土湿不湿。老叶整体黄可能是缺氮/根问题；老叶脉间黄可能是缺镁；新叶焦边可能是缺钙；土长期湿、根黑先排水，不要施肥。</dd>
+      <dt>苗又细又长（徒长）？</dt><dd>光不够或氮过多。增加光照、降低温度、少浇水；不要用“多施肥”解决。</dd>
+      <dt>烂根/盆土长期湿？</dt><dd>停水、查排水孔、换透气基质；根烂时施肥会加重，先救根。</dd>
+      <dt>不开花/不结果？</dt><dd>光照不足、氮过多、温度不适或授粉问题。果菜要光照足、氮别过量；阳台无风可轻摇花序或毛笔授粉。</dd>
+      <dt>果实小/不甜？</dt><dd>品种、光照、成熟度和水分是主因；钾有帮助但只在缺钾时。别用糖/糖蜜“增甜”。</dd>
+      <dt>长虫了？</dt><dd>先隔离、拍照、看叶背；少量可湿布擦/水冲，严重再按标签用药；食用作物注意安全间隔。</dd>
+      <dt>不出苗？</dt><dd>温度低、土太干/太湿、播太深或种子过期。逐项排查，先小批试。</dd>
+      <dt>没有堆肥怎么办？</dt><dd>先买充分腐熟的成品，或这茬先不用、靠底土和追肥；自制留给下一茬。</dd>
+    </dl>
+  </section>
+
+  <section class="learn-block" id="glossary"><h2>11. 术语表</h2>
+    <dl class="learn-faq">
+      <dt>身土不二 / 因地适种</dt><dd>身体和土地不是两件事；同一作物在不同地方要按当地气候、土壤和季节调整做法。</dd>
+      <dt>科证法</dt><dd>按技术指导、标准、论文等来源整理的种植协议，保留原文依据和版本。</dd>
+      <dt>自种法</dt><dd>按自己的地块条件和种植方案记录、修订的个人方法。</dd>
+      <dt>补充法</dt><dd>社区成员直接发布的一整份种植方法、经验或补充依据。</dd>
+      <dt>OGP</dt><dd>知耕使用的开放种植协议结构，用来统一记录作物、环境、操作和证据。</dd>
+      <dt>重茬</dt><dd>同一块土连续种同一种/同一科作物，容易积累病害和缺素。</dd>
+      <dt>成熟堆肥</dt><dd>充分腐熟、深色松散、有土味、不再升温的堆肥；未熟不能直接用于食用作物。</dd>
+    </dl>
+  </section>
+
+  <p class="game-foot">本页把新手最常用的知识集中在一处；更细的作物差异、地区窗口和协议原文在<a href="{% url 'crops' %}">作物知识库</a>，具体方案从「种植地图」或「一步一步开始种」生成。内容参考本地种植与堆肥记录，以及 OMAFRA、Arizona Extension、UF IFAS、EPA 等公开资料。</p>
+</div>
+{% endblock %}

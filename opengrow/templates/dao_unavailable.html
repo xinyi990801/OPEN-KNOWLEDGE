@@ -1,0 +1,18 @@
+{% extends 'base.html' %}{% block title %}乡建 DAO 未配置 · 知耕{% endblock %}{% block content %}
+<div class="wrap page">
+  <h1>乡建 DAO（xjdao）尚未配置</h1>
+  <p class="lead">接入代码已就绪，部署时需要向 xjdao 管理员登记客户端并注入服务端凭证。</p>
+  <section class="panel">
+    <h2>需要配置的服务端变量</h2>
+    <ul>
+      <li><code>XJDAO_FRONTEND_ORIGIN</code>（默认 https://xjdao.net）</li>
+      <li><code>XJDAO_API_ORIGIN</code>（默认 https://xjdao.net）</li>
+      <li><code>XJDAO_CLIENT_ID</code> / <code>XJDAO_CLIENT_SECRET</code>（向管理员登记后获得）</li>
+      <li><code>XJDAO_REDIRECT_URI</code>：当前应用回调，登记时使用 <code>{{ redirect_uri|default:"https://你的域名/auth/xjdao/callback" }}</code></li>
+      <li><code>OPENGROW_PUBLIC_BASE_URL</code>：可选，HTTPS 公网地址；用于生成可分享的文章链接</li>
+    </ul>
+    <p>登记时申请的 scope：<code>identity profile posts:write</code>。登记完成后重启应用即可使用。</p>
+  </section>
+  <p><a class="button" href="/">返回首页</a></p>
+</div>
+{% endblock %}

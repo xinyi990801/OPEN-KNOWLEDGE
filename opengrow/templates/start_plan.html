@@ -1,0 +1,164 @@
+{% extends 'base.html' %}{% load static %}{% block title %}就在这里种 · 知耕{% endblock %}{% block content %}
+<div class="wrap page start-page">
+  <a class="back-link" href="{{ back_url }}">← 返回上一页</a>
+  {% if location_label %}<div class="start-location"><span class="start-location-pin">地点</span><strong>{{ location_label }}</strong>{% if climate_reference %}<small>气候参考 {{ climate_reference }}</small>{% endif %}<a href="{% url 'map_explore' %}">换地方</a></div>{% endif %}
+  <div class="start-rail" aria-label="种植流程">
+    <span class="rail-step{% if macro_stage == 1 %} is-active{% elif macro_stage > 1 %} is-done{% endif %}"><i>1</i>地方</span>
+    <span class="rail-line{% if macro_stage > 1 %} is-done{% endif %}"></span>
+    <span class="rail-step{% if macro_stage == 2 %} is-active{% elif macro_stage > 2 %} is-done{% endif %}"><i>2</i>条件</span>
+    <span class="rail-line{% if macro_stage > 2 %} is-done{% endif %}"></span>
+    <span class="rail-step{% if macro_stage == 3 %} is-active{% elif macro_stage > 3 %} is-done{% endif %}"><i>3</i>作物</span>
+    <span class="rail-line{% if macro_stage > 3 %} is-done{% endif %}"></span>
+    <span class="rail-step{% if macro_stage == 4 %} is-active{% endif %}"><i>4</i>方案</span>
+  </div>
+  {% if setup_label %}<p class="start-setup-badge">你的种植方式：<strong>{{ setup_label }}</strong></p>{% endif %}
+
+  {% if step == "city" %}
+  <section class="start-step"><p class="home-kicker">先选地方</p><h1>你在哪里种？</h1><p class="lead">先选城市，后面会按你那里的气候和季节给建议。一次只问一件事。</p>
+    <form method="get" class="panel start-form"><label>城市<select name="city" required><option value="">请选择城市</option>{% for province, city_list in cities %}<optgroup label="{{ province }}">{% for city_name, _ in city_list %}<option value="{{ city_name }}">{{ city_name }}</option>{% endfor %}</optgroup>{% endfor %}</select></label><button class="button">下一步</button></form>
+  </section>
+
+  {% elif step == "goals" %}
+  <section class="start-step"><p class="home-kicker">你最在意</p><h1>好玩、好吃、好看，你更想要哪些？</h1><p class="lead">可以多选；选好后推荐会偏向这些。选“都想要”也可以。</p>
+    <form method="get" class="start-options">{% for key,value in params.items %}<input type="hidden" name="{{ key }}" value="{{ value }}">{% endfor %}
+      {% for key,label in goal_options %}<label class="start-option"><input type="checkbox" name="goals" value="{{ key }}"><span><strong>{{ label }}</strong><small>{% if key == "taste" %}能吃到自己种的{% elif key == "beauty" %}开花/叶色好看{% else %}过程好玩、有成就感{% endif %}</small></span></label>{% endfor %}
+      <button class="button">下一步</button>
+    </form>
+  </section>
+
+  {% elif step == "sun" %}
+  <section class="start-step"><p class="home-kicker">阳光</p><h1>你的阳台每天有多少直射光？</h1><p class="lead">不确定就选“2–5 小时”，之后还能改。</p>
+    <form method="get" class="start-options">{% for key,value in params.items %}<input type="hidden" name="{{ key }}" value="{{ value }}">{% endfor %}
+      <label class="start-option"><input type="radio" name="sun" value="0" required><span><strong>少于 2 小时</strong><small>北向/被遮挡</small></span></label>
+      <label class="start-option"><input type="radio" name="sun" value="2"><span><strong>2–5 小时</strong><small>大多数阳台</small></span></label>
+      <label class="start-option"><input type="radio" name="sun" value="6"><span><strong>6 小时以上</strong><small>南向/露台</small></span></label>
+      <button class="button">下一步</button>
+    </form>
+  </section>
+
+  {% elif step == "support" %}
+  <section class="start-step"><p class="home-kicker">空间</p><h1>能放较大的盆和稳固支架吗？</h1><p class="lead">番茄、黄瓜、豆类需要支架；不能放也能选矮生/叶菜。</p>
+    <form method="get" class="start-options">{% for key,value in params.items %}<input type="hidden" name="{{ key }}" value="{{ value }}">{% endfor %}
+      <label class="start-option"><input type="radio" name="support" value="1" required><span><strong>可以</strong><small>能放支架和大盆</small></span></label>
+      <label class="start-option"><input type="radio" name="support" value="0"><span><strong>不太方便</strong><small>只有窗台/小空间</small></span></label>
+      <button class="button">下一步</button>
+    </form>
+  </section>
+
+  {% elif step == "setup" %}
+  <section class="start-step"><p class="home-kicker">种在哪</p><h1>你打算用盆、种植槽，还是直接种地上？</h1><p class="lead">这决定土量、排水和堆肥用量；拿不准先选盆。</p>
+    <form method="get" class="start-options">{% for key,value in params.items %}<input type="hidden" name="{{ key }}" value="{{ value }}">{% endfor %}
+      <label class="start-option"><input type="radio" name="setup" value="pot" required checked><span><strong>盆</strong><small>阳台/窗台；土量小、可移动、好隔离</small></span></label>
+      <label class="start-option"><input type="radio" name="setup" value="planter"><span><strong>种植槽</strong><small>阳台/小院；长条槽，土量中等；要确认排水和承重</small></span></label>
+      <label class="start-option"><input type="radio" name="setup" value="ground"><span><strong>直接种地上/小院</strong><small>有院子/菜地；先看前茬、积水、板结和污染历史</small></span></label>
+      <button class="button">下一步</button>
+    </form>
+  </section>
+
+  {% elif step == "month" %}
+  <section class="start-step"><p class="home-kicker">时间</p><h1>你打算几月开始种？</h1><p class="lead">按计划开始的月份算，不是现在必须马上种。</p>
+    <form method="get" class="start-options start-months">{% for key,value in params.items %}<input type="hidden" name="{{ key }}" value="{{ value }}">{% endfor %}
+      {% for n in "123456789" %}{% endfor %}
+      <label class="start-option"><input type="radio" name="month" value="1" required><span><strong>1 月</strong></span></label><label class="start-option"><input type="radio" name="month" value="2"><span><strong>2 月</strong></span></label><label class="start-option"><input type="radio" name="month" value="3"><span><strong>3 月</strong></span></label><label class="start-option"><input type="radio" name="month" value="4"><span><strong>4 月</strong></span></label><label class="start-option"><input type="radio" name="month" value="5"><span><strong>5 月</strong></span></label><label class="start-option"><input type="radio" name="month" value="6"><span><strong>6 月</strong></span></label><label class="start-option"><input type="radio" name="month" value="7"><span><strong>7 月</strong></span></label><label class="start-option"><input type="radio" name="month" value="8"><span><strong>8 月</strong></span></label><label class="start-option"><input type="radio" name="month" value="9"><span><strong>9 月</strong></span></label><label class="start-option"><input type="radio" name="month" value="10"><span><strong>10 月</strong></span></label><label class="start-option"><input type="radio" name="month" value="11"><span><strong>11 月</strong></span></label><label class="start-option"><input type="radio" name="month" value="12"><span><strong>12 月</strong></span></label>
+      <button class="button">下一步</button>
+    </form>
+  </section>
+
+  {% elif step == "crop" %}
+  <section class="start-step"><p class="home-kicker">作物</p><h1>{{ city }} {{ month }} 月，可以种这些</h1><p class="lead">推荐只是参考；想种别的，下面也能选。</p>
+    {% if recommendations %}
+    <div class="start-rec-list">{% for item in recommendations %}
+      <form method="get" class="start-rec-card">{% for key,value in params.items %}<input type="hidden" name="{{ key }}" value="{{ value }}">{% endfor %}<input type="hidden" name="crop" value="{{ item.key }}"><button><span class="start-rec-head"><strong>{{ item.name }}</strong><small>{{ item.category }}</small></span><span class="start-rec-status">{% if item.in_season %}参考月份内{% else %}参考 {{ item.months|join:"、" }} 月{% endif %}</span><span class="start-rec-meta">容器：{{ item.pot }}</span><span class="start-rec-meta">方法：{{ item.method }}</span><span class="start-rec-how">咋种：{{ item.how|truncatechars:52 }}</span></button></form>
+    {% endfor %}</div>
+    {% else %}<p class="message">这个条件下暂时没有阳台推荐作物，下面可以直接选全部作物。</p>{% endif %}
+    <div class="start-all"><h3>所有 {{ crop_choices|length }} 个作物都可选</h3><p class="meta">推荐只是参考；不想种推荐，直接从下面选。</p>
+      <form method="get" class="start-form">{% for key,value in params.items %}<input type="hidden" name="{{ key }}" value="{{ value }}">{% endfor %}<label>选择作物<select name="crop" required><option value="">请选择</option>{% for item in crop_choices %}<option value="{{ item.pk }}">{{ item.name }} · {{ item.category }}</option>{% endfor %}</select></label><button class="button">选这个</button></form>
+    </div>
+  </section>
+
+  {% elif step == "scale" %}
+  <section class="start-step"><p class="home-kicker">种多少</p><h1>这次准备种几盆？</h1><p class="lead">数量决定堆肥用量和建议批量；拿不准就选 3–5 盆。</p>
+    <form method="get" class="start-options">{% for key,value in params.items %}<input type="hidden" name="{{ key }}" value="{{ value }}">{% endfor %}
+      {% for key,label in scale_options %}<label class="start-option"><input type="radio" name="scale" value="{{ key }}"{% if forloop.first %} required checked{% endif %}><span><strong>{{ label }}</strong></span></label>{% endfor %}
+      <button class="button">下一步</button>
+    </form>
+  </section>
+
+  {% elif step == "stage" %}
+  <section class="start-step"><p class="home-kicker">阶段</p><h1>{{ crop.name }}现在到哪个阶段？</h1><p class="lead">花期和空茬的堆肥建议完全不同，这一步很关键。</p>
+    <form method="get" class="start-options">{% for key,value in params.items %}<input type="hidden" name="{{ key }}" value="{{ value }}">{% endfor %}
+      {% for key,label in stage_options %}<label class="start-option"><input type="radio" name="stage" value="{{ key }}"{% if forloop.first %} required checked{% endif %}><span><strong>{{ label }}</strong></span></label>{% endfor %}
+      <button class="button">下一步</button>
+    </form>
+  </section>
+
+  {% elif step == "season" %}
+  <section class="start-step"><p class="home-kicker">第几茬</p><h1>这块土种到第几茬了？</h1><p class="lead">重茬会影响病害和养分，和第二茬以后的管理建议有关。</p>
+    <form method="get" class="start-options">{% for key,value in params.items %}<input type="hidden" name="{{ key }}" value="{{ value }}">{% endfor %}
+      {% for key,label in season_options %}<label class="start-option"><input type="radio" name="season" value="{{ key }}"{% if forloop.first %} required checked{% endif %}><span><strong>{{ label }}</strong></span></label>{% endfor %}
+      <button class="button">下一步</button>
+    </form>
+  </section>
+
+  {% elif step == "pot" %}
+  <section class="start-step"><p class="home-kicker">容器</p><h1>给{{ crop.name }}选多大的{% if setup == "planter" %}槽{% else %}盆{% endif %}？</h1><p class="lead">{% if setup == "planter" %}种植槽深度建议 20–30cm，底部排水；湿土很重，确认阳台承重。{% else %}{{ guide.potText }}{% endif %}</p>
+    <form method="get" class="start-options">{% for key,value in params.items %}<input type="hidden" name="{{ key }}" value="{{ value }}">{% endfor %}
+      {% for key,label,note in pot_options %}<label class="start-option"><input type="radio" name="pot" value="{{ key }}"{% if key == guide.pot %} required checked{% endif %}><span><strong>{% if setup == "planter" %}{% if key == "small" %}浅槽 15–20cm{% elif key == "deep" %}深槽 25cm 以上{% else %}标准槽 20–25cm{% endif %}{% else %}{{ label }}{% endif %}{% if key == guide.pot %} · 推荐{% endif %}</strong><small>{% if setup == "planter" %}长度按 60–120cm 选；底部排水{% else %}{{ note }}{% endif %}</small></span></label>{% endfor %}
+      <button class="button">下一步</button>
+    </form>
+  </section>
+
+  {% elif step == "soil" %}
+  <section class="start-step"><p class="home-kicker">选土</p><h1>用什么土？</h1><p class="lead">{% if setup == "ground" %}直接种地上：先看前茬、排水、板结和污染历史；翻松 20–30cm，低洼地先起垄/抬高。{% else %}{{ guide.soil }}{% endif %}</p>
+    <form method="get" class="start-options">{% for key,value in params.items %}<input type="hidden" name="{{ key }}" value="{{ value }}">{% endfor %}
+      <label class="start-option"><input type="radio" name="soil" value="mix" checked><span><strong>园土 + 珍珠岩</strong><small>成本低；有成熟堆肥时再拌入</small></span></label>
+      <label class="start-option"><input type="radio" name="soil" value="bag"><span><strong>买营养土</strong><small>省事；注意疏松排水</small></span></label>
+      <label class="start-option"><input type="radio" name="soil" value="custom"><span><strong>椰糠/泥炭 + 珍珠岩</strong><small>更轻；适合阳台</small></span></label>
+      <button class="button">下一步</button>
+    </form>
+  </section>
+
+  {% elif step == "compost" %}
+  <section class="start-step"><p class="home-kicker">堆肥</p><h1>这茬的堆肥怎么安排？</h1><p class="lead">没有现成堆肥也可以先不用；厨余酵素是液体发酵，不是堆肥。</p>
+    {% if recommendation %}<div class="compost-recommend"><p class="home-kicker">系统建议</p><h3>{{ recommendation.method_title }}</h3><p>{{ recommendation.why }}</p><p><strong>做多少：</strong>{{ recommendation.amount }}</p><p><strong>预算：</strong>{{ recommendation.budget }}</p><p><strong>{{ recommendation.element_intro }}</strong></p><p class="compost-match-link"><a class="outline" href="{% url 'compost_match' %}">不知道选哪种？先告诉我家里有什么材料</a></p>
+<p><strong>怎么用：{{ recommendation.usage.title }}</strong></p><ol class="compost-usage">{% for step in recommendation.usage.steps %}<li>{{ step }}</li>{% endfor %}</ol><ul class="compost-elements">{% for item in recommendation.elements %}<li><strong>{{ item.name }}（{{ item.symbol }}）</strong> {{ item.material }}{% if item.amount %} · {{ item.amount }}{% endif %}{% if item.caution %}<small>{{ item.caution }}</small>{% endif %}</li>{% endfor %}</ul><p class="meta">{{ recommendation.stage_note }}</p></div>{% endif %}
+    <form method="get" class="start-options">{% for key,value in params.items %}<input type="hidden" name="{{ key }}" value="{{ value }}">{% endfor %}
+      <label class="start-option"><input type="radio" name="compost" value="use"{% if not recommendation or recommendation.method_key == "use" %} checked{% endif %}><span><strong>已经有成熟堆肥</strong><small>直接少量作基肥；必须是腐熟、来源清楚的堆肥</small></span></label>
+      {% for item in compost_options %}<label class="start-option"><input type="radio" name="compost" value="{{ item.key }}"{% if recommendation.method_key == item.key %} checked{% endif %}><span><strong>{{ item.title }}</strong><small>{{ item.subtitle }}</small></span></label>{% endfor %}
+      <label class="start-option"><input type="radio" name="compost" value="none"><span><strong>这次不用堆肥/废弃物处理</strong><small>靠底土和追肥</small></span></label>
+      <button class="button">下一步</button>
+    </form>
+  </section>
+
+  {% elif step == "compost_detail" %}
+  <section class="start-step"><p class="home-kicker">物料配比</p><h1>{{ compost_method.title }}，要投多少？</h1><p class="lead">{{ compost_method.subtitle }} 下面是家庭小规模参考，按你的桶/场地调整。</p>
+    <div class="table-scroll"><table><thead><tr><th>物料</th><th>比例 / 配比</th><th>参考用量</th><th>备注</th></tr></thead><tbody>{% for item in compost_method.inputs %}<tr><td>{{ item.item }}</td><td>{{ item.ratio }}</td><td>{{ item.example }}</td><td>{{ item.note }}</td></tr>{% endfor %}</tbody></table></div>
+    <p class="message">先把这批肥做成熟，再用于食用作物；这茬如果等不及，就先按“不用堆肥”种。<a href="/growing/compost/{{ compost_method.key }}/">打开完整做法 →</a></p>
+    <form method="get" class="start-form">{% for key,value in params.items %}<input type="hidden" name="{{ key }}" value="{{ value }}">{% endfor %}<input type="hidden" name="compost_confirmed" value="1"><button class="button">按这个配比，下一步</button></form>
+  </section>
+
+  {% elif step == "method" %}
+  <section class="start-step"><p class="home-kicker">怎么种</p><h1>{{ crop.name }}怎么下种？</h1><p class="lead">选一种；之后可以在计划里看到具体步骤。</p>
+    <form method="get" class="start-options">{% for key,value in params.items %}<input type="hidden" name="{{ key }}" value="{{ value }}">{% endfor %}
+      {% for key,label,detail in guide.methods %}<label class="start-option"><input type="radio" name="method" value="{{ key }}"{% if key == guide.recommend %} checked{% endif %}><span><strong>{{ label }}{% if key == guide.recommend %} · 推荐{% endif %}</strong><small>{{ detail }}</small></span></label>{% endfor %}
+      <button class="button">生成我的计划</button>
+    </form>
+  </section>
+
+  {% else %}
+  <section class="start-result">
+    <p class="home-kicker">你的本茬计划</p><h1>{{ city }} · {{ month }} 月 · {{ crop.name }}</h1>
+    <div class="start-summary">{% if params.city %}<span>{{ city }}</span>{% endif %}<span>{{ month }} 月</span><span>{{ crop.name }}</span>{% if setup_label %}<span>{{ setup_label }}</span>{% endif %}{% if goal_labels %}<span>{{ goal_labels|join:" / " }}</span>{% endif %}{% if recommendation %}<span>{{ recommendation.scale_label }}</span><span>{{ recommendation.stage_label }}</span><span>{{ recommendation.season_label }}</span>{% endif %}<span>{% if params.pot == "small" %}小盆{% elif params.pot == "deep" %}深盆{% else %}标准盆{% endif %}</span><span>{% if params.soil == "bag" %}买营养土{% elif params.soil == "custom" %}椰糠基质{% else %}园土+珍珠岩{% endif %}</span><span>{% if params.compost == "use" %}有成熟堆肥{% elif params.compost == "make" %}自制/外购堆肥{% elif params.compost == "none" %}不用堆肥{% else %}{% for key,value in compost_methods.items %}{% if key == params.compost %}{{ value.title }}{% endif %}{% endfor %}{% endif %}</span><span>{% for key,label,detail in guide.methods %}{% if key == params.method %}{{ label }}{% endif %}{% endfor %}</span></div>
+    {% if params.compost and params.compost != "use" and params.compost != "none" and params.compost != "make" %}<p class="message">你选的是「{% for key,value in compost_methods.items %}{% if key == params.compost %}{{ value.title }}{% endif %}{% endfor %}」：这通常不是直接能用的成熟堆肥；按详情页完成熟化/稀释后再用于作物。<a href="/growing/compost/{{ params.compost }}/">打开具体做法 →</a></p>{% endif %}
+    <div class="start-result-actions"><span>{% if stage == "planning" %}准备开始日期{% elif stage == "flower" or stage == "fruit" %}计划开始日期{% elif stage == "empty" %}开始清理日期{% else %}定植日期{% endif %}</span><input type="date" id="plan-all-start" value="2026-11-15"><button type="button" class="button" id="plan-all-generate">生成任务与提醒</button><a class="outline" href="{% url 'start_plan' %}">重新开始</a></div>
+    <div id="plan-all-result" hidden></div>
+    {% if recommendation %}<section class="section"><h2>堆肥建议与预算</h2><div class="compost-recommend"><h3>{{ recommendation.method_title }}</h3><p>{{ recommendation.why }}</p><p><strong>做多少：</strong>{{ recommendation.amount }}</p><p><strong>预算：</strong>{{ recommendation.budget }}</p><p><strong>下一茬：</strong>{{ recommendation.next_batch }}</p><p class="compost-match-link"><a class="outline" href="{% url 'compost_match' %}">不知道选哪种？先告诉我家里有什么材料</a></p>
+<p><strong>怎么用：{{ recommendation.usage.title }}</strong></p><ol class="compost-usage">{% for step in recommendation.usage.steps %}<li>{{ step }}</li>{% endfor %}</ol><ul class="compost-elements">{% for item in recommendation.elements %}<li><strong>{{ item.name }}（{{ item.symbol }}）</strong> {{ item.material }}{% if item.amount %} · {{ item.amount }}{% endif %}{% if item.caution %}<small>{{ item.caution }}</small>{% endif %}</li>{% endfor %}</ul>{% if recommendation.season_warning %}<p class="plan-fail"><strong>重茬提醒：</strong>{{ recommendation.season_warning }}</p>{% endif %}</div></section>{% endif %}
+    {% if profile %}<details class="section"><summary><strong>查看{{ crop.name }}完整元素表</strong></summary><div class="table-scroll"><table class="nutrient-table"><thead><tr><th>元素</th><th>需求</th><th>作用</th><th>观察信号</th><th>堆肥材料</th></tr></thead><tbody>{% for item in profile.elements %}<tr><td><strong>{{ item.name }}（{{ item.symbol }}）</strong></td><td>{{ item.demand }}</td><td>{{ item.role }}</td><td>{{ item.symptom }}</td><td>{{ item.compost }}</td></tr>{% endfor %}</tbody></table></div><p class="meta">{{ profile.basis }}</p></details>{% endif %}
+    <div class="actions"><a class="button" href="{% url 'crop' crop.pk %}">打开{{ crop.name }}作物档案</a><a class="outline" href="{% url 'community_method_new' %}">把我的方法发布为补充法</a></div>
+    <p class="game-foot">这是品类通用方案，不保证成功；天气、苗况不同请按实际调整。</p>
+  </section>
+  {% endif %}
+</div>
+{% if step == "result" %}{{ tasks|json_script:"plan-all-tasks" }}<script src="{% static 'start-plan.js' %}" defer></script>{% endif %}
+{% endblock %}

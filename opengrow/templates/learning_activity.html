@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="wrap page narrow">
+  <h1>{{ activity.title }}</h1>
+  <p>{{ activity.objective }}</p>
+  <p>{{ activity.record_prompt }}</p>
+  <p>记录保存在这项活动里，目前仅本人可查看。</p>
+  <form class="panel editor" method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button>保存观察</button>
+  </form>
+  <section class="section">
+    <h2>我的活动记录</h2>
+    {% for item in observations %}
+    <article class="panel"><h3>{{ item.observed_on|date:"Y-m-d" }}</h3><p>{{ item.notes|linebreaksbr }}</p></article>
+    {% empty %}<p>还没有观察记录。</p>{% endfor %}
+  </section>
+</div>
+{% endblock %}

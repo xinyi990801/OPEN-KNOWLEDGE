@@ -1,0 +1,66 @@
+{% extends "base.html" %}
+{% block title %}{{ item.trial.version.protocol.crop }} · 社区求助 · 知耕{% endblock %}
+{% block content %}
+<div class="wrap page narrow fj-help">
+  <p class="crumb"><a href="{% url 'community' %}">知识共创</a></p>
+  <h1>{{ item.trial.version.protocol.crop }} · 社区求助</h1>
+  <article class="panel">
+    <p class="meta">{{ item.created|date:"Y-m-d" }} · {% if item.is_resolved %}已解决{% else %}求助中{% endif %}{% if item.is_featured %} · 精选经验{% endif %}</p>
+    <p>{{ item.question|linebreaksbr }}</p>
+    {% if can_manage %}
+    <form method="post" action="{% url 'community_help_resolve' item.pk %}">
+      {% csrf_token %}
+      {% if item.is_resolved %}<button name="state" value="open" class="outline">重新打开求助</button>
+      {% else %}<button name="state" value="resolved" class="outline">标记为已解决</button>{% endif %}
+    </form>
+    {% endif %}
+  </article>
+  {% if item.is_resolved and item.resolution_note %}
+  <section class="panel"><h2>最后怎么解决的</h2><p>{{ item.resolution_note|linebreaksbr }}</p></section>
+  {% endif %}
+  {% if item.is_resolved and can_manage %}
+  <form method="post" class="panel editor">
+    {% csrf_token %}
+    <input type="hidden" name="action" value="resolution">
+    {{ resolution_form.as_p }}
+    <button>保存解决经过</button>
+  </form>
+  {% endif %}
+  {% if can_manage and item.contribution_id %}
+  <p><a href="{% url 'detail' item.contribution.supplement_id %}">查看已提交的经验</a> · {{ item.contribution.get_status_display }}</p>
+  {% elif can_manage and item.is_resolved and item.resolution_note %}
+  <p><a class="outline" href="{% url 'community_help_submit_experience' item.pk %}">提交为种植方案补充</a></p>
+  {% endif %}
+  {% if user.is_staff %}
+    {% if item.contribution_id %}<p><a href="{% url 'review' item.contribution_id %}">查看协议补充审核</a></p>{% endif %}
+    {% if item.is_resolved and item.resolution_note and item.contribution_id %}
+    <form method="post" action="{% url 'community_help_feature' item.pk %}">
+      {% csrf_token %}
+      {% if item.is_featured %}<button name="state" value="unfeatured" class="outline">取消精选</button>
+      {% else %}<button name="state" value="featured" class="outline">设为精选经验</button>{% endif %}
+    </form>
+    {% endif %}
+  {% endif %}
+  <div class="actions"><a class="outline" href="{% url 'xjdao_compose' %}?text={{ xjdao_text|urlencode }}&amp;article_url={{ xjdao_article_url|urlencode }}">发布到乡建 DAO</a></div>
+  <section class="section">
+    <h2>社区回复</h2>
+    {% for reply in replies %}
+    <article class="panel">
+      <p class="meta">{{ reply.author.first_name|default:reply.author.username }} · {{ reply.created|date:"Y-m-d" }}{% if reply.is_helpful %} · 求助者标记有用{% endif %}</p>
+      <p>{{ reply.message|linebreaksbr }}</p>
+      {% if reply.is_helpful %}<p class="community-points">互动积分 +{{ reply.points }} <small>可映射到 DAO 的稻米 / SEMI</small> <a href="{% url 'dao_points' %}">怎么结算 →</a></p>{% endif %}
+      {% if can_manage %}
+      <form method="post" action="{% url 'community_help_reply_helpful' reply.pk %}">
+        {% csrf_token %}
+        {% if reply.is_helpful %}<button name="state" value="unmarked" class="outline">取消有用标记</button>
+        {% else %}<button name="state" value="helpful" class="outline">这条有用</button>{% endif %}
+      </form>
+      {% endif %}
+    </article>
+    {% empty %}<p>还没有回复。</p>{% endfor %}
+    {% if user.is_authenticated %}
+    <form method="post" class="panel editor">{% csrf_token %}{{ form.as_p }}<button>发布回复</button></form>
+    {% else %}<p><a href="{% url 'login' %}?next={{ request.path|urlencode }}">登录后回复</a></p>{% endif %}
+  </section>
+</div>
+{% endblock %}

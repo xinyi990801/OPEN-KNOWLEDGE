@@ -1,0 +1,290 @@
+[
+ {
+  "province": "北京市",
+  "city": "北京",
+  "name": "北京",
+  "lat": 39.9075,
+  "lon": 116.39723,
+  "source": "Open-Meteo Geocoding API"
+ },
+ {
+  "province": "天津市",
+  "city": "天津",
+  "name": "天津",
+  "lat": 39.14222,
+  "lon": 117.17667,
+  "source": "Open-Meteo Geocoding API"
+ },
+ {
+  "province": "河北省",
+  "city": "石家庄",
+  "name": "石家庄市",
+  "lat": 38.04139,
+  "lon": 114.47861,
+  "source": "Open-Meteo Geocoding API"
+ },
+ {
+  "province": "山西省",
+  "city": "太原",
+  "name": "太原市",
+  "lat": 37.86697,
+  "lon": 112.53458,
+  "source": "Open-Meteo Geocoding API"
+ },
+ {
+  "province": "内蒙古自治区",
+  "city": "呼和浩特",
+  "name": "呼和浩特",
+  "lat": 40.81056,
+  "lon": 111.65222,
+  "source": "Open-Meteo Geocoding API"
+ },
+ {
+  "province": "辽宁省",
+  "city": "沈阳",
+  "name": "沈阳",
+  "lat": 41.79222,
+  "lon": 123.43278,
+  "source": "Open-Meteo Geocoding API"
+ },
+ {
+  "province": "吉林省",
+  "city": "长春",
+  "name": "长春市",
+  "lat": 43.88,
+  "lon": 125.32278,
+  "source": "Open-Meteo Geocoding API"
+ },
+ {
+  "province": "黑龙江省",
+  "city": "哈尔滨",
+  "name": "哈尔滨",
+  "lat": 45.75,
+  "lon": 126.65,
+  "source": "Open-Meteo Geocoding API"
+ },
+ {
+  "province": "上海市",
+  "city": "上海",
+  "name": "上海",
+  "lat": 31.22222,
+  "lon": 121.45806,
+  "source": "Open-Meteo Geocoding API"
+ },
+ {
+  "province": "江苏省",
+  "city": "南京",
+  "name": "南京",
+  "lat": 32.06167,
+  "lon": 118.77778,
+  "source": "Open-Meteo Geocoding API"
+ },
+ {
+  "province": "浙江省",
+  "city": "杭州",
+  "name": "杭州",
+  "lat": 30.29365,
+  "lon": 120.16142,
+  "source": "Open-Meteo Geocoding API"
+ },
+ {
+  "province": "安徽省",
+  "city": "合肥",
+  "name": "合肥",
+  "lat": 31.86389,
+  "lon": 117.28083,
+  "source": "Open-Meteo Geocoding API"
+ },
+ {
+  "province": "福建省",
+  "city": "福州",
+  "name": "福州市",
+  "lat": 26.06139,
+  "lon": 119.30611,
+  "source": "Open-Meteo Geocoding API"
+ },
+ {
+  "province": "江西省",
+  "city": "南昌",
+  "name": "南昌",
+  "lat": 28.68396,
+  "lon": 115.85306,
+  "source": "Open-Meteo Geocoding API"
+ },
+ {
+  "province": "山东省",
+  "city": "济南",
+  "name": "济南",
+  "lat": 36.66833,
+  "lon": 116.99722,
+  "source": "Open-Meteo Geocoding API"
+ },
+ {
+  "province": "河南省",
+  "city": "郑州",
+  "name": "郑州",
+  "lat": 34.75778,
+  "lon": 113.64861,
+  "source": "Open-Meteo Geocoding API"
+ },
+ {
+  "province": "湖北省",
+  "city": "武汉",
+  "name": "武汉",
+  "lat": 30.58333,
+  "lon": 114.26667,
+  "source": "Open-Meteo Geocoding API"
+ },
+ {
+  "province": "湖南省",
+  "city": "长沙",
+  "name": "长沙市",
+  "lat": 28.19874,
+  "lon": 112.97087,
+  "source": "Open-Meteo Geocoding API"
+ },
+ {
+  "province": "广东省",
+  "city": "广州",
+  "name": "广州",
+  "lat": 23.11667,
+  "lon": 113.25,
+  "source": "Open-Meteo Geocoding API"
+ },
+ {
+  "province": "广西壮族自治区",
+  "city": "南宁",
+  "name": "南宁",
+  "lat": 22.81667,
+  "lon": 108.31667,
+  "source": "Open-Meteo Geocoding API"
+ },
+ {
+  "province": "海南省",
+  "city": "海口",
+  "name": "海口市",
+  "lat": 20.03421,
+  "lon": 110.34651,
+  "source": "Open-Meteo Geocoding API"
+ },
+ {
+  "province": "重庆市",
+  "city": "重庆",
+  "name": "重庆",
+  "lat": 29.56026,
+  "lon": 106.55771,
+  "source": "Open-Meteo Geocoding API"
+ },
+ {
+  "province": "四川省",
+  "city": "成都",
+  "name": "成都",
+  "lat": 30.66667,
+  "lon": 104.06667,
+  "source": "Open-Meteo Geocoding API"
+ },
+ {
+  "province": "贵州省",
+  "city": "贵阳",
+  "name": "贵阳",
+  "lat": 26.58333,
+  "lon": 106.71667,
+  "source": "Open-Meteo Geocoding API"
+ },
+ {
+  "province": "云南省",
+  "city": "昆明",
+  "name": "昆明",
+  "lat": 25.03889,
+  "lon": 102.71833,
+  "source": "Open-Meteo Geocoding API"
+ },
+ {
+  "province": "西藏自治区",
+  "city": "拉萨",
+  "name": "拉萨",
+  "lat": 29.65,
+  "lon": 91.1,
+  "source": "Open-Meteo Geocoding API"
+ },
+ {
+  "province": "陕西省",
+  "city": "西安",
+  "name": "西安",
+  "lat": 34.25833,
+  "lon": 108.92861,
+  "source": "Open-Meteo Geocoding API"
+ },
+ {
+  "province": "甘肃省",
+  "city": "兰州",
+  "name": "兰州",
+  "lat": 36.05701,
+  "lon": 103.83987,
+  "source": "Open-Meteo Geocoding API"
+ },
+ {
+  "province": "青海省",
+  "city": "西宁",
+  "name": "西宁",
+  "lat": 36.62554,
+  "lon": 101.75739,
+  "source": "Open-Meteo Geocoding API"
+ },
+ {
+  "province": "宁夏回族自治区",
+  "city": "银川",
+  "name": "银川",
+  "lat": 38.46806,
+  "lon": 106.27306,
+  "source": "Open-Meteo Geocoding API"
+ },
+ {
+  "province": "新疆维吾尔自治区",
+  "city": "乌鲁木齐",
+  "name": "乌鲁木齐",
+  "lat": 43.80096,
+  "lon": 87.60046,
+  "source": "Open-Meteo Geocoding API"
+ },
+ {
+  "province": "云南省",
+  "city": "大理",
+  "name": "大理市",
+  "lat": 25.58474,
+  "lon": 100.21229,
+  "source": "Open-Meteo Geocoding API"
+ },
+ {
+  "province": "福建省",
+  "city": "厦门",
+  "name": "厦门市",
+  "lat": 24.47979,
+  "lon": 118.08187,
+  "source": "Open-Meteo Geocoding API"
+ },
+ {
+  "province": "山东省",
+  "city": "青岛",
+  "name": "青岛市",
+  "lat": 36.06488,
+  "lon": 120.38042,
+  "source": "Open-Meteo Geocoding API"
+ },
+ {
+  "province": "广东省",
+  "city": "深圳",
+  "name": "深圳",
+  "lat": 22.54554,
+  "lon": 114.0683,
+  "source": "Open-Meteo Geocoding API"
+ },
+ {
+  "province": "福建省",
+  "city": "宁德",
+  "name": "宁德市",
+  "lat": 26.65924,
+  "lon": 119.527082,
+  "source": "Open-Meteo Geocoding API"
+ }
+]

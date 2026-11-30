@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}继续观察 · 知耕{% endblock %}
+{% block content %}
+<div class="wrap page narrow">
+  <h1>{{ record.version.protocol.crop }} · 继续观察</h1>
+  <section class="panel">
+    <h2>下次观察清单</h2>
+    <ul>{% for check in checks %}<li>{{ check }}</li>{% endfor %}</ul>
+    <div class="actions">
+      <a class="button" href="{% url 'trial' record.version.protocol_id record.version.number %}{% if record.cycle_id %}?cycle={{ record.cycle_id }}{% endif %}">记录下一次观察</a>
+      <a class="outline" href="{% url 'trial_troubleshooting' record.pk %}">返回排查</a>
+    </div>
+  </section>
+</div>
+{% endblock %}

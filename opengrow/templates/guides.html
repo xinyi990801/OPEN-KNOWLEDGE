@@ -1,0 +1,8 @@
+{% extends 'base.html' %}{% block title %}种植指南 · 知耕{% endblock %}{% block content %}
+<div class="wrap page"><p class="crumb"><a href="{% url 'growing_directory' %}">选择种植地点</a> / 种植指南</p>
+<h1>我的种植指南</h1><div class="actions"><a class="outline" href="{% url 'compost_list' %}">堆肥批次记录</a></div><p class="lead">从测土、堆肥到种一茬的完整做法；内容来自我的知识库，可按自己的地块条件调整。</p>
+<div class="detail-grid">
+{% for guide in guides %}<section class="panel"><h2>{{ guide.title }}</h2>
+<p>{{ guide.markdown|striptags|truncatechars:180 }}</p>
+<a class="button" href="{% url 'guide_detail' guide.key %}">打开指南</a></section>{% empty %}<p class="empty">还没有同步指南。</p>{% endfor %}
+</div></div>{% endblock %}

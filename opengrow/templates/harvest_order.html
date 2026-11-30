@@ -1,0 +1,8 @@
+{% extends 'base.html' %}{% block content %}<div class="wrap page narrow"><p class="crumb"><a href="{% url 'harvest_orders' %}">我的订单</a></p><h1>{{ order.get_status_display }}</h1><p class="lead">双方按约定线下交付和结算。</p>
+<section class="panel"><h2>订单内容</h2><dl><dt>商品</dt><dd><a href="{% url 'listing' order.listing_id %}">{{ order.listing.title }}</a></dd>
+<dt>数量</dt><dd>{{ order.quantity }} {{ order.listing.batch.get_unit_display }}</dd><dt>下单单价</dt><dd>¥{{ order.unit_price }}</dd><dt>合计</dt><dd>¥{{ order.total }}</dd>
+<dt>买家联系方式</dt><dd>{{ order.contact }}</dd>{% if order.request_note %}<dt>买家备注</dt><dd>{{ order.request_note|linebreaksbr }}</dd>{% endif %}
+{% if order.handover %}<dt>交付安排</dt><dd>{{ order.handover|linebreaksbr }}</dd>{% endif %}</dl></section>
+{% if seller and order.status == 'pending' %}<form class="panel editor" method="post" action="{% url 'harvest_order_action' order.pk %}">{% csrf_token %}<label for="handover">交付时间或交付安排</label><textarea id="handover" name="handover" rows="3" maxlength="500" required></textarea><button name="action" value="confirm">确认订单</button></form>{% endif %}
+{% if seller and order.status == 'confirmed' %}<form method="post" action="{% url 'harvest_order_action' order.pk %}" class="actions">{% csrf_token %}<button name="action" value="complete">标记已交付</button></form>{% endif %}
+{% if order.status == 'pending' or seller and order.status == 'confirmed' %}<form method="post" action="{% url 'harvest_order_action' order.pk %}" class="actions">{% csrf_token %}<button class="outline" name="action" value="cancel">取消订单</button></form>{% endif %}</div>{% endblock %}

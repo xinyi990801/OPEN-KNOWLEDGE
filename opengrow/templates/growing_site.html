@@ -1,0 +1,32 @@
+{% extends 'base.html' %}{% block content %}<div class="wrap page"><p class="crumb"><a href="{% url 'growing_sites' %}">我的种植地点</a></p><div class="heading"><div><h1>{{ site.name }}</h1>{% if not can_edit %}<p class="message">示例地块（只读）：这是 demo 账户的示例数据，登录 demo 或新建自己的地块即可编辑。</p>{% endif %}<p class="lead">{{ site.get_kind_display }} · {{ site.province }} {{ site.city }} {{ site.county }}</p>{% if site.notes %}<p>{{ site.notes|linebreaksbr }}</p>{% endif %}</div>{% if can_edit %}<div class="actions"><a class="button" href="{% url 'growing_cycle_new' site.pk %}">开始一茬种植</a><a class="outline" href="{% url 'growing_site_edit' site.pk %}">编辑地点</a></div>{% endif %}</div>
+<section class="section"><div class="heading"><div><h2>环境与天气</h2><p>地块条件用于匹配农时；天气来自 Open-Meteo 模型预报，非官方预警。</p></div></div>
+<div class="detail-grid"><div><section class="panel"><h2>地块条件</h2><dl>
+<dt>每天直射光</dt><dd>{% if site.direct_sun_hours %}{{ site.direct_sun_hours }} 小时{% else %}未记录{% endif %}</dd>
+<dt>雨棚</dt><dd>{{ site.has_rain_shelter|yesno:"有,无" }}</dd>
+<dt>面积</dt><dd>{% if site.area_m2 %}{{ site.area_m2 }} 平方米{% else %}未记录{% endif %}</dd>
+</dl>{% if can_edit %}<a class="outline" href="{% url 'growing_site_edit' site.pk %}">补充地块条件</a>{% endif %}</section></div>
+<aside><section class="panel"><h2>天气数据</h2><p>天气来自 Open-Meteo 模型预报（7 天温度/降水/风速）；历史常年值为 2020–2024 月平均。断网时显示“天气暂不可用”，不影响记录。</p><p class="meta">霜冻、高温、大风按阈值提示；实际以当地气象预警为准。播种和用药前仍建议核对当地预报。</p></section>
+{% include "_weather.html" %}</aside></div></section>
+{% if site.kind == "farm" %}
+<section class="panel" id="soil">
+  <h2>土壤检测和养护</h2>
+  <p>把检测结果、养护和复测记在同一块地里，播种前就可以开始记录。</p>
+  {% if can_edit %}<div class="actions">
+    <a class="outline" href="{% url 'soil_record_new' site.pk %}?kind=fertility">记录肥力检测</a>
+    <a class="outline" href="{% url 'soil_record_new' site.pk %}?kind=risk">记录污染风险检测</a>
+    <a class="outline" href="{% url 'soil_record_new' site.pk %}?kind=care">记录养护</a>
+    <a class="button" href="{% url 'discover_for_site' site.pk %}">为这块地挑蔬菜</a>
+  </div>{% endif %}
+  {% for record in soil_records %}
+  <article class="contribution">
+    <h3>{{ record.get_kind_display }} · {{ record.recorded_on|date:"Y-m-d" }}</h3>
+    {% if record.source_or_material %}<p>{{ record.source_or_material }}{% if record.amount_and_unit %} · {{ record.amount_and_unit }}{% endif %}</p>{% elif record.amount_and_unit %}<p>{{ record.amount_and_unit }}</p>{% endif %}
+    <p>{{ record.details|linebreaksbr }}</p>
+  </article>
+  {% empty %}<p>还没有土壤记录。</p>{% endfor %}
+</section>
+{% endif %}
+<section class="panel"><h2>查找地区方案</h2><form method="get" class="filters"><label for="crop">作物</label><select id="crop" name="crop" required><option value="">请选择作物</option>{% for crop in crops %}<option value="{{ crop.pk }}" {% if crop.pk == crop_id %}selected{% endif %}>{{ crop.name }}</option>{% endfor %}</select><button>查找</button></form>
+{% if crop_id %}{% for version,copyable in results %}<div class="contribution"><p><a href="{% url 'version' version.protocol_id version.number %}">{{ version.document.protocol_title }} · v{{ version.number }}</a></p><p class="meta">按地点和栽培场景匹配。采用前请核对具体设施、品种和农时。</p>{% if copyable %}<a class="outline" href="{% url 'copy' version.protocol_id version.number %}?growing_site={{ site.pk }}">复制并开始一茬</a>{% endif %}</div>{% empty %}<p class="empty">未找到匹配本地点行政区的公开资料。</p>{% endfor %}
+<p><a href="{% url 'new_from_crop' crop_id %}?growing_site={{ site.pk }}">从作物档案建个人草稿</a></p>{% endif %}</section>
+<section class="panel"><h2>我的种植周期</h2>{% for cycle in cycles %}<p><a href="{% url 'growing_cycle' cycle.pk %}">{{ cycle.version.document.protocol_title }} · v{{ cycle.version.number }}</a> {{ cycle.started_on|date:"Y-m-d" }}{% if cycle.ended_on %} 至 {{ cycle.ended_on|date:"Y-m-d" }}{% endif %}</p>{% empty %}<p>还没有开始种植周期。</p>{% endfor %}</section></div>{% endblock %}

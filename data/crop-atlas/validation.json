@@ -1,0 +1,18 @@
+{
+  "counts": {
+    "source": "GPT-网页交接-20261130.zip / content.json / blocks[slug=crops].payload.crops",
+    "total": 253,
+    "category_count": 18,
+    "illustrated_draft": 248,
+    "pending": 0,
+    "review_required": 5,
+    "note": "248 illustrated; 0 pending; 5 held after batch 17."
+  },
+  "unique_keys": true,
+  "all_source_keys_preserved": true,
+  "image_decoding": "26/26",
+  "pending_assets_not_misrepresented": true,
+  "batch_count": 14,
+  "backend_test": "not run",
+  "browser_render_test": "not run"
+}

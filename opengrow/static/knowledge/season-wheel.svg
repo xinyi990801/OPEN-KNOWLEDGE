@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-label="季节与光照示意">
+  <rect width="720" height="360" fill="#fffefa"/>
+  <text x="28" y="30" font-size="15" fill="#8a6a3d" font-family="PingFang SC, sans-serif" letter-spacing="2">SEASON &amp; LIGHT · 农时与环境</text>
+  <circle cx="230" cy="195" r="105" fill="#f7faf2" stroke="#bfd0b3" stroke-width="2"/>
+  <path d="M230 90 A105 105 0 0 1 335 195 L230 195 Z" fill="#e7f0de"/><path d="M335 195 A105 105 0 0 1 230 300 L230 195 Z" fill="#f3e6c9"/><path d="M230 300 A105 105 0 0 1 125 195 L230 195 Z" fill="#e9ece5"/><path d="M125 195 A105 105 0 0 1 230 90 L230 195 Z" fill="#f6e7d4"/>
+  <text x="264" y="142" font-size="13" fill="#284d39" font-family="PingFang SC, sans-serif">夏</text><text x="266" y="252" font-size="13" fill="#8a6a3d" font-family="PingFang SC, sans-serif">秋</text><text x="168" y="252" font-size="13" fill="#7d8977" font-family="PingFang SC, sans-serif">冬</text><text x="170" y="142" font-size="13" fill="#8a6a3d" font-family="PingFang SC, sans-serif">春</text>
+  <circle cx="230" cy="195" r="36" fill="#fffefa" stroke="#dfe5d8"/><text x="214" y="199" font-size="12" fill="#4d5d50" font-family="PingFang SC, sans-serif">土温</text>
+  <g font-family="PingFang SC, sans-serif"><text x="390" y="92" font-size="14" fill="#284d39">先看土温，不只看气温</text><text x="390" y="116" font-size="11" fill="#7d8977">冷季菜约 10℃ 以上；喜温果菜通常等土温 15–18℃。</text><text x="390" y="154" font-size="14" fill="#284d39">再看光照</text><text x="390" y="178" font-size="11" fill="#7d8977">&lt;2 小时选耐阴叶菜；2–5 小时叶菜/草莓；6 小时以上再试果菜。</text><text x="390" y="216" font-size="14" fill="#284d39">最后看霜期和设施</text><text x="390" y="240" font-size="11" fill="#7d8977">阳台盆栽土温变化快；有霜冻、暴雨、台风时按当地预警调整。</text></g>
+  <text x="28" y="340" font-size="10" fill="#9aa391" font-family="PingFang SC, sans-serif">月份窗口是参考，不是保证；先小面积试并记录。</text>
+</svg>

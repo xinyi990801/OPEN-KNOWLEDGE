@@ -1,0 +1,1115 @@
+{
+ "_comment": "作物学名补全表。botanical 为公认拉丁学名，description 为档案用途一句话说明。仅用于补齐缺失字段，不覆盖已有值。",
+ "stem-lettuce-leaf": {
+  "botanical": "Lactuca sativa var. longifolia",
+  "description": "油麦菜档案，收录莴笋型叶菜的散叶采收资料。"
+ },
+ "crown-daisy": {
+  "botanical": "Glebionis coronaria",
+  "description": "茼蒿档案，收录不同地区播种与采收资料。"
+ },
+ "mustard-greens": {
+  "botanical": "Brassica juncea",
+  "description": "芥菜档案，收录叶用芥菜的种植资料。"
+ },
+ "amaranth": {
+  "botanical": "Amaranthus tricolor",
+  "description": "苋菜档案，收录苋属叶菜的种植资料。"
+ },
+ "celery": {
+  "botanical": "Apium graveolens var. dulce",
+  "description": "芹菜档案，收录本芹与西芹的种植资料。"
+ },
+ "garlic-chives": {
+  "botanical": "Allium tuberosum",
+  "description": "韭菜档案，收录多年生葱蒜类剪叶采收资料。"
+ },
+ "kale": {
+  "botanical": "Brassica oleracea var. sabellica",
+  "description": "羽衣甘蓝档案，收录观叶与食叶两用种植资料。"
+ },
+ "arugula": {
+  "botanical": "Eruca vesicaria subsp. sativa",
+  "description": "芝麻菜档案，收录香辛叶菜种植资料。"
+ },
+ "swiss-chard": {
+  "botanical": "Beta vulgaris subsp. vulgaris",
+  "description": "叶用甜菜档案，收录叶柄叶菜种植资料。"
+ },
+ "endive": {
+  "botanical": "Cichorium endivia",
+  "description": "苦苣档案，收录苦苣类叶菜种植资料。"
+ },
+ "tatsoi": {
+  "botanical": "Brassica rapa subsp. narinosa",
+  "description": "塌菜档案，收录乌塌菜种植资料。"
+ },
+ "malabar-spinach": {
+  "botanical": "Basella alba",
+  "description": "落葵档案，收录木耳菜种植资料。"
+ },
+ "watercress": {
+  "botanical": "Nasturtium officinale",
+  "description": "豆瓣菜档案，收录水生叶菜种植资料。"
+ },
+ "asparagus": {
+  "botanical": "Asparagus officinalis",
+  "description": "芦笋档案，收录多年生嫩茎采收资料。"
+ },
+ "celtuce-chicory": {
+  "botanical": "Cichorium intybus var. foliosum",
+  "description": "菊苣档案，收录叶用菊苣种植资料。"
+ },
+ "leaf-mustard-tuber": {
+  "botanical": "Brassica juncea var. napiformis",
+  "description": "芥菜疙瘩档案，收录根茎叶兼用芥菜资料。"
+ },
+ "cherry-tomato": {
+  "botanical": "Solanum lycopersicum var. cerasiforme",
+  "description": "樱桃番茄档案，收录小果番茄阳台与设施栽培资料。"
+ },
+ "eggplant": {
+  "botanical": "Solanum melongena",
+  "description": "茄子档案，收录不同地区茄果类种植资料。"
+ },
+ "sweet-pepper": {
+  "botanical": "Capsicum annuum",
+  "description": "甜椒档案，收录灯笼椒类种植资料。"
+ },
+ "okra": {
+  "botanical": "Abelmoschus esculentus",
+  "description": "秋葵档案，收录果荚采收种植资料。"
+ },
+ "ground-cherry": {
+  "botanical": "Physalis peruviana",
+  "description": "灯笼果档案，收录酸浆类浆果种植资料。"
+ },
+ "luffa": {
+  "botanical": "Luffa cylindrica",
+  "description": "丝瓜档案，收录嫩瓜与丝瓜络种植资料。"
+ },
+ "bitter-melon": {
+  "botanical": "Momordica charantia",
+  "description": "苦瓜档案，收录不同地区种植资料。"
+ },
+ "wax-gourd": {
+  "botanical": "Benincasa hispida",
+  "description": "冬瓜档案，收录大型瓜类种植资料。"
+ },
+ "pumpkin": {
+  "botanical": "Cucurbita moschata",
+  "description": "南瓜档案，收录中国南瓜种植资料。"
+ },
+ "zucchini": {
+  "botanical": "Cucurbita pepo",
+  "description": "西葫芦档案，收录美洲南瓜嫩瓜采收资料。"
+ },
+ "chayote": {
+  "botanical": "Sechium edule",
+  "description": "佛手瓜档案，收录多年生瓜类种植资料。"
+ },
+ "bottle-gourd": {
+  "botanical": "Lagenaria siceraria",
+  "description": "葫芦档案，收录瓠瓜类种植资料。"
+ },
+ "watermelon": {
+  "botanical": "Citrullus lanatus",
+  "description": "西瓜档案，收录不同地区种植资料。"
+ },
+ "muskmelon": {
+  "botanical": "Cucumis melo",
+  "description": "甜瓜档案，收录香瓜类种植资料。"
+ },
+ "snake-gourd": {
+  "botanical": "Trichosanthes kirilowii",
+  "description": "蛇瓜档案，收录栝楼属瓜类种植资料。"
+ },
+ "carrot": {
+  "botanical": "Daucus carota subsp. sativus",
+  "description": "胡萝卜档案，收录根菜类种植资料。"
+ },
+ "potato": {
+  "botanical": "Solanum tuberosum",
+  "description": "马铃薯档案，收录薯类种植资料。"
+ },
+ "sweet-potato": {
+  "botanical": "Ipomoea batatas",
+  "description": "甘薯档案，收录块根类种植资料。"
+ },
+ "taro": {
+  "botanical": "Colocasia esculenta",
+  "description": "芋头档案，收录芋类种植资料。"
+ },
+ "chinese-yam": {
+  "botanical": "Dioscorea polystachya",
+  "description": "山药档案，收录薯蓣类种植资料。"
+ },
+ "ginger": {
+  "botanical": "Zingiber officinale",
+  "description": "生姜档案，收录根茎香辛料种植资料。"
+ },
+ "stem-lettuce": {
+  "botanical": "Lactuca sativa var. angustana",
+  "description": "莴笋档案，收录茎用莴苣种植资料。"
+ },
+ "lotus-root": {
+  "botanical": "Nelumbo nucifera",
+  "description": "莲藕档案，收录水生根茎种植资料。"
+ },
+ "cherry-radish": {
+  "botanical": "Raphanus sativus var. sativus",
+  "description": "樱桃萝卜档案，收录小型根菜种植资料。"
+ },
+ "beetroot": {
+  "botanical": "Beta vulgaris subsp. vulgaris",
+  "description": "甜菜根档案，收录根用甜菜种植资料。"
+ },
+ "turnip": {
+  "botanical": "Brassica rapa subsp. rapa",
+  "description": "芜菁档案，收录根菜类种植资料。"
+ },
+ "cassava": {
+  "botanical": "Manihot esculenta",
+  "description": "木薯档案，收录淀粉块根种植资料。"
+ },
+ "konjac": {
+  "botanical": "Amorphophallus konjac",
+  "description": "魔芋档案，收录球茎淀粉植物资料。"
+ },
+ "arrowhead": {
+  "botanical": "Sagittaria trifolia",
+  "description": "慈姑档案，收录水生球茎种植资料。"
+ },
+ "water-chestnut": {
+  "botanical": "Eleocharis dulcis",
+  "description": "荸荠档案，收录水生球茎种植资料。"
+ },
+ "jerusalem-artichoke": {
+  "botanical": "Helianthus tuberosus",
+  "description": "洋姜档案，收录菊芋块茎种植资料。"
+ },
+ "pachyrhizus": {
+  "botanical": "Pachyrhizus erosus",
+  "description": "凉薯档案，收录豆薯块根种植资料。"
+ },
+ "yardlong-bean": {
+  "botanical": "Vigna unguiculata subsp. sesquipedalis",
+  "description": "豇豆档案，收录长荚豆类种植资料。"
+ },
+ "pea": {
+  "botanical": "Pisum sativum",
+  "description": "豌豆档案，收录嫩荚与籽粒种植资料。"
+ },
+ "fava-bean": {
+  "botanical": "Vicia faba",
+  "description": "蚕豆档案，收录大粒豆类种植资料。"
+ },
+ "edamame": {
+  "botanical": "Glycine max",
+  "description": "毛豆档案，收录鲜食大豆种植资料。"
+ },
+ "hyacinth-bean": {
+  "botanical": "Lablab purpureus",
+  "description": "扁豆档案，收录攀援豆类种植资料。"
+ },
+ "soybean": {
+  "botanical": "Glycine max",
+  "description": "大豆档案，收录油料与食用大豆资料。"
+ },
+ "peanut": {
+  "botanical": "Arachis hypogaea",
+  "description": "花生档案，收录油料豆类种植资料。"
+ },
+ "mung-bean": {
+  "botanical": "Vigna radiata",
+  "description": "绿豆档案，收录杂豆种植资料。"
+ },
+ "adzuki": {
+  "botanical": "Vigna angularis",
+  "description": "红豆档案，收录赤小豆种植资料。"
+ },
+ "chickpea": {
+  "botanical": "Cicer arietinum",
+  "description": "鹰嘴豆档案，收录豆类种植资料。"
+ },
+ "lentil": {
+  "botanical": "Lens culinaris",
+  "description": "小扁豆档案，收录豆类种植资料。"
+ },
+ "pigeon-pea": {
+  "botanical": "Cajanus cajan",
+  "description": "木豆档案，收录豆类种植资料。"
+ },
+ "cabbage": {
+  "botanical": "Brassica oleracea var. capitata",
+  "description": "甘蓝档案，收录结球甘蓝种植资料。"
+ },
+ "cauliflower": {
+  "botanical": "Brassica oleracea var. botrytis",
+  "description": "花椰菜档案，收录花球类种植资料。"
+ },
+ "broccoli": {
+  "botanical": "Brassica oleracea var. italica",
+  "description": "西兰花档案，收录青花菜种植资料。"
+ },
+ "red-cabbage": {
+  "botanical": "Brassica oleracea var. capitata f. rubra",
+  "description": "紫甘蓝档案，收录红球甘蓝种植资料。"
+ },
+ "kohlrabi": {
+  "botanical": "Brassica oleracea var. gongylodes",
+  "description": "苤蓝档案，收录球茎甘蓝种植资料。"
+ },
+ "brussels-sprouts": {
+  "botanical": "Brassica oleracea var. gemmifera",
+  "description": "抱子甘蓝档案，收录芽球采收资料。"
+ },
+ "chinese-broccoli": {
+  "botanical": "Brassica oleracea var. alboglabra",
+  "description": "芥蓝档案，收录花薹叶菜种植资料。"
+ },
+ "romanesco": {
+  "botanical": "Brassica oleracea var. botrytis",
+  "description": "罗马花椰菜档案，收录花球类种植资料。"
+ },
+ "welsh-onion": {
+  "botanical": "Allium fistulosum",
+  "description": "大葱档案，收录葱蒜类种植资料。"
+ },
+ "scallion": {
+  "botanical": "Allium fistulosum",
+  "description": "小葱档案，收录嫩叶葱类采收资料。"
+ },
+ "garlic": {
+  "botanical": "Allium sativum",
+  "description": "大蒜档案，收录鳞茎蒜类种植资料。"
+ },
+ "onion": {
+  "botanical": "Allium cepa",
+  "description": "洋葱档案，收录鳞茎葱类种植资料。"
+ },
+ "cilantro": {
+  "botanical": "Coriandrum sativum",
+  "description": "香菜档案，收录芫荽种植资料。"
+ },
+ "perilla": {
+  "botanical": "Perilla frutescens",
+  "description": "紫苏档案，收录紫苏种植资料。"
+ },
+ "mint": {
+  "botanical": "Mentha",
+  "description": "薄荷档案，收录薄荷属香草种植资料。"
+ },
+ "basil": {
+  "botanical": "Ocimum basilicum",
+  "description": "罗勒档案，收录香草种植资料。"
+ },
+ "rosemary": {
+  "botanical": "Salvia rosmarinus",
+  "description": "迷迭香档案，收录香草种植资料。"
+ },
+ "thyme": {
+  "botanical": "Thymus vulgaris",
+  "description": "百里香档案，收录香草种植资料。"
+ },
+ "oregano": {
+  "botanical": "Origanum vulgare",
+  "description": "牛至档案，收录香草种植资料。"
+ },
+ "parsley": {
+  "botanical": "Petroselinum crispum",
+  "description": "欧芹档案，收录香草种植资料。"
+ },
+ "dill": {
+  "botanical": "Anethum graveolens",
+  "description": "莳萝档案，收录香草种植资料。"
+ },
+ "sage-herb": {
+  "botanical": "Salvia officinalis",
+  "description": "鼠尾草档案，收录香草种植资料。"
+ },
+ "lemongrass": {
+  "botanical": "Cymbopogon citratus",
+  "description": "香茅档案，收录禾本科香草种植资料。"
+ },
+ "turmeric": {
+  "botanical": "Curcuma longa",
+  "description": "姜黄档案，收录根茎香辛料种植资料。"
+ },
+ "lemon-balm": {
+  "botanical": "Melissa officinalis",
+  "description": "香蜂草档案，收录香草种植资料。"
+ },
+ "stevia": {
+  "botanical": "Stevia rebaudiana",
+  "description": "甜叶菊档案，收录甜味香草种植资料。"
+ },
+ "chervil": {
+  "botanical": "Anthriscus cerefolium",
+  "description": "细叶芹档案，收录香草种植资料。"
+ },
+ "blueberry": {
+  "botanical": "Vaccinium corymbosum",
+  "description": "蓝莓档案，收录浆果种植资料。"
+ },
+ "raspberry": {
+  "botanical": "Rubus idaeus",
+  "description": "树莓档案，收录浆果种植资料。"
+ },
+ "blackberry": {
+  "botanical": "Rubus fruticosus",
+  "description": "黑莓档案，收录浆果种植资料。"
+ },
+ "fig": {
+  "botanical": "Ficus carica",
+  "description": "无花果档案，收录果树种植资料。"
+ },
+ "grape": {
+  "botanical": "Vitis vinifera",
+  "description": "葡萄档案，收录藤本果树种植资料。"
+ },
+ "passionfruit": {
+  "botanical": "Passiflora edulis",
+  "description": "百香果档案，收录藤本浆果种植资料。"
+ },
+ "pomegranate": {
+  "botanical": "Punica granatum",
+  "description": "石榴档案，收录果树种植资料。"
+ },
+ "calamondin": {
+  "botanical": "Citrus × microcarpa",
+  "description": "金柑档案，收录柑橘类种植资料。"
+ },
+ "kumquat": {
+  "botanical": "Citrus japonica",
+  "description": "金橘档案，收录柑橘类种植资料。"
+ },
+ "lemon": {
+  "botanical": "Citrus limon",
+  "description": "柠檬档案，收录柑橘类种植资料。"
+ },
+ "apple": {
+  "botanical": "Malus domestica",
+  "description": "苹果档案，收录仁果类种植资料。"
+ },
+ "pear": {
+  "botanical": "Pyrus",
+  "description": "梨档案，收录仁果类种植资料。"
+ },
+ "peach": {
+  "botanical": "Prunus persica",
+  "description": "桃档案，收录核果类种植资料。"
+ },
+ "nectarine": {
+  "botanical": "Prunus persica var. nucipersica",
+  "description": "油桃档案，收录核果类种植资料。"
+ },
+ "plum": {
+  "botanical": "Prunus salicina",
+  "description": "李档案，收录核果类种植资料。"
+ },
+ "apricot": {
+  "botanical": "Prunus armeniaca",
+  "description": "杏档案，收录核果类种植资料。"
+ },
+ "persimmon": {
+  "botanical": "Diospyros kaki",
+  "description": "柿档案，收录果树种植资料。"
+ },
+ "sweet-cherry": {
+  "botanical": "Prunus avium",
+  "description": "樱桃档案，收录核果类种植资料。"
+ },
+ "jujube": {
+  "botanical": "Ziziphus jujuba",
+  "description": "枣档案，收录果树种植资料。"
+ },
+ "kiwifruit": {
+  "botanical": "Actinidia deliciosa",
+  "description": "猕猴桃档案，收录藤本果树种植资料。"
+ },
+ "loquat": {
+  "botanical": "Eriobotrya japonica",
+  "description": "枇杷档案，收录果树种植资料。"
+ },
+ "mulberry": {
+  "botanical": "Morus alba",
+  "description": "桑葚档案，收录果树种植资料。"
+ },
+ "chinese-bayberry": {
+  "botanical": "Morella rubra",
+  "description": "杨梅档案，收录果树种植资料。"
+ },
+ "litchi": {
+  "botanical": "Litchi chinensis",
+  "description": "荔枝档案，收录果树种植资料。"
+ },
+ "longan": {
+  "botanical": "Dimocarpus longan",
+  "description": "龙眼档案，收录果树种植资料。"
+ },
+ "mango": {
+  "botanical": "Mangifera indica",
+  "description": "芒果档案，收录果树种植资料。"
+ },
+ "banana": {
+  "botanical": "Musa",
+  "description": "香蕉档案，收录芭蕉类种植资料。"
+ },
+ "pineapple": {
+  "botanical": "Ananas comosus",
+  "description": "菠萝档案，收录凤梨种植资料。"
+ },
+ "papaya": {
+  "botanical": "Carica papaya",
+  "description": "木瓜档案，收录果树种植资料。"
+ },
+ "guava": {
+  "botanical": "Psidium guajava",
+  "description": "番石榴档案，收录果树种植资料。"
+ },
+ "pitaya": {
+  "botanical": "Selenicereus undatus",
+  "description": "火龙果档案，收录仙人掌类果树资料。"
+ },
+ "avocado": {
+  "botanical": "Persea americana",
+  "description": "牛油果档案，收录果树种植资料。"
+ },
+ "pomelo": {
+  "botanical": "Citrus maxima",
+  "description": "柚子档案，收录柑橘类种植资料。"
+ },
+ "mandarin": {
+  "botanical": "Citrus reticulata",
+  "description": "柑桔档案，收录柑橘类种植资料。"
+ },
+ "sweet-orange": {
+  "botanical": "Citrus sinensis",
+  "description": "甜橙档案，收录柑橘类种植资料。"
+ },
+ "coconut": {
+  "botanical": "Cocos nucifera",
+  "description": "椰子档案，收录果树种植资料。"
+ },
+ "durian": {
+  "botanical": "Durio zibethinus",
+  "description": "榴莲档案，收录果树种植资料。"
+ },
+ "mangosteen": {
+  "botanical": "Garcinia mangostana",
+  "description": "山竹档案，收录果树种植资料。"
+ },
+ "rambutan": {
+  "botanical": "Nephelium lappaceum",
+  "description": "红毛丹档案，收录果树种植资料。"
+ },
+ "olive": {
+  "botanical": "Olea europaea",
+  "description": "油橄榄档案，收录木本油料资料。"
+ },
+ "rice": {
+  "botanical": "Oryza sativa",
+  "description": "水稻档案，收录粮食作物种植资料。"
+ },
+ "wheat": {
+  "botanical": "Triticum aestivum",
+  "description": "小麦档案，收录粮食作物种植资料。"
+ },
+ "maize": {
+  "botanical": "Zea mays",
+  "description": "玉米档案，收录粮食作物种植资料。"
+ },
+ "barley": {
+  "botanical": "Hordeum vulgare",
+  "description": "大麦档案，收录粮食作物种植资料。"
+ },
+ "oat": {
+  "botanical": "Avena sativa",
+  "description": "燕麦档案，收录粮食作物种植资料。"
+ },
+ "rye": {
+  "botanical": "Secale cereale",
+  "description": "黑麦档案，收录粮食作物种植资料。"
+ },
+ "sorghum": {
+  "botanical": "Sorghum bicolor",
+  "description": "高粱档案，收录粮食作物种植资料。"
+ },
+ "foxtail-millet": {
+  "botanical": "Setaria italica",
+  "description": "谷子档案，收录粟类种植资料。"
+ },
+ "proso-millet": {
+  "botanical": "Panicum miliaceum",
+  "description": "糜子档案，收录黍类种植资料。"
+ },
+ "buckwheat": {
+  "botanical": "Fagopyrum esculentum",
+  "description": "荞麦档案，收录粮食作物种植资料。"
+ },
+ "tartary-buckwheat": {
+  "botanical": "Fagopyrum tataricum",
+  "description": "苦荞档案，收录粮食作物种植资料。"
+ },
+ "coix": {
+  "botanical": "Coix lacryma-jobi var. ma-yuen",
+  "description": "薏米档案，收录粮食作物种植资料。"
+ },
+ "quinoa": {
+  "botanical": "Chenopodium quinoa",
+  "description": "藜麦档案，收录粮食作物种植资料。"
+ },
+ "rapeseed": {
+  "botanical": "Brassica napus",
+  "description": "油菜档案，收录油料作物种植资料。"
+ },
+ "sesame": {
+  "botanical": "Sesamum indicum",
+  "description": "芝麻档案，收录油料作物种植资料。"
+ },
+ "oil-sunflower": {
+  "botanical": "Helianthus annuus",
+  "description": "油葵档案，收录油料作物种植资料。"
+ },
+ "flax": {
+  "botanical": "Linum usitatissimum",
+  "description": "亚麻档案，收录油料与纤维作物资料。"
+ },
+ "safflower": {
+  "botanical": "Carthamus tinctorius",
+  "description": "红花档案，收录油料作物种植资料。"
+ },
+ "oil-camellia": {
+  "botanical": "Camellia oleifera",
+  "description": "油茶档案，收录木本油料种植资料。"
+ },
+ "oil-palm": {
+  "botanical": "Elaeis guineensis",
+  "description": "油棕档案，收录木本油料种植资料。"
+ },
+ "cotton": {
+  "botanical": "Gossypium hirsutum",
+  "description": "棉花档案，收录纤维作物种植资料。"
+ },
+ "ramie": {
+  "botanical": "Boehmeria nivea",
+  "description": "苎麻档案，收录纤维作物种植资料。"
+ },
+ "jute": {
+  "botanical": "Corchorus capsularis",
+  "description": "黄麻档案，收录纤维作物种植资料。"
+ },
+ "sugarcane": {
+  "botanical": "Saccharum officinarum",
+  "description": "甘蔗档案，收录糖料作物种植资料。"
+ },
+ "sugar-beet": {
+  "botanical": "Beta vulgaris subsp. vulgaris",
+  "description": "甜菜档案，收录糖料作物种植资料。"
+ },
+ "tea": {
+  "botanical": "Camellia sinensis",
+  "description": "茶档案，收录茶树种植资料。"
+ },
+ "arabica": {
+  "botanical": "Coffea arabica",
+  "description": "咖啡档案，收录咖啡种植资料。"
+ },
+ "cocoa": {
+  "botanical": "Theobroma cacao",
+  "description": "可可档案，收录饮料作物种植资料。"
+ },
+ "hops": {
+  "botanical": "Humulus lupulus",
+  "description": "啤酒花档案，收录饮料作物种植资料。"
+ },
+ "walnut": {
+  "botanical": "Juglans regia",
+  "description": "核桃档案，收录坚果种植资料。"
+ },
+ "chestnut": {
+  "botanical": "Castanea mollissima",
+  "description": "板栗档案，收录坚果种植资料。"
+ },
+ "hazelnut": {
+  "botanical": "Corylus avellana",
+  "description": "榛子档案，收录坚果种植资料。"
+ },
+ "almond": {
+  "botanical": "Prunus dulcis",
+  "description": "扁桃档案，收录坚果种植资料。"
+ },
+ "macadamia": {
+  "botanical": "Macadamia integrifolia",
+  "description": "夏威夷果档案，收录坚果种植资料。"
+ },
+ "pistachio": {
+  "botanical": "Pistacia vera",
+  "description": "开心果档案，收录坚果种植资料。"
+ },
+ "cashew": {
+  "botanical": "Anacardium occidentale",
+  "description": "腰果档案，收录坚果种植资料。"
+ },
+ "alfalfa": {
+  "botanical": "Medicago sativa",
+  "description": "紫花苜蓿档案，收录牧草种植资料。"
+ },
+ "ryegrass": {
+  "botanical": "Lolium perenne",
+  "description": "黑麦草档案，收录牧草种植资料。"
+ },
+ "white-clover": {
+  "botanical": "Trifolium repens",
+  "description": "白三叶档案，收录绿肥牧草资料。"
+ },
+ "milk-vetch": {
+  "botanical": "Astragalus sinicus",
+  "description": "紫云英档案，收录绿肥种植资料。"
+ },
+ "sweet-sorghum": {
+  "botanical": "Sorghum bicolor",
+  "description": "甜高粱档案，收录牧草种植资料。"
+ },
+ "napier-grass": {
+  "botanical": "Pennisetum purpureum",
+  "description": "象草档案，收录牧草种植资料。"
+ },
+ "forage-oat": {
+  "botanical": "Avena sativa",
+  "description": "饲用燕麦档案，收录牧草种植资料。"
+ },
+ "pansy": {
+  "botanical": "Viola × wittrockiana",
+  "description": "三色堇档案，收录草本花卉种植资料。"
+ },
+ "viola": {
+  "botanical": "Viola",
+  "description": "堇菜档案，收录草本花卉种植资料。"
+ },
+ "snapdragon": {
+  "botanical": "Antirrhinum majus",
+  "description": "金鱼草档案，收录草本花卉种植资料。"
+ },
+ "zinnia": {
+  "botanical": "Zinnia elegans",
+  "description": "百日菊档案，收录草本花卉种植资料。"
+ },
+ "cosmos": {
+  "botanical": "Cosmos bipinnatus",
+  "description": "波斯菊档案，收录草本花卉种植资料。"
+ },
+ "coreopsis": {
+  "botanical": "Coreopsis",
+  "description": "金鸡菊档案，收录草本花卉种植资料。"
+ },
+ "calendula": {
+  "botanical": "Calendula officinalis",
+  "description": "金盏菊档案，收录草本花卉种植资料。"
+ },
+ "nasturtium": {
+  "botanical": "Tropaeolum majus",
+  "description": "旱金莲档案，收录草本花卉种植资料。"
+ },
+ "balsam": {
+  "botanical": "Impatiens balsamina",
+  "description": "凤仙花档案，收录草本花卉种植资料。"
+ },
+ "impatiens": {
+  "botanical": "Impatiens walleriana",
+  "description": "非洲凤仙档案，收录草本花卉种植资料。"
+ },
+ "begonia": {
+  "botanical": "Begonia",
+  "description": "秋海棠档案，收录草本花卉种植资料。"
+ },
+ "pelargonium": {
+  "botanical": "Pelargonium × hortorum",
+  "description": "天竺葵档案，收录草本花卉种植资料。"
+ },
+ "vinca": {
+  "botanical": "Catharanthus roseus",
+  "description": "长春花档案，收录草本花卉种植资料。"
+ },
+ "salvia": {
+  "botanical": "Salvia splendens",
+  "description": "一串红档案，收录草本花卉种植资料。"
+ },
+ "torenia": {
+  "botanical": "Torenia fournieri",
+  "description": "夏堇档案，收录草本花卉种植资料。"
+ },
+ "lobelia": {
+  "botanical": "Lobelia erinus",
+  "description": "六倍利档案，收录草本花卉种植资料。"
+ },
+ "verbena": {
+  "botanical": "Verbena",
+  "description": "马鞭草档案，收录草本花卉种植资料。"
+ },
+ "gazania": {
+  "botanical": "Gazania rigens",
+  "description": "勋章菊档案，收录草本花卉种植资料。"
+ },
+ "dianthus": {
+  "botanical": "Dianthus chinensis",
+  "description": "石竹档案，收录草本花卉种植资料。"
+ },
+ "carnation": {
+  "botanical": "Dianthus caryophyllus",
+  "description": "康乃馨档案，收录草本花卉种植资料。"
+ },
+ "chrysanthemum": {
+  "botanical": "Chrysanthemum × morifolium",
+  "description": "菊花档案，收录草本花卉种植资料。"
+ },
+ "osteospermum": {
+  "botanical": "Osteospermum",
+  "description": "非洲菊档案，收录草本花卉种植资料。"
+ },
+ "sunflower": {
+  "botanical": "Helianthus annuus",
+  "description": "向日葵档案，收录观花植物种植资料。"
+ },
+ "strawflower": {
+  "botanical": "Xerochrysum bracteatum",
+  "description": "麦秆菊档案，收录草本花卉种植资料。"
+ },
+ "gomphrena": {
+  "botanical": "Gomphrena globosa",
+  "description": "千日红档案，收录草本花卉种植资料。"
+ },
+ "celosia": {
+  "botanical": "Celosia argentea",
+  "description": "鸡冠花档案，收录草本花卉种植资料。"
+ },
+ "portulaca": {
+  "botanical": "Portulaca grandiflora",
+  "description": "大花马齿苋档案，收录草本花卉种植资料。"
+ },
+ "gaillardia": {
+  "botanical": "Gaillardia pulchella",
+  "description": "天人菊档案，收录草本花卉种植资料。"
+ },
+ "lisianthus": {
+  "botanical": "Eustoma russellianum",
+  "description": "洋桔梗档案，收录草本花卉种植资料。"
+ },
+ "chinese-aster": {
+  "botanical": "Callistephus chinensis",
+  "description": "翠菊档案，收录草本花卉种植资料。"
+ },
+ "delphinium": {
+  "botanical": "Delphinium",
+  "description": "飞燕草档案，收录草本花卉种植资料。"
+ },
+ "lupin": {
+  "botanical": "Lupinus",
+  "description": "羽扇豆档案，收录草本花卉种植资料。"
+ },
+ "chinese-peony": {
+  "botanical": "Paeonia lactiflora",
+  "description": "芍药档案，收录宿根花卉种植资料。"
+ },
+ "tulip": {
+  "botanical": "Tulipa",
+  "description": "郁金香档案，收录球根花卉种植资料。"
+ },
+ "hyacinth": {
+  "botanical": "Hyacinthus orientalis",
+  "description": "风信子档案，收录球根花卉种植资料。"
+ },
+ "narcissus": {
+  "botanical": "Narcissus",
+  "description": "水仙档案，收录球根花卉种植资料。"
+ },
+ "daffodil": {
+  "botanical": "Narcissus pseudonarcissus",
+  "description": "洋水仙档案，收录球根花卉种植资料。"
+ },
+ "lily": {
+  "botanical": "Lilium",
+  "description": "百合档案，收录球根花卉种植资料。"
+ },
+ "dutch-iris": {
+  "botanical": "Iris × hollandica",
+  "description": "荷兰鸢尾档案，收录球根花卉种植资料。"
+ },
+ "freesia": {
+  "botanical": "Freesia",
+  "description": "香雪兰档案，收录球根花卉种植资料。"
+ },
+ "dahlia": {
+  "botanical": "Dahlia pinnata",
+  "description": "大丽花档案，收录球根花卉种植资料。"
+ },
+ "amaryllis": {
+  "botanical": "Hippeastrum",
+  "description": "朱顶红档案，收录球根花卉种植资料。"
+ },
+ "crocus": {
+  "botanical": "Crocus sativus",
+  "description": "番红花档案，收录球根花卉种植资料。"
+ },
+ "gladiolus": {
+  "botanical": "Gladiolus",
+  "description": "剑兰档案，收录球根花卉种植资料。"
+ },
+ "ranunculus": {
+  "botanical": "Ranunculus asiaticus",
+  "description": "花毛茛档案，收录球根花卉种植资料。"
+ },
+ "cyclamen": {
+  "botanical": "Cyclamen persicum",
+  "description": "仙客来档案，收录球根花卉种植资料。"
+ },
+ "anemone": {
+  "botanical": "Anemone coronaria",
+  "description": "银莲花档案，收录球根花卉种植资料。"
+ },
+ "rain-lily": {
+  "botanical": "Zephyranthes",
+  "description": "风雨兰档案，收录球根花卉种植资料。"
+ },
+ "oxalis": {
+  "botanical": "Oxalis triangularis",
+  "description": "酢浆草档案，收录球根花卉种植资料。"
+ },
+ "agapanthus": {
+  "botanical": "Agapanthus africanus",
+  "description": "百子莲档案，收录球根花卉种植资料。"
+ },
+ "rose": {
+  "botanical": "Rosa",
+  "description": "月季档案，收录木本花卉种植资料。"
+ },
+ "hydrangea": {
+  "botanical": "Hydrangea macrophylla",
+  "description": "绣球档案，收录木本花卉种植资料。"
+ },
+ "camellia": {
+  "botanical": "Camellia japonica",
+  "description": "山茶档案，收录木本花卉种植资料。"
+ },
+ "azalea": {
+  "botanical": "Rhododendron",
+  "description": "杜鹃档案，收录木本花卉种植资料。"
+ },
+ "gardenia": {
+  "botanical": "Gardenia jasminoides",
+  "description": "栀子花档案，收录木本花卉种植资料。"
+ },
+ "jasmine": {
+  "botanical": "Jasminum",
+  "description": "茉莉档案，收录木本花卉种植资料。"
+ },
+ "sweet-osmanthus": {
+  "botanical": "Osmanthus fragrans",
+  "description": "桂花档案，收录木本花卉种植资料。"
+ },
+ "hibiscus": {
+  "botanical": "Hibiscus rosa-sinensis",
+  "description": "朱槿档案，收录木本花卉种植资料。"
+ },
+ "bougainvillea": {
+  "botanical": "Bougainvillea glabra",
+  "description": "三角梅档案，收录木本花卉种植资料。"
+ },
+ "chinese-hibiscus": {
+  "botanical": "Hibiscus syriacus",
+  "description": "木槿档案，收录木本花卉种植资料。"
+ },
+ "oleander": {
+  "botanical": "Nerium oleander",
+  "description": "夹竹桃档案，收录木本花卉种植资料。"
+ },
+ "loropetalum": {
+  "botanical": "Loropetalum chinense",
+  "description": "檵木档案，收录木本花卉种植资料。"
+ },
+ "ixora": {
+  "botanical": "Ixora coccinea",
+  "description": "龙船花档案，收录木本花卉种植资料。"
+ },
+ "peony": {
+  "botanical": "Paeonia suffruticosa",
+  "description": "牡丹档案，收录木本花卉种植资料。"
+ },
+ "wintersweet": {
+  "botanical": "Chimonanthus praecox",
+  "description": "蜡梅档案，收录木本花卉种植资料。"
+ },
+ "plum-blossom": {
+  "botanical": "Prunus mume",
+  "description": "梅花档案，收录木本花卉种植资料。"
+ },
+ "cherry-blossom": {
+  "botanical": "Prunus serrulata",
+  "description": "樱花档案，收录木本花卉种植资料。"
+ },
+ "magnolia": {
+  "botanical": "Magnolia denudata",
+  "description": "玉兰档案，收录木本花卉种植资料。"
+ },
+ "sunflower-tree": {
+  "botanical": "Hibiscus mutabilis",
+  "description": "木芙蓉档案，收录木本花卉种植资料。"
+ },
+ "lilac": {
+  "botanical": "Syringa",
+  "description": "丁香档案，收录木本花卉种植资料。"
+ },
+ "forsythia": {
+  "botanical": "Forsythia suspensa",
+  "description": "连翘档案，收录木本花卉种植资料。"
+ },
+ "lagerstroemia": {
+  "botanical": "Lagerstroemia indica",
+  "description": "紫薇档案，收录木本花卉种植资料。"
+ },
+ "clematis": {
+  "botanical": "Clematis",
+  "description": "铁线莲档案，收录藤本花卉种植资料。"
+ },
+ "morning-glory": {
+  "botanical": "Ipomoea nil",
+  "description": "牵牛花档案，收录藤本花卉种植资料。"
+ },
+ "mandevilla": {
+  "botanical": "Mandevilla sanderi",
+  "description": "飘香藤档案，收录藤本花卉种植资料。"
+ },
+ "black-eyed-susan-vine": {
+  "botanical": "Thunbergia alata",
+  "description": "黑眼苏珊档案，收录藤本花卉种植资料。"
+ },
+ "wisteria": {
+  "botanical": "Wisteria sinensis",
+  "description": "紫藤档案，收录藤本花卉种植资料。"
+ },
+ "trumpet-vine": {
+  "botanical": "Campsis radicans",
+  "description": "凌霄档案，收录藤本花卉种植资料。"
+ },
+ "honeysuckle": {
+  "botanical": "Lonicera japonica",
+  "description": "金银花档案，收录藤本花卉种植资料。"
+ },
+ "phalaenopsis": {
+  "botanical": "Phalaenopsis",
+  "description": "蝴蝶兰档案，收录兰科花卉种植资料。"
+ },
+ "cymbidium": {
+  "botanical": "Cymbidium",
+  "description": "大花蕙兰档案，收录兰科花卉种植资料。"
+ },
+ "oncidium": {
+  "botanical": "Oncidium",
+  "description": "文心兰档案，收录兰科花卉种植资料。"
+ },
+ "dendrobium": {
+  "botanical": "Dendrobium",
+  "description": "观赏石斛档案，收录兰科花卉种植资料。"
+ },
+ "orchid-cattleya": {
+  "botanical": "Cattleya",
+  "description": "卡特兰档案，收录兰科花卉种植资料。"
+ },
+ "paphiopedilum": {
+  "botanical": "Paphiopedilum",
+  "description": "兜兰档案，收录兰科花卉种植资料。"
+ },
+ "pothos": {
+  "botanical": "Epipremnum aureum",
+  "description": "绿萝档案，收录观叶植物种植资料。"
+ },
+ "monstera": {
+  "botanical": "Monstera deliciosa",
+  "description": "龟背竹档案，收录观叶植物种植资料。"
+ },
+ "spider-plant": {
+  "botanical": "Chlorophytum comosum",
+  "description": "吊兰档案，收录观叶植物种植资料。"
+ },
+ "snake-plant": {
+  "botanical": "Dracaena trifasciata",
+  "description": "虎尾兰档案，收录观叶植物种植资料。"
+ },
+ "rubber-plant": {
+  "botanical": "Ficus elastica",
+  "description": "橡皮树档案，收录观叶植物种植资料。"
+ },
+ "zz-plant": {
+  "botanical": "Zamioculcas zamiifolia",
+  "description": "金钱树档案，收录观叶植物种植资料。"
+ },
+ "peace-lily": {
+  "botanical": "Spathiphyllum",
+  "description": "白掌档案，收录观叶植物种植资料。"
+ },
+ "calathea": {
+  "botanical": "Goeppertia",
+  "description": "竹芋档案，收录观叶植物种植资料。"
+ },
+ "coleus": {
+  "botanical": "Coleus scutellarioides",
+  "description": "彩叶草档案，收录观叶植物种植资料。"
+ },
+ "fittonia": {
+  "botanical": "Fittonia albivenis",
+  "description": "网纹草档案，收录观叶植物种植资料。"
+ },
+ "boston-fern": {
+  "botanical": "Nephrolepis exaltata",
+  "description": "波士顿蕨档案，收录观叶植物种植资料。"
+ },
+ "maidenhair": {
+  "botanical": "Adiantum",
+  "description": "铁线蕨档案，收录观叶植物种植资料。"
+ },
+ "aloe": {
+  "botanical": "Aloe vera",
+  "description": "芦荟档案，收录多肉植物种植资料。"
+ },
+ "echeveria": {
+  "botanical": "Echeveria",
+  "description": "石莲花档案，收录多肉植物种植资料。"
+ },
+ "jade-plant": {
+  "botanical": "Crassula ovata",
+  "description": "玉树档案，收录多肉植物种植资料。"
+ },
+ "haworthia": {
+  "botanical": "Haworthia",
+  "description": "十二卷档案，收录多肉植物种植资料。"
+ },
+ "lithops": {
+  "botanical": "Lithops",
+  "description": "生石花档案，收录多肉植物种植资料。"
+ },
+ "holiday-cactus": {
+  "botanical": "Schlumbergera",
+  "description": "蟹爪兰档案，收录多肉植物种植资料。"
+ },
+ "kalanchoe": {
+  "botanical": "Kalanchoe blossfeldiana",
+  "description": "长寿花档案，收录多肉植物种植资料。"
+ },
+ "cactus": {
+  "botanical": "Cactaceae",
+  "description": "仙人掌档案，收录多肉植物种植资料。"
+ },
+ "ornamental-lotus": {
+  "botanical": "Nelumbo nucifera",
+  "description": "观赏荷档案，收录水生植物种植资料。"
+ },
+ "water-lily": {
+  "botanical": "Nymphaea",
+  "description": "睡莲档案，收录水生植物种植资料。"
+ },
+ "pickerelweed": {
+  "botanical": "Pontederia cordata",
+  "description": "梭鱼草档案，收录水生植物种植资料。"
+ }
+}

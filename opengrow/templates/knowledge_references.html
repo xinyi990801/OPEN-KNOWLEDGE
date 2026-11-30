@@ -1,0 +1,14 @@
+{% extends 'base.html' %}{% block title %}原文与证据 · 知识库 · 知耕{% endblock %}
+{% block content %}
+<div class="wrap page ref-page fj-references">
+  <p class="crumb"><a href="{% url 'knowledge' %}">知识库</a> / 原文与证据</p>
+  <header class="fj-chapter fj-evidence-head"><h1>原文与证据</h1>
+  <p class="lead">页面上的结论来自哪里、还缺什么，都放在这一页。先看协议原文，再查资料出处，最后回到完整新手知识。</p></header>
+  <div class="ref-grid">
+    <section class="ref-card"><span>01</span><h2>种植协议</h2><p>按地区、作物查科证法协议：版本、证据字段、原文依据和审核状态。不是每棵作物都有协议；没有时页面会显示来源线索。</p><div class="ref-actions"><a class="button" href="{% url 'catalog' %}">打开种植协议库</a></div></section>
+    <section class="ref-card"><span>02</span><h2>资料来源</h2><p>标准、技术指导、科研论文和农人实践的总索引；标出公开可读、授权受限或只做索引的来源，避免把线索当结论。</p><div class="ref-actions"><a class="button" href="{% url 'sources' %}">打开资料来源</a></div></section>
+    <section class="ref-card"><span>03</span><h2>完整新手知识</h2><p>从选盆、配土、浇水、堆肥、播种到病虫害和采收的完整流程；第一次种，先按顺序看一遍，再回到具体作物。</p><div class="ref-actions"><a class="button" href="{% url 'learn' %}">打开完整新手知识</a></div></section>
+  </div>
+  <p class="meta">说明：协议与来源可能有授权限制；页面摘要不能替代原文，也不能替代当地农技人员的判断。</p>
+</div>
+{% endblock %}

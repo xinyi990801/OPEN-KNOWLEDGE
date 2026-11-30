@@ -1,0 +1,23 @@
+{% extends 'base.html' %}{% block title %}堆肥批次 #{{ batch.pk }} · 知耕{% endblock %}{% block content %}
+<div class="wrap page"><p class="crumb"><a href="{% url 'compost_list' %}">堆肥批次</a> / #{{ batch.pk }}</p>
+<div class="heading"><div><h1>{{ batch.get_method_display }} · {{ batch.started_on }}</h1><p class="lead">{{ batch.get_status_display }}{% if batch.site %} · {{ batch.site.name }}{% endif %}</p></div><div class="actions"><a class="outline" href="{% url 'compost_edit' batch.pk %}">编辑批次</a></div></div>
+<div class="detail-grid"><div>
+<section class="panel"><h2>批次数据</h2><dl>
+<dt>原料</dt><dd>{{ batch.materials|default:"未记录" }}</dd>
+<dt>湿料 / 干料 / 加水</dt><dd>{{ batch.green_kg|default:"—" }} kg / {{ batch.brown_kg|default:"—" }} kg / {{ batch.water_liters|default:"—" }} L</dd>
+<dt>翻堆</dt><dd>{{ batch.turned_count }} 次{% if batch.last_turned_on %}，最近 {{ batch.last_turned_on }}{% endif %}</dd>
+<dt>最高堆温</dt><dd>{{ batch.max_temp_c|default:"—" }} ℃</dd>
+<dt>熟化判断</dt><dd>{{ batch.maturity_note|default:"未记录" }}</dd>
+<dt>成品重量</dt><dd>{{ batch.finished_weight_kg|default:"—" }} kg</dd>
+<dt>投入合计 / 已施用</dt><dd>{{ input_kg }} kg / {{ applied_kg }} kg</dd>
+</dl>{% if batch.notes %}<p>{{ batch.notes|linebreaksbr }}</p>{% endif %}</section>
+<section class="panel"><h2>用到哪里</h2>
+<div class="table-scroll"><table><thead><tr><th>日期</th><th>地块/周期</th><th>用量</th><th>面积</th><th>农事记录</th></tr></thead><tbody>
+{% for row in applications %}<tr><td>{{ row.applied_on }}</td><td>{{ row.site.name|default:"—" }}{% if row.cycle %} · {{ row.cycle.version.protocol.crop.name }}{% endif %}</td><td>{{ row.amount_kg }} kg</td><td>{{ row.area_m2|default:"—" }} ㎡</td><td>{% if row.operation %}已写入{% else %}—{% endif %}</td></tr>
+{% empty %}<tr><td colspan="5">还没有登记使用。</td></tr>{% endfor %}
+</tbody></table></div></section>
+<section class="panel"><h2>登记一次使用</h2>
+<form method="post" class="editor">{% csrf_token %}{{ form.non_field_errors }}
+{% for field in form %}<div class="field">{{ field.label_tag }}{{ field }}{% if field.help_text %}<small>{{ field.help_text }}</small>{% endif %}{{ field.errors }}</div>{% endfor %}
+<button>保存使用记录</button></form></section>
+</div><aside><section class="panel"><h2>和种植周期怎么打通</h2><p>选择种植周期后，系统会在该周期下生成一条「堆肥或土壤管理」农事记录，用量和日期一并写入。</p><p>只记回用量，不估算碳减排；要算净减排时另记基线、边界和测量依据。</p><a class="outline" href="{% url 'guide_detail' 'my-compost-methods' %}">打开堆肥方法手册</a></section></aside></div></div>{% endblock %}

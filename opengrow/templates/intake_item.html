@@ -1,0 +1,5 @@
+{% extends 'base.html' %}{% block content %}<div class="wrap page"><p class="crumb"><a href="{% url 'intake' %}">资料工作台</a> / 解析详情</p><h1>{{ item.name }}</h1><p class="lead">{{ item.source }} · {{ item.phase }} · 尝试 {{ item.attempts }} 次</p>
+{% if item.error %}<p class="message">{{ item.error }}</p>{% endif %}
+<div class="actions">{% if item.phase != 'parsed' %}<form method="post">{% csrf_token %}<button>{% if item.attempts %}重试解析{% else %}开始解析{% endif %}</button></form>{% endif %}<a class="outline" href="{% url 'structured' %}?intake={{ item.pk }}">打开结构化录入</a><a class="outline" href="{{ item.source.url }}" target="_blank" rel="noopener">打开原文</a></div>
+{% if item.parsed %}<section class="panel"><h2>解析文本</h2>{% for part in item.parsed %}<p><strong>{{ part.locator }}</strong><br>{{ part.text|linebreaksbr }}</p>{% endfor %}</section>{% endif %}
+{% if item.history %}<section class="panel"><h2>解析日志</h2>{% for entry in item.history %}<p>{{ entry.time }} · {{ entry.phase }}{% if entry.error %} · {{ entry.error }}{% endif %}</p>{% endfor %}</section>{% endif %}</div>{% endblock %}

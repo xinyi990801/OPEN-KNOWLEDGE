@@ -1,0 +1,14 @@
+{% extends 'base.html' %}{% block title %}开始一茬 · 确认 · 知耕{% endblock %}{% block content %}
+<div class="wrap page narrow"><p class="crumb"><a href="{% url 'growing_site' site.pk %}">{{ site.name }}</a> / 开始一茬</p>
+<h1>确认开始这一茬</h1>
+<p class="lead">第 3 步 / 共 3 步：核对以下内容，确认后生成种植周期。</p>
+<ol class="stepper"><li class="done">1 选方案</li><li class="done">2 土壤前置处理</li><li class="active">3 确认开始</li></ol>
+<section class="panel"><dl>
+<dt>种植方案</dt><dd><a href="{% url 'version' summary.version.protocol_id summary.version.number %}">{{ summary.version.document.protocol_title }} · v{{ summary.version.number }}</a></dd>
+<dt>开始日期</dt><dd>{{ summary.started_on|date:"Y-m-d" }}</dd>
+<dt>土壤前置处理</dt><dd>{% for label in summary.pretreatment %}{{ label }}{% if not forloop.last %}、{% endif %}{% empty %}未填写{% endfor %}{% if summary.pretreatment_on %}（{{ summary.pretreatment_on|date:"Y-m-d" }}）{% endif %}</dd>
+{% if summary.notes %}<dt>处理说明</dt><dd>{{ summary.notes|linebreaksbr }}</dd>{% endif %}
+{% if summary.batch %}<dt>使用堆肥</dt><dd>{{ summary.batch.get_method_display }} · 批次 #{{ summary.batch.pk }} · {{ summary.amount }} kg{% if summary.area %} · {{ summary.area }} ㎡{% endif %}</dd>{% endif %}
+</dl></section>
+<form method="post">{% csrf_token %}<div class="actions"><button>确认开始</button><a class="outline" href="{% url 'growing_cycle_soil' site.pk %}">上一步</a><a class="outline" href="{% url 'growing_site' site.pk %}">取消</a></div></form>
+</div>{% endblock %}

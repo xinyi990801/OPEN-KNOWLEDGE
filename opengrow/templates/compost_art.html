@@ -1,0 +1,48 @@
+{% if method.key == "box" %}
+<svg viewBox="0 0 360 220" role="img" aria-label="家庭通气堆肥箱示意图">
+  <rect width="360" height="220" fill="#F1F4E9"/>
+  <path d="M92 92h176v86H92Z" fill="#DDE7D0" stroke="#7C9470" stroke-width="2.5"/>
+  <path d="M80 78h200v20H80Z" fill="#B7CBA3" stroke="#6C7F5B" stroke-width="2.5"/>
+  <path d="M108 78v-8h144v8" fill="none" stroke="#6C7F5B" stroke-width="3" stroke-linecap="round"/>
+  <path d="M92 120h176M92 138h176" stroke="#8FA27C" stroke-width="13" opacity=".55"/>
+  <g fill="#6C7F5B"><circle cx="112" cy="92" r="4"/><circle cx="132" cy="92" r="4"/><circle cx="228" cy="92" r="4"/><circle cx="248" cy="92" r="4"/></g>
+  <path d="M88 196h180" stroke="#6C7F5B" stroke-width="3" stroke-linecap="round"/>
+  <text x="92" y="68" fill="#4D5D50" font-size="14">有盖 · 通气 · 避雨</text>
+  <text x="92" y="208" fill="#7D8977" font-size="13">干料 / 湿料分层，约 3:1</text>
+</svg>
+{% elif method.key == "berkeley" %}
+<svg viewBox="0 0 360 220" role="img" aria-label="伯克利热堆肥示意图">
+  <rect width="360" height="220" fill="#F1F4E9"/>
+  <path d="M72 190c8-64 62-104 112-104s104 40 112 104Z" fill="#C6D8B2" stroke="#6C7F5B" stroke-width="2.5"/>
+  <path d="M114 190c4-33 30-54 53-54 22 0 46 21 50 54Z" fill="#AEC49A" opacity=".85"/>
+  <path d="M182 70V42" stroke="#6C7F5B" stroke-width="3"/>
+  <circle cx="182" cy="34" r="10" fill="#F1E4BE" stroke="#BF9B61" stroke-width="2"/>
+  <path d="M182 34v8" stroke="#BF9B61" stroke-width="2" stroke-linecap="round"/>
+  <g stroke="#A9BBA0" stroke-width="3" fill="none" stroke-linecap="round"><path d="M150 84c-8-12-8-20 0-30"/><path d="M182 80c-8-12-8-22 0-32"/><path d="M214 84c8-12 8-20 0-30"/></g>
+  <path d="M72 190h224" stroke="#4D5D50" stroke-width="3" stroke-linecap="round"/>
+  <text x="70" y="74" fill="#4D5D50" font-size="14">约 1m³ · 中心 55–65℃</text>
+  <text x="218" y="150" fill="#4D5D50" font-size="13">第 4 天首次翻堆</text>
+</svg>
+{% elif method.key == "worm" %}
+<svg viewBox="0 0 360 220" role="img" aria-label="蚯蚓箱示意图">
+  <rect width="360" height="220" fill="#F1F4E9"/>
+  <path d="M104 74h152v118H104Z" fill="#DDE7D0" stroke="#7C9470" stroke-width="2.5"/>
+  <path d="M96 62h168v16H96Z" fill="#B7CBA3" stroke="#6C7F5B" stroke-width="2.5"/>
+  <path d="M104 112h152M104 138h152" stroke="#A9BBA0" stroke-width="8" opacity=".8"/>
+  <g fill="none" stroke="#7C5540" stroke-width="5" stroke-linecap="round"><path d="M128 158c20-14 36 10 56-4s30 8 48-4"/><path d="M132 174c18-10 32 8 50-2s32 8 46-2"/></g>
+  <path d="M236 192v14H124v-14" fill="none" stroke="#6C7F5B" stroke-width="3" stroke-linecap="round"/>
+  <text x="104" y="54" fill="#4D5D50" font-size="14">阴凉 · 湿润垫料 · 少量投喂</text>
+  <text x="104" y="214" fill="#7D8977" font-size="13">分侧投料，从另一侧收蚓粪</text>
+</svg>
+{% else %}
+<svg viewBox="0 0 360 220" role="img" aria-label="波卡西密封桶示意图">
+  <rect width="360" height="220" fill="#F1F4E9"/>
+  <path d="M128 80h104v112H128Z" fill="#DDE7D0" stroke="#7C9470" stroke-width="2.5"/>
+  <path d="M120 66h120v18H120Z" fill="#B7CBA3" stroke="#6C7F5B" stroke-width="2.5"/>
+  <path d="M128 100h104M128 118h104M128 136h104" stroke="#A9BBA0" stroke-width="9" opacity=".75"/>
+  <path d="M128 164h24v6h-24Z" fill="#BF9B61" stroke="#8A7248" stroke-width="2"/>
+  <path d="M140 170v14" stroke="#8A7248" stroke-width="3" stroke-linecap="round"/>
+  <text x="120" y="58" fill="#4D5D50" font-size="14">密封桶 · 分层压实</text>
+  <text x="120" y="210" fill="#7D8977" font-size="13">约 2 周后转入堆肥或土里分解</text>
+</svg>
+{% endif %}

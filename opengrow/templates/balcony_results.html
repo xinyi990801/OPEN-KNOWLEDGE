@@ -1,0 +1,74 @@
+{% if submitted and not form.errors %}
+<section class="section results-section" aria-labelledby="balcony-recommendation-heading">
+  <div class="balcony-result-heading">
+    <h2 id="balcony-recommendation-heading">{{ form.cleaned_data.city }} {{ form.cleaned_data.month }} 月推荐</h2>
+    <p>{{ mode_label }} · {{ cards|length }} 种候选</p>
+    {% if city_climate %}<p class="meta">气候依据：{{ form.cleaned_data.city }} {{ form.cleaned_data.month }} 月均温 {{ city_climate.temp }}℃ · {{ city_climate.source }}{% if heated_city %} · 北方集中供暖，按有暖气封闭阳台估算；开放阳台需按室外温度重新判断{% endif %}</p>{% endif %}
+  </div>
+  <div class="balcony-candidates">
+  {% for card in cards %}
+  <article class="panel balcony-candidate{% if forloop.first and card.in_season %} candidate-first{% endif %}">
+    <span class="balcony-candidate-art" data-crop="{{ card.key }}" aria-hidden="true"></span>
+    <div class="candidate-status">
+      {% if forloop.first and card.in_season %}<span class="pill">优先试种</span>
+      {% elif card.in_season %}<span class="pill">在参考月份内</span>
+      {% elif card.climate_fit %}<span class="pill">温度适宜</span>
+      {% else %}<span class="pill">等合适月份</span>{% endif %}
+      {% if card.source == "checked" %}<span class="candidate-basis">有出处</span>
+      {% else %}<span class="candidate-basis">通用参考</span>{% endif %}
+      {% if card.heated %}<span class="candidate-basis">暖气阳台</span>{% elif card.frost_risk or card.cold_risk %}<span class="candidate-basis">需保温</span>{% elif card.heat_risk %}<span class="candidate-basis">需遮阴</span>{% endif %}
+    </div>
+    <h3>{{ card.name }}</h3>
+    <p class="candidate-goal">{{ card.goal|default:card.reason }}</p>
+    <details class="candidate-detail">
+      <summary>推荐理由与农时</summary>
+      <p>{{ card.recommendation_reason|default:card.reason }}</p>
+      <small>{{ card.climate_note }}{% if card.climate_note %} · {% endif %}参考月份 {{ card.months|join:"、" }} 月。{% if card.source == "checked" %}依据：{% if card.source_url %}<a href="{{ card.source_url }}" target="_blank" rel="noopener">{{ card.source_note }}</a>{% else %}{{ card.source_note }}{% endif %}{% else %}暂无本省专属来源，采用通用窗口。{% endif %}</small>
+    </details>
+    <a class="{% if forloop.first and card.in_season %}button{% else %}outline{% endif %} plan-link" data-plan="{{ card.key }}" href="?{{ query }}&amp;plan={{ card.key }}#balcony-plan">查看种植方案</a>
+  </article>
+  {% empty %}<p class="empty">当前条件下没有匹配的作物。可以看看阳台上其他位置的直射光，再调整条件。</p>{% endfor %}
+  </div>
+  {% if province_summary %}
+  <details class="balcony-evidence">
+    <summary>查看地区农时依据</summary>
+    <p class="window-summary">{{ province_summary.province }}：{{ province_summary.crops }} 种阳台作物 — 有本省出处 {{ province_summary.checked }} 条 · 通用窗口 {{ province_summary.default }} 条。通用窗口不声称适用于本省，使用前按当地天气核对。</p>
+    <p class="meta">遇霜冻、极端高温或连续阴雨时，按当地天气和苗况调整。</p>
+  </details>
+  {% endif %}
+</section>
+{% elif submitted %}
+<p class="empty">请确认城市、月份和日照后再找作物。</p>
+{% else %}
+<p class="empty">选好城市和阳台条件，这里会显示推荐。</p>
+{% endif %}
+{% if plan %}<section class="section" id="balcony-plan"><h2 id="balcony-plan-heading" tabindex="-1">{{ selected.name }} · 这套怎么种</h2>
+{% if not selected.in_season %}<p class="message">所选月份不在当前的试种参考窗口。可先准备种苗或容器，等条件合适再种。</p>{% endif %}
+<section class="panel"><h3>这次要看到的结果</h3><p>{{ plan.balcony_goal|default:plan.harvest }}</p></section>
+<div class="detail-grid"><div>
+{% if home_fertilizer %}<section class="panel home-fertilizer"><p class="home-kicker">优先自制 · 尽量不买化肥</p><h3>肥料方案：用成熟堆肥/自制肥替代</h3>
+<div class="fertilizer-step"><span>底肥</span><p>{{ home_fertilizer.base }}</p></div>
+<div class="fertilizer-step"><span>追肥</span><p>{{ home_fertilizer.top }}</p></div>
+<div class="fertilizer-step"><span>原则</span><p>{{ home_fertilizer.avoid }}</p></div>
+<p class="message">{{ home_fertilizer.warning }}</p>
+<div class="actions"><a class="outline" href="{% url 'compost_match' %}">按家里材料选堆肥方法</a><a class="outline" href="{% url 'learn' %}#carbon">碳料/氮料怎么分</a></div></section>{% endif %}
+<section class="panel"><h3>完整种植步骤</h3><ol class="steps"><li><strong>准备与播栽</strong><p>{{ plan.planting }}</p></li><li><strong>日常养护</strong><p>{% if home_care %}{{ home_care }}{% else %}{{ plan.care }}{% endif %}</p>{% if home_fertilizer %}<details class="meta"><summary>查看来源原文（含原追肥写法）</summary><p>{{ plan.care }}</p></details>{% endif %}</li><li><strong>核对目标</strong><p>{{ plan.harvest }}</p></li></ol></section>
+{% if plan.balcony_start %}
+<section class="panel">
+<h3>今天做什么</h3>
+{% if selected.in_season %}
+<p>如果今天是你的开种日，先核对当前天气、阳台条件和方案的农时依据。</p>
+<p>{{ plan.balcony_start.today }}</p>
+<h3>下次观察什么</h3>
+<p>{{ plan.balcony_start.observe_next }}</p>
+{% else %}
+<p>先准备种子或种苗及合适的容器，记下方案的参考月份，等条件合适再开始。</p>
+<h3>下次观察什么</h3>
+<p>开种前复查天气、阳台日照和参考月份。</p>
+<p>开种后的观察任务：{{ plan.balcony_start.observe_next }}</p>
+{% endif %}
+</section>
+{% endif %}
+<section class="panel"><h3>发生病虫害怎么办</h3><p>先拍整株和症状，隔离异常盆，清理病残体，检查排水和通风。</p><p><strong>生物防治</strong> 先确认病虫对象，再判断天敌等方法能否用于这个阳台。此版未列具体产品。</p><p><strong>化学防治</strong> 确认病虫后核对产品标签是否登记了该作物和防治对象，并遵守采收安全间隔。</p><p>学生和研学活动由老师或带队人负责后续处置。</p></section></div>
+<aside><section class="panel"><h3>方案依据</h3>{% for source in plan.sources %}<p><a href="{{ source.url }}" target="_blank" rel="noopener">{{ source.title }}</a></p>{% endfor %}<p><a href="https://nyncw.sh.gov.cn/bwbdzzl/20181218/0009-107853.html" target="_blank" rel="noopener">阳台盆栽条件参考</a></p>{% if crop %}{% endif %}</section></aside></div>
+</section>{% endif %}

@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}向社区求助 · 知耕{% endblock %}
+{% block content %}
+<div class="wrap page narrow">
+  <h1>向社区求助</h1>
+  <p>发布后，社区会看到作物名「{{ record.version.protocol.crop }}」和你在下方填写的文字。可以写下症状、试过的办法和想请大家帮忙判断的地方。</p>
+  <p>原观察、照片和种植法仍按原权限保存。</p>
+  <form class="panel editor" method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button>确认发布求助</button>
+  </form>
+  <p><a href="{% url 'trial_troubleshooting' record.pk %}">返回排查</a></p>
+</div>
+{% endblock %}

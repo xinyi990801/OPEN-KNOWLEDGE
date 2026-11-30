@@ -1,0 +1,31 @@
+{% extends 'base.html' %}{% block title %}{{ method.title }} · 堆肥怎么做 · 知耕{% endblock %}{% block content %}
+<div class="wrap page narrow compost-guide">
+  <p class="crumb"><a href="{% url 'home' %}">首页</a> / 堆肥 / {{ method.title }}</p>
+  <h1>{{ method.title }}</h1>
+  <p class="lead">{{ method.subtitle }}</p>
+  <div class="compost-art">{% include "compost_art.html" %}</div>
+  <p class="compost-art-note">示意图，尺寸与做法按你的实际场地调整。</p>
+  <div class="compost-facts">
+    <div><span>占用面积</span><strong>{{ method.space }}</strong></div>
+    <div><span>气味</span><strong>{{ method.smell }}</strong></div>
+    <div><span>时间</span><strong>{{ method.time }}</strong></div>
+  </div>
+  <div class="detail-grid">
+    <div>
+      <section class="panel"><h2>利</h2><ul>{% for item in method.pros %}<li>{{ item }}</li>{% endfor %}</ul></section>
+      <section class="panel"><h2>弊与注意</h2><ul>{% for item in method.cons %}<li>{{ item }}</li>{% endfor %}</ul></section>
+      <section class="panel"><h2>原料与配比</h2><p>{{ method.materials }}</p></section>
+      <section class="panel"><h2>设备与成本</h2><p class="cost-total">{{ method.cost }}</p><div class="table-scroll"><table><thead><tr><th>设备 / 材料</th><th>参考价</th></tr></thead><tbody>{% for item, price in method.equipment %}<tr><td>{{ item }}</td><td>{{ price }}</td></tr>{% endfor %}</tbody></table></div><p class="meta">{{ method.cost_note }}</p><p>{{ method.ongoing }}</p><p class="meta">参考价按 2026 年国内电商/花市常见区间整理；购买前按当地实际价格核实。</p></section>
+      <section class="panel"><h2>物料投入与配比</h2>{% if method.inputs %}<div class="table-scroll"><table><thead><tr><th>物料</th><th>比例 / 配比</th><th>参考用量</th><th>备注</th></tr></thead><tbody>{% for item in method.inputs %}<tr><td>{{ item.item }}</td><td>{{ item.ratio }}</td><td>{{ item.example }}</td><td>{{ item.note }}</td></tr>{% endfor %}</tbody></table></div><p class="meta">家庭小规模参考，按实际容器和原料调整；未熟化不能直接用于食用作物。</p>{% else %}<p>这个方法的物料比例见“原料与配比”。</p>{% endif %}</section>
+      <section class="panel"><h2>具体怎么堆</h2><ol class="steps">{% for step in method.steps %}<li>{{ step }}</li>{% endfor %}</ol></section>
+    </div>
+    <aside>
+      <section class="panel"><h2>怎么算熟化</h2><p>{{ method.maturity }}</p></section>
+      <section class="panel"><h2>常见问题</h2><dl>{% for question, answer in method.troubles %}<dt>{{ question }}</dt><dd>{{ answer }}</dd>{% endfor %}</dl></section>
+      <section class="panel"><h2>安全边界</h2><p>{{ method.safety }}</p></section>
+      <section class="panel"><h2>记录建议</h2><p>用「堆肥批次记录」记下批次、原料重量、加水、翻堆、最高温和成品重量；只记实际用量，不估算碳减排。</p><a class="button" href="{% url 'compost_new' %}">去建一批</a></section>
+    </aside>
+  </div>
+  <div class="actions"><a class="outline" href="{% url 'guide_detail' 'my-compost-methods' %}">完整堆肥方法手册</a></div>
+  <p class="meta">内容来自我的堆肥方法手册与测土/种一茬记录；家庭食用作物优先用成熟、来源清楚的植物性堆肥。</p>
+</div>{% endblock %}

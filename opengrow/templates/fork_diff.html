@@ -1,0 +1,14 @@
+{% extends 'base.html' %}{% block content %}<div class="wrap page">
+<p class="crumb"><a href="{% url 'crop' p.crop_id %}">{{ p.crop.name }}</a> / <a href="{% url 'version' p.pk v.number %}">{{ v.document.protocol_title }} v{{ v.number }}</a> / 差异</p>
+<h1>与来源版本的差异</h1>
+<p class="lead">对比的是「<a href="{% url 'version' base_protocol.pk base.number %}">{{ base.document.protocol_title }} v{{ base.number }}</a>」与「本方案 v{{ v.number }}」，只比参数与步骤，不比全文。</p>
+
+{% if count %}
+<p class="meta">共 {{ count }} 个字段不同。</p>
+{% for group, rows in groups.items %}
+<div class="table-scroll panel"><table><thead><tr><th>{{ group }}</th><th>来源版本</th><th>本方案</th><th>变化</th></tr></thead><tbody>
+{% for row in rows %}<tr><th>{{ row.field }}</th><td>{{ row.before|default_if_none:"未记录" }}</td><td>{{ row.after|default_if_none:"已删除" }}</td><td>{{ row.kind }}</td></tr>{% endfor %}
+</tbody></table></div>
+{% endfor %}
+{% else %}<p class="panel">两个版本在参数与步骤上没有差异。</p>{% endif %}
+</div>{% endblock %}

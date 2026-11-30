@@ -1,0 +1,11 @@
+{% extends 'base.html' %}{% block title %}{{ title }} · 知耕{% endblock %}{% block content %}
+<div class="wrap page narrow">
+  <p class="crumb"><a href="{% url 'community_methods' %}">补充法</a> / {{ title }}</p>
+  <h1>{{ title }}</h1>
+  <p class="lead">把你自己的做法完整写下来，不用套协议模板。先写清地区、环境、步骤和失败点，别人才能判断适不适合他。</p>
+  <form method="post" class="panel editor community-method-form">{% csrf_token %}
+    {{ form.as_p }}
+    <div class="actions"><button class="button" type="submit">发布</button><a class="outline" href="{% url 'community_methods' %}">取消</a></div>
+  </form>
+</div>
+{% endblock %}

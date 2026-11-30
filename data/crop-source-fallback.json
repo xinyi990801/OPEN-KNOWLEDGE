@@ -1,0 +1,13 @@
+{
+  "beetroot": [{"title": "RHS: How to grow beetroot", "url": "https://www.rhs.org.uk/vegetables/beetroot/grow-your-own", "scope": "家庭菜园/容器种植；英国经验，本地农时需换算。", "kind": "指南"}],
+  "chestnut": [{"title": "FAO: Chestnut cultivation and processing", "url": "https://openknowledge.fao.org/server/api/core/bitstreams/786265a9-836a-4d69-a1e9-b9c074343f93/content", "scope": "板栗栽培与加工；具体品种和地区需另核。", "kind": "指南"}],
+  "hazelnut": [{"title": "Oregon State Extension: Growing hazelnuts — planting", "url": "https://extension.oregonstate.edu/sites/extd8/files/catalog/auto/EM9914.pdf", "scope": "榛树建园与栽植；北美经验，中国适栽区需另核。", "kind": "指南"}],
+  "tea": [{"title": "Tea eco-guide: planting a new tea crop", "url": "http://www.communityipm.org/docs/Tea_Eco-Guide/16_Contents.PDF", "scope": "新茶园规划、育苗与定植；具体茶区需按当地标准。", "kind": "指南"}],
+  "walnut": [{"title": "核桃种植周年管理要点", "url": "https://12316.nynct.nx.gov.cn/zzjs/14249.jhtml", "scope": "核桃园周年管理；地方资料，按当地品种核实。", "kind": "指南"}],
+  "morning-glory": [{"title": "Plants to Beautify any Arbor（牵牛/凌霄等藤本）", "url": "https://txmg.org/hendersonmg/publicity/plants-to-beautify-any-arbor/", "scope": "藤本选择与修剪的通用参考，非本地试验。", "kind": "指南"}],
+  "trumpet-vine": [{"title": "Plants to Beautify any Arbor（凌霄）", "url": "https://txmg.org/hendersonmg/publicity/plants-to-beautify-any-arbor/", "scope": "凌霄等藤本通用管理，注意强势蔓延。", "kind": "指南"}],
+  "mandevilla": [{"title": "藤本观赏植物通用管理（同类来源）", "url": "https://txmg.org/hendersonmg/publicity/plants-to-beautify-any-arbor/", "scope": "同类藤本线索，非飘香藤专属试验。", "kind": "同类"}],
+  "black-eyed-susan-vine": [{"title": "藤本观赏植物通用管理（同类来源）", "url": "https://txmg.org/hendersonmg/publicity/plants-to-beautify-any-arbor/", "scope": "同类藤本线索，非翼叶山牵牛专属试验。", "kind": "同类"}],
+  "pickerelweed": [{"title": "水生植物容器栽培通用参考（同类来源）", "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/growing-herbs", "scope": "水生/容器环境线索，需按水生植物另核。", "kind": "同类"}],
+  "romanesco": [{"title": "RHS: Growing brassicas", "url": "https://www.rhs.org.uk/vegetables/brassicas/grow-your-own", "scope": "甘蓝类通用栽培参考；宝塔花菜按品种另核。", "kind": "指南"}]
+}

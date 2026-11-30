@@ -1,0 +1,62 @@
+{
+  "wilting": [
+    {
+      "key": "dry-substrate",
+      "title": "盆土偏干",
+      "clue": "表层下也干，花盆明显变轻，近期漏浇或干得比平时快。",
+      "action": "确认盆土偏干后，缓慢浇至盆底出水，倒掉托盘积水。稍后记录叶片有没有恢复挺立。",
+      "source_title": "UC IPM · 水分过多或不足",
+      "source_url": "https://ipm.ucanr.edu/home-and-landscape/water-excess-or-deficiency/"
+    },
+    {
+      "key": "poor-drainage",
+      "title": "积水或排水不良",
+      "clue": "盆土里面仍湿，盆底出水慢或托盘有积水，叶片依然萎蔫。",
+      "action": "先暂停补水，倒掉托盘积水，检查排水孔。记录盆土什么时候开始变干、萎蔫有没有继续加重。",
+      "source_title": "UC IPM · 水分过多或不足",
+      "source_url": "https://ipm.ucanr.edu/home-and-landscape/water-excess-or-deficiency/"
+    },
+    {
+      "key": "sudden-light-heat",
+      "title": "突然暴晒或高温",
+      "clue": "最近移到强日照位置，或萎蔫在最热时段明显，降温后有所缓解。",
+      "action": "先避开中午最强的直射光，检查盆土湿度，并对比中午和傍晚的叶片状态。",
+      "source_title": "UC IPM · 盆栽常见问题",
+      "source_url": "https://ipm.ucanr.edu/home-and-landscape/houseplant-problems/"
+    }
+  ],
+  "leaf-damage": [
+    {
+      "key": "slugs-or-snails",
+      "title": "蛞蝓或蜗牛取食",
+      "clue": "有不规则孔洞，附近有发亮的黏液痕迹，夜间或清晨更容易看到虫体。",
+      "action": "夜间检查盆沿和盆底，确认找到虫体后再移除，清理盆边潮湿的藏身物。",
+      "source_title": "UC IPM · 蜗牛和蛞蝓",
+      "source_url": "https://ipm.ucanr.edu/home-and-landscape/snails-and-slugs/"
+    },
+    {
+      "key": "chewing-insects",
+      "title": "咀嚼性昆虫取食",
+      "clue": "有新的孔洞或叶缘缺口，叶背或卷叶内能看到幼虫或虫粪。",
+      "action": "先拍下虫体和叶片正反面，检查附近植株。确认是能手工移除的幼虫后，再戴手套移除。",
+      "source_title": "UC IPM · 害虫的常见迹象与症状",
+      "source_url": "https://ipm.ucanr.edu/agriculture/floriculture-and-ornamental-nurseries/pest-insects-mites-slugs-and-snails-arthropods-and-the-probable-causes/"
+    },
+    {
+      "key": "sucking-insects",
+      "title": "蚜虫等吸汁害虫",
+      "clue": "嫩梢或叶背聚集着小虫，叶面可能发黏，嫩叶可能卷曲。",
+      "action": "先把受影响盆栽与其他盆分开，拍摄虫体和叶背，检查邻近植株，并在下次观察中比较虫量。",
+      "source_title": "明尼苏达大学推广服务 · 室内植物害虫管理",
+      "source_url": "https://extension.umn.edu/garden-and-home/yard-and-garden/yard-and-garden-insects/insects-on-indoor-plants"
+    },
+    {
+      "key": "expanding-leaf-spots",
+      "title": "扩大的叶斑，原因待查",
+      "clue": "主要是变色斑块，连续几次照片显示斑点扩大或新叶也出现斑点。",
+      "action": "隔开有症状的盆，拍整株及斑点近照，对比变化。浇水时尽量避免把水溅到其他叶片。",
+      "source_title": "UC IPM · 叶斑的多种原因",
+      "source_url": "https://ipm.ucanr.edu/home-and-landscape/some-causes-of-leaf-spots/"
+    }
+  ]
+}

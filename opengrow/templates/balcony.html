@@ -1,0 +1,188 @@
+{% extends 'base.html' %}{% block title %}阳台地图选种 · 知耕{% endblock %}{% block content %}
+<div class="wrap page balcony-page">
+<h1>我的阳台能种什么？</h1>
+<p class="lead">选城市、月份和日照，看看在你的阳台上能种出什么。</p>
+<div class="balcony-grid">
+<form class="panel editor balcony-form" method="get">
+  <h2>我的阳台条件</h2>
+  <div class="balcony-location">
+    <div class="balcony-field">{{ form.city.label_tag }}{{ form.city }}{{ form.city.errors }}</div>
+    <div class="balcony-field">{{ form.month.label_tag }}{{ form.month }}{{ form.month.errors }}</div>
+    <div class="balcony-field">{{ form.sun.label_tag }}{{ form.sun }}{{ form.sun.errors }}</div>
+  </div>
+  <fieldset class="balcony-mode">
+    <legend>{{ form.mode.label }}</legend>{{ form.mode.errors }}
+    <div class="actions">{% for option in form.mode %}<label>{{ option.tag }}<span>{{ option.choice_label }}</span></label>{% endfor %}</div>
+  </fieldset>
+  <details class="balcony-filters"{% if form.cleaned_data.goals or form.cleaned_data.support or form.goals.errors %} open{% endif %}>
+    <summary>更多条件 · 好看、好吃、好玩与支架</summary>
+    {{ form.goals.as_field_group }}
+    <div class="check-field">{{ form.support }} {{ form.support.label_tag }}{{ form.support.errors }}</div>
+  </details>
+  <div class="actions">
+    <button>找适合的作物</button>
+    <a class="balcony-save" href="{% url 'growing_site_new' %}?kind=balcony{% if form.cleaned_data.city %}&amp;city={{ form.cleaned_data.city|urlencode }}{% endif %}">保存阳台地点</a>
+  </div>
+</form>
+<details class="panel map-panel" id="balcony-map" open{% if city_selected and not city_is_zhejiang %} hidden{% endif %}>
+<summary>浙江地图选点（示例）</summary>
+<div class="city-map" aria-label="浙江各市相对位置示意">
+<svg class="map-svg" viewBox="0 0 500 345" role="img" aria-label="浙江省内各市相对位置示意图，非行政区划线">
+<path class="map-shape" d="M96 34 C150 22 210 28 252 40 C292 51 318 76 352 92 C392 110 436 116 448 146 C460 176 434 196 410 218 C384 242 362 274 326 296 C288 319 238 330 196 314 C154 298 128 268 100 244 C68 216 48 184 52 146 C56 106 66 52 96 34 Z"/>
+<path class="map-river" d="M120 60 C175 118 205 150 224 198 C240 240 268 276 320 308"/>
+<path class="map-river thin" d="M70 172 C140 186 214 178 282 196 C336 210 388 204 440 182"/>
+{% for city,x,y in city_points %}<g class="city-node" data-city="{{ city }}" role="button" tabindex="0" aria-label="选择{{ city }}" aria-pressed="false" transform="translate({{ x }},{{ y }})">
+<circle class="node-halo" r="19"/><circle class="node-dot" r="12"/><text class="node-label" text-anchor="middle" dy="4.5">{{ city }}</text>
+</g>{% endfor %}
+</svg>
+</div>
+<p class="map-note">相对位置示意，不是行政边界。</p>
+<p class="map-outside" id="map-outside-note"{% if not city_selected or city_is_zhejiang %} hidden{% endif %}>当前城市不在浙江：地图选点只支持浙江示例，请用上方城市下拉菜单。</p>
+</details>
+</div>
+
+<section class="panel balcony-search">
+  <h2>想种别的？直接搜作物</h2>
+  <p class="lead">比如“北京 11 月想种大白菜”：先按上面的城市/月份条件，再搜作物名。</p>
+  <form method="get" class="balcony-search-form">
+    <input type="hidden" name="city" value="{{ form.city.value|default:'' }}">
+    <input type="hidden" name="month" value="{{ form.month.value|default:'' }}">
+    <input type="hidden" name="sun" value="{{ form.sun.value|default:'' }}">
+    <input type="hidden" name="support" value="{% if form.support.value %}on{% endif %}">
+    <input type="hidden" name="mode" value="{{ form.mode.value|default:'easy' }}">
+    <label for="crop-search">作物名 / 别名</label>
+    <div class="actions"><input id="crop-search" name="q" value="{{ search_query }}" placeholder="如：大白菜、番茄、草莓"><button class="button">搜索并教我种</button></div>
+  </form>
+  {% if search_query %}
+    {% if search_results %}<div class="search-results">{% for item in search_results %}<a class="outline" href="?{{ query }}&amp;q={{ search_query|urlencode }}&amp;wanted={{ item.pk }}">{{ item.name }} · {{ item.category }}</a>{% endfor %}</div>
+    {% else %}<p class="empty">没有找到“{{ search_query }}”。试试标准名或别名。</p>{% endif %}
+  {% endif %}
+  {% if wanted %}
+  <section class="wanted-plan" id="wanted-plan">
+    <p class="home-kicker">怎么种</p>
+    <h2>{{ wanted.name }} · 在{{ city_selected }} {{ form.cleaned_data.month }} 月怎么种</h2>
+    {% if wanted_warning %}<p class="message">{{ wanted_warning }}</p>{% endif %}
+
+    {% if wanted_guide %}
+    <div class="wanted-teach">
+      <h3>种植步骤：{{ wanted.name }}怎么种</h3>
+      <div class="wanted-step"><span>01</span><div><strong>容器</strong><p>{{ wanted_container }}</p></div></div>
+      <div class="wanted-step"><span>02</span><div><strong>土与底肥</strong><p>{{ wanted_guide.soil }}</p></div></div>
+      {% if wanted_options %}<form method="get" class="wanted-options panel"><input type="hidden" name="city" value="{{ city_selected }}"><input type="hidden" name="month" value="{{ form.cleaned_data.month }}"><input type="hidden" name="sun" value="{{ form.cleaned_data.sun }}"><input type="hidden" name="q" value="{{ search_query }}"><input type="hidden" name="wanted" value="{{ wanted.pk }}">
+        <p class="meta">按你的实际情况选，不替你固定成一种。</p>
+        <div class="wanted-option-grid">
+          <label>种在哪<select name="wsetup">{% for key,label in wanted_options.setup.items %}<option value="{{ key }}"{% if key == wanted_options.w_setup %} selected{% endif %}>{{ label }}</option>{% endfor %}</select></label>
+          <label>数量/面积<select name="wscale">{% for key,label in wanted_options.scale.items %}<option value="{{ key }}"{% if key == wanted_options.w_scale %} selected{% endif %}>{{ label }}</option>{% endfor %}</select></label>
+          <label>阶段<select name="wstage">{% for key,label in wanted_options.stage.items %}<option value="{{ key }}"{% if key == wanted_options.w_stage %} selected{% endif %}>{{ label }}</option>{% endfor %}</select></label>
+          <label>第几茬<select name="wseason">{% for key,label in wanted_options.season.items %}<option value="{{ key }}"{% if key == wanted_options.w_season %} selected{% endif %}>{{ label }}</option>{% endfor %}</select></label>
+          <label>堆肥方案<select name="wcompost">{% for key,label in wanted_options.compost %}<option value="{{ key }}"{% if key == wanted_options.w_compost %} selected{% endif %}>{{ label }}</option>{% endfor %}</select></label>
+        </div><button class="outline">按这个条件看方案</button>
+      </form>{% endif %}
+      {% if wanted_compost %}<div class="wanted-step"><span>03</span><div><strong>堆肥怎么安排（按你选的条件）</strong><p>{{ wanted_compost.method_title }}：{{ wanted_compost.amount }}{% if wanted_compost.budget %} · 预算{{ wanted_compost.budget }}{% endif %}</p>{% if wanted_chosen_method %}<p>{{ wanted_chosen_method.subtitle }}</p><p><a class="outline" href="{% url 'compost_method' wanted_chosen_method.key %}">看这个堆肥法的完整步骤</a></p>{% else %}<p><strong>怎么用：</strong>{{ wanted_compost.usage.title }}</p><ol class="wanted-compost-steps">{% for step in wanted_compost.usage.steps %}<li>{{ step }}</li>{% endfor %}</ol>{% endif %}</div></div>{% endif %}
+      <div class="wanted-step"><span>04</span><div><strong>种法</strong>{% for key,label,detail in wanted_guide.methods %}<p>{% if key == wanted_guide.recommend %}<span class="pill">推荐</span> {% endif %}<strong>{{ label }}</strong>：{{ detail }}</p>{% endfor %}</div></div>
+      <div class="wanted-step"><span>05</span><div><strong>之后怎么管</strong><p>{{ wanted_guide.care }}</p></div></div>
+      {% if wanted_plan.harvest %}<div class="wanted-step"><span>06</span><div><strong>采收</strong><p>{{ wanted_plan.harvest }}</p></div></div>{% endif %}
+    </div>
+    {% endif %}
+    {% if wanted_plan %}
+      <div class="table-scroll"><table><thead><tr><th>环节</th><th>做法</th></tr></thead><tbody>
+        <tr><td>准备与播栽</td><td>{{ wanted_plan.planting }}</td></tr>
+        <tr><td>日常管理</td><td>{{ wanted_plan.care }}</td></tr>
+        <tr><td>采收与处理</td><td>{{ wanted_plan.harvest }}</td></tr>
+      </tbody></table></div>
+    {% else %}<p class="empty">这个作物还没有整理好的生产步骤，先看作物页或来源线索。</p>{% endif %}
+    {% if wanted_protocols %}<p><strong>科证法原文：</strong>{% for v in wanted_protocols %}<a href="{% url 'version' v.protocol.pk v.number %}">{{ v.document.protocol_title }}（v{{ v.number }}）</a>{% endfor %}</p>{% endif %}
+    <p class="actions"><a class="button" href="{% url 'crop' wanted.pk %}">打开{{ wanted.name }}作物页</a><a class="outline" href="{% url 'start_plan' %}?crop={{ wanted.pk }}">按这个作物一步一步种</a></p>
+  </section>
+  {% endif %}
+</section>
+
+<div id="balcony-results" aria-live="polite" aria-busy="false">{% include "balcony_results.html" %}</div>
+
+</div>
+<script>
+(function () {
+const form = document.querySelector('.balcony-form');
+const cityField = document.getElementById('id_city');
+const cityNodes = document.querySelectorAll('.city-node[data-city]');
+const map = document.getElementById('balcony-map');
+const mapNote = document.getElementById('map-outside-note');
+const saveLink = document.querySelector('.balcony-save');
+if (window.matchMedia('(max-width: 760px)').matches) map.open = false;
+const resultBox = document.getElementById('balcony-results');
+let seq = 0;
+
+function highlightCity() {
+    const selected = cityField.value;
+    const inZhejiang = Array.from(cityNodes).some(node => node.dataset.city === selected);
+    map.hidden = Boolean(selected) && !inZhejiang;
+    if (mapNote) mapNote.hidden = !(selected && !inZhejiang);
+    const saveUrl = new URL(saveLink.href);
+    if (selected) saveUrl.searchParams.set('city', selected);
+    else saveUrl.searchParams.delete('city');
+    saveLink.href = saveUrl.href;
+    cityNodes.forEach(node => {
+        const active = node.dataset.city === selected;
+        node.classList.toggle('is-active', active);
+        node.setAttribute('aria-pressed', String(active));
+    });
+}
+
+function load(plan) {
+    const current = ++seq;
+    const params = new URLSearchParams(new FormData(form));
+    if (plan) params.set('plan', plan);
+    resultBox.classList.add('is-loading');
+    resultBox.setAttribute('aria-busy', 'true');
+    fetch('?' + params.toString() + '&partial=1', {headers: {'X-Requested-With': 'fetch'}})
+        .then(response => { if (!response.ok) throw new Error(response.status); return response.text(); })
+        .then(html => {
+            if (current !== seq) return;  // 只接受最后一次请求，避免快速点击错乱
+            resultBox.innerHTML = html;
+            resultBox.classList.remove('is-loading');
+            resultBox.setAttribute('aria-busy', 'false');
+            resultBox.classList.remove('refreshed');
+            void resultBox.offsetWidth;   // 触发重排以重放淡入动画
+            resultBox.classList.add('refreshed');
+            highlightCity();
+            if (plan) resultBox.querySelector('#balcony-plan-heading')?.focus();
+        })
+        .catch(error => {
+            console.error('balcony refresh failed', error);
+            if (current !== seq) return;
+            resultBox.classList.remove('is-loading');
+            resultBox.setAttribute('aria-busy', 'false');
+            resultBox.innerHTML = '<p class="message">刷新失败，请点击「找适合的作物」重试。</p>';
+        });
+}
+
+function pickCity(name) {
+    cityField.value = name;
+    highlightCity();
+    load();                    // 点城市立即刷新，不用再点按钮
+    cityField.focus();
+}
+
+cityNodes.forEach(node => {
+    node.addEventListener('click', () => pickCity(node.dataset.city));
+    node.addEventListener('keydown', event => {
+        if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); pickCity(node.dataset.city); }
+    });
+});
+
+// 条件任一变化即时刷新（含下拉、月份、日照、支架、三维标签）
+form.addEventListener('change', () => { highlightCity(); load(); });
+form.addEventListener('submit', event => { event.preventDefault(); load(); });
+
+// 结果区里的"查看种植方案"也走局部刷新
+resultBox.addEventListener('click', event => {
+    const link = event.target.closest('.plan-link');
+    if (!link) return;
+    event.preventDefault();
+    load(link.dataset.plan);
+});
+
+highlightCity();
+})();
+</script>
+{% endblock %}

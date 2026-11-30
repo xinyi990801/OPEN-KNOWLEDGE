@@ -1,0 +1,621 @@
+{
+  "cherry-tomato": [
+    {
+      "title": "樱桃番茄设施栽培技术规范",
+      "url": "https://dbba.sacinfo.org.cn/portal/online/403f2f51aca95ac893b26cc6c2be8c182f1ced498d5772bce3c91755ef770f2a",
+      "scope": "第 5 章冬春早熟，第 6 章秋作，第 8 章采收。浙江省级资料。",
+      "access": "public",
+      "source_id": "zj-db33-2211-cherry-tomato"
+    }
+  ],
+  "bok-choy": [
+    {
+      "title": "如何种好阳台盆栽蔬菜？",
+      "url": "https://nyncw.sh.gov.cn/bwbdzzl/20181218/0009-107853.html",
+      "scope": "阳台容器、选种及基本管理。可作上海阳台参考。",
+      "access": "public",
+      "source_id": "sh-balcony-vegetables-guide"
+    },
+    {
+      "title": "节气探农事｜绿色防控植保技术进社区",
+      "url": "https://nyncj.beijing.gov.cn/nyj/jcsn/jqkxc_zxgjc78/jqsy/326160935/index.html",
+      "scope": "家庭种植场景及植保参考，属于活动技术材料。",
+      "access": "public",
+      "source_id": "bj-home-vegetable-ipm"
+    }
+  ],
+  "spinach": [
+    {
+      "title": "如何种好阳台盆栽蔬菜？",
+      "url": "https://nyncw.sh.gov.cn/bwbdzzl/20181218/0009-107853.html",
+      "scope": "阳台容器、选种及基本管理。可作上海阳台参考。",
+      "access": "public",
+      "source_id": "sh-balcony-vegetables-guide"
+    }
+  ],
+  "tomato": [
+    {
+      "title": "如何种好阳台盆栽蔬菜？",
+      "url": "https://nyncw.sh.gov.cn/bwbdzzl/20181218/0009-107853.html",
+      "scope": "阳台容器、选种及基本管理。可作上海阳台参考。",
+      "access": "public",
+      "source_id": "sh-balcony-vegetables-guide"
+    },
+    {
+      "title": "节气探农事｜绿色防控植保技术进社区",
+      "url": "https://nyncj.beijing.gov.cn/nyj/jcsn/jqkxc_zxgjc78/jqsy/326160935/index.html",
+      "scope": "家庭种植场景及植保参考，属于活动技术材料。",
+      "access": "public",
+      "source_id": "bj-home-vegetable-ipm"
+    }
+  ],
+  "chili-pepper": [
+    {
+      "title": "如何种好阳台盆栽蔬菜？",
+      "url": "https://nyncw.sh.gov.cn/bwbdzzl/20181218/0009-107853.html",
+      "scope": "阳台容器、选种及基本管理。可作上海阳台参考。",
+      "access": "public",
+      "source_id": "sh-balcony-vegetables-guide"
+    },
+    {
+      "title": "节气探农事｜绿色防控植保技术进社区",
+      "url": "https://nyncj.beijing.gov.cn/nyj/jcsn/jqkxc_zxgjc78/jqsy/326160935/index.html",
+      "scope": "家庭种植场景及植保参考，属于活动技术材料。",
+      "access": "public",
+      "source_id": "bj-home-vegetable-ipm"
+    },
+    {
+      "title": "樟树港辣椒地理标志产品保护要求",
+      "url": "https://www.cnipa.gov.cn/attach/0/20250826010509.pdf",
+      "scope": "第 945 项含产地范围和栽培管理。地标条款仅用于说明该产区与产品。",
+      "access": "public",
+      "source_id": "cnipa-zhangshugang-pepper"
+    }
+  ],
+  "cucumber": [
+    {
+      "title": "如何种好阳台盆栽蔬菜？",
+      "url": "https://nyncw.sh.gov.cn/bwbdzzl/20181218/0009-107853.html",
+      "scope": "阳台容器、选种及基本管理。可作上海阳台参考。",
+      "access": "public",
+      "source_id": "sh-balcony-vegetables-guide"
+    },
+    {
+      "title": "节气探农事｜绿色防控植保技术进社区",
+      "url": "https://nyncj.beijing.gov.cn/nyj/jcsn/jqkxc_zxgjc78/jqsy/326160935/index.html",
+      "scope": "家庭种植场景及植保参考，属于活动技术材料。",
+      "access": "public",
+      "source_id": "bj-home-vegetable-ipm"
+    }
+  ],
+  "lettuce": [
+    {
+      "title": "节气探农事｜绿色防控植保技术进社区",
+      "url": "https://nyncj.beijing.gov.cn/nyj/jcsn/jqkxc_zxgjc78/jqsy/326160935/index.html",
+      "scope": "家庭种植场景及植保参考，属于活动技术材料。",
+      "access": "public",
+      "source_id": "bj-home-vegetable-ipm"
+    },
+    {
+      "title": "Raising Vegetables in Mini Gardens",
+      "url": "https://www.uaf.edu/ces/publications/database/food/raising-vegetables.php",
+      "scope": "小容器菜园资料。叶用甜菜和小萝卜等可参考栽培方式；农时不用于中国。",
+      "access": "public",
+      "source_id": "uaf-mini-vegetables"
+    }
+  ],
+  "cilantro": [
+    {
+      "title": "节气探农事｜绿色防控植保技术进社区",
+      "url": "https://nyncj.beijing.gov.cn/nyj/jcsn/jqkxc_zxgjc78/jqsy/326160935/index.html",
+      "scope": "家庭种植场景及植保参考，属于活动技术材料。",
+      "access": "public",
+      "source_id": "bj-home-vegetable-ipm"
+    },
+    {
+      "title": "Growing herbs in home gardens",
+      "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-herbs",
+      "scope": "家庭香草栽培及容器管理。中国本地农时待查。",
+      "access": "public",
+      "source_id": "umn-home-herbs"
+    }
+  ],
+  "strawberry": [
+    {
+      "title": "Growing strawberries in the home garden",
+      "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-strawberries-in-the-home-garden",
+      "scope": "家庭容器和庭院栽培。中国本地农时需单独找来源。",
+      "access": "public",
+      "source_id": "umn-home-strawberry"
+    }
+  ],
+  "basil": [
+    {
+      "title": "Growing herbs in home gardens",
+      "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-herbs",
+      "scope": "家庭香草栽培及容器管理。中国本地农时待查。",
+      "access": "public",
+      "source_id": "umn-home-herbs"
+    }
+  ],
+  "mint": [
+    {
+      "title": "Growing herbs in home gardens",
+      "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-herbs",
+      "scope": "家庭香草栽培及容器管理。中国本地农时待查。",
+      "access": "public",
+      "source_id": "umn-home-herbs"
+    }
+  ],
+  "oregano": [
+    {
+      "title": "Growing herbs in home gardens",
+      "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-herbs",
+      "scope": "家庭香草栽培及容器管理。中国本地农时待查。",
+      "access": "public",
+      "source_id": "umn-home-herbs"
+    }
+  ],
+  "rosemary": [
+    {
+      "title": "Growing herbs in home gardens",
+      "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-herbs",
+      "scope": "家庭香草栽培及容器管理。中国本地农时待查。",
+      "access": "public",
+      "source_id": "umn-home-herbs"
+    }
+  ],
+  "thyme": [
+    {
+      "title": "Growing herbs in home gardens",
+      "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-herbs",
+      "scope": "家庭香草栽培及容器管理。中国本地农时待查。",
+      "access": "public",
+      "source_id": "umn-home-herbs"
+    }
+  ],
+  "sage-herb": [
+    {
+      "title": "Growing herbs in home gardens",
+      "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-herbs",
+      "scope": "家庭香草栽培及容器管理。中国本地农时待查。",
+      "access": "public",
+      "source_id": "umn-home-herbs"
+    }
+  ],
+  "dill": [
+    {
+      "title": "Growing herbs in home gardens",
+      "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-herbs",
+      "scope": "家庭香草栽培及容器管理。中国本地农时待查。",
+      "access": "public",
+      "source_id": "umn-home-herbs"
+    }
+  ],
+  "parsley": [
+    {
+      "title": "Growing herbs in home gardens",
+      "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-herbs",
+      "scope": "家庭香草栽培及容器管理。中国本地农时待查。",
+      "access": "public",
+      "source_id": "umn-home-herbs"
+    }
+  ],
+  "chervil": [
+    {
+      "title": "Growing herbs in home gardens",
+      "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-herbs",
+      "scope": "家庭香草栽培及容器管理。中国本地农时待查。",
+      "access": "public",
+      "source_id": "umn-home-herbs"
+    }
+  ],
+  "petunia": [
+    {
+      "title": "矮牵牛的养殖方法",
+      "url": "https://lyj.hunan.gov.cn/tslm_71206/lykp/syjs/201512/t20151227_2594942.html",
+      "scope": "园艺参考，包含盆播和养护。作育苗和家庭花卉候选。",
+      "access": "public",
+      "source_id": "hn-petunia-guide"
+    },
+    {
+      "title": "草本花卉繁殖技术",
+      "url": "https://lyj.hunan.gov.cn/tslm_71206/lykp/syjs/201512/t20151227_2621576.html",
+      "scope": "繁殖专题。按文中明确列名的草本花卉建立关联。",
+      "access": "public",
+      "source_id": "hn-annual-flower-propagation"
+    },
+    {
+      "title": "北京市园林绿化标准目录（花卉部分）",
+      "url": "https://yllhj.beijing.gov.cn/zwgk/2024nzcwj/2024nqtwj/202406/P020240627341867152756.pdf",
+      "scope": "目录中的历史状态须按现行标准详情复核。",
+      "access": "index",
+      "source_id": "bj-floral-standards-index"
+    },
+    {
+      "title": "Gardening in Containers",
+      "url": "https://extension.uga.edu/content/dam/extension-county-offices/forsyth-county/anr/C%20787_5.PDF",
+      "scope": "容器配置与花卉选种。地区农时需另查。",
+      "access": "public",
+      "source_id": "uga-flowers-containers"
+    }
+  ],
+  "marigold": [
+    {
+      "title": "万寿菊的栽培",
+      "url": "https://lyj.hunan.gov.cn/lyj/tslm_71206/lykp/syjs/201512/t20151227_2621683.html",
+      "scope": "园艺参考，按播种、换盆和养护内容复核。",
+      "access": "public",
+      "source_id": "hn-marigold-guide"
+    },
+    {
+      "title": "草本花卉繁殖技术",
+      "url": "https://lyj.hunan.gov.cn/tslm_71206/lykp/syjs/201512/t20151227_2621576.html",
+      "scope": "繁殖专题。按文中明确列名的草本花卉建立关联。",
+      "access": "public",
+      "source_id": "hn-annual-flower-propagation"
+    },
+    {
+      "title": "Gardening in Containers",
+      "url": "https://extension.uga.edu/content/dam/extension-county-offices/forsyth-county/anr/C%20787_5.PDF",
+      "scope": "容器配置与花卉选种。地区农时需另查。",
+      "access": "public",
+      "source_id": "uga-flowers-containers"
+    }
+  ],
+  "rose": [
+    {
+      "title": "月季花的栽培技术及其管理",
+      "url": "https://lyj.hunan.gov.cn/lyj/tslm_71206/lykp/syjs/201512/t20151227_2606486.html",
+      "scope": "园艺参考，区分微型月季、藤本和大花类。",
+      "access": "public",
+      "source_id": "hn-rose-guide"
+    },
+    {
+      "title": "北京市园林绿化标准目录（花卉部分）",
+      "url": "https://yllhj.beijing.gov.cn/zwgk/2024nzcwj/2024nqtwj/202406/P020240627341867152756.pdf",
+      "scope": "目录中的历史状态须按现行标准详情复核。",
+      "access": "index",
+      "source_id": "bj-floral-standards-index"
+    },
+    {
+      "title": "东营设施蝴蝶兰与微型月季地方标准发布说明",
+      "url": "https://www.forestry.gov.cn/c/www/gghhmmcy/618097.jhtml",
+      "scope": "发布说明。两项规程的正文另行核对。",
+      "access": "public",
+      "source_id": "nfga-dongying-facility-flowers"
+    }
+  ],
+  "salvia": [
+    {
+      "title": "草本花卉繁殖技术",
+      "url": "https://lyj.hunan.gov.cn/tslm_71206/lykp/syjs/201512/t20151227_2621576.html",
+      "scope": "繁殖专题。按文中明确列名的草本花卉建立关联。",
+      "access": "public",
+      "source_id": "hn-annual-flower-propagation"
+    },
+    {
+      "title": "北京市园林绿化标准目录（花卉部分）",
+      "url": "https://yllhj.beijing.gov.cn/zwgk/2024nzcwj/2024nqtwj/202406/P020240627341867152756.pdf",
+      "scope": "目录中的历史状态须按现行标准详情复核。",
+      "access": "index",
+      "source_id": "bj-floral-standards-index"
+    }
+  ],
+  "chrysanthemum": [
+    {
+      "title": "草本花卉繁殖技术",
+      "url": "https://lyj.hunan.gov.cn/tslm_71206/lykp/syjs/201512/t20151227_2621576.html",
+      "scope": "繁殖专题。按文中明确列名的草本花卉建立关联。",
+      "access": "public",
+      "source_id": "hn-annual-flower-propagation"
+    },
+    {
+      "title": "北京市园林绿化标准目录（花卉部分）",
+      "url": "https://yllhj.beijing.gov.cn/zwgk/2024nzcwj/2024nqtwj/202406/P020240627341867152756.pdf",
+      "scope": "目录中的历史状态须按现行标准详情复核。",
+      "access": "index",
+      "source_id": "bj-floral-standards-index"
+    }
+  ],
+  "zinnia": [
+    {
+      "title": "草本花卉繁殖技术",
+      "url": "https://lyj.hunan.gov.cn/tslm_71206/lykp/syjs/201512/t20151227_2621576.html",
+      "scope": "繁殖专题。按文中明确列名的草本花卉建立关联。",
+      "access": "public",
+      "source_id": "hn-annual-flower-propagation"
+    }
+  ],
+  "celosia": [
+    {
+      "title": "草本花卉繁殖技术",
+      "url": "https://lyj.hunan.gov.cn/tslm_71206/lykp/syjs/201512/t20151227_2621576.html",
+      "scope": "繁殖专题。按文中明确列名的草本花卉建立关联。",
+      "access": "public",
+      "source_id": "hn-annual-flower-propagation"
+    }
+  ],
+  "chinese-aster": [
+    {
+      "title": "草本花卉繁殖技术",
+      "url": "https://lyj.hunan.gov.cn/tslm_71206/lykp/syjs/201512/t20151227_2621576.html",
+      "scope": "繁殖专题。按文中明确列名的草本花卉建立关联。",
+      "access": "public",
+      "source_id": "hn-annual-flower-propagation"
+    }
+  ],
+  "coleus": [
+    {
+      "title": "草本花卉繁殖技术",
+      "url": "https://lyj.hunan.gov.cn/tslm_71206/lykp/syjs/201512/t20151227_2621576.html",
+      "scope": "繁殖专题。按文中明确列名的草本花卉建立关联。",
+      "access": "public",
+      "source_id": "hn-annual-flower-propagation"
+    }
+  ],
+  "pansy": [
+    {
+      "title": "北京市园林绿化标准目录（花卉部分）",
+      "url": "https://yllhj.beijing.gov.cn/zwgk/2024nzcwj/2024nqtwj/202406/P020240627341867152756.pdf",
+      "scope": "目录中的历史状态须按现行标准详情复核。",
+      "access": "index",
+      "source_id": "bj-floral-standards-index"
+    }
+  ],
+  "plum-blossom": [
+    {
+      "title": "北京市园林绿化标准目录（花卉部分）",
+      "url": "https://yllhj.beijing.gov.cn/zwgk/2024nzcwj/2024nqtwj/202406/P020240627341867152756.pdf",
+      "scope": "目录中的历史状态须按现行标准详情复核。",
+      "access": "index",
+      "source_id": "bj-floral-standards-index"
+    }
+  ],
+  "chinese-peony": [
+    {
+      "title": "北京市园林绿化标准目录（花卉部分）",
+      "url": "https://yllhj.beijing.gov.cn/zwgk/2024nzcwj/2024nqtwj/202406/P020240627341867152756.pdf",
+      "scope": "目录中的历史状态须按现行标准详情复核。",
+      "access": "index",
+      "source_id": "bj-floral-standards-index"
+    }
+  ],
+  "lily": [
+    {
+      "title": "北京市园林绿化标准目录（花卉部分）",
+      "url": "https://yllhj.beijing.gov.cn/zwgk/2024nzcwj/2024nqtwj/202406/P020240627341867152756.pdf",
+      "scope": "目录中的历史状态须按现行标准详情复核。",
+      "access": "index",
+      "source_id": "bj-floral-standards-index"
+    }
+  ],
+  "phalaenopsis": [
+    {
+      "title": "花卉国家标准发布：蝴蝶兰",
+      "url": "https://www.forestry.gov.cn/c/www/gghhmmcy/645056.jhtml",
+      "scope": "标准发布说明。需核对国标正文，适用于规模化生产。",
+      "access": "index",
+      "source_id": "nfga-phalaenopsis-2025"
+    },
+    {
+      "title": "东营设施蝴蝶兰与微型月季地方标准发布说明",
+      "url": "https://www.forestry.gov.cn/c/www/gghhmmcy/618097.jhtml",
+      "scope": "发布说明。两项规程的正文另行核对。",
+      "access": "public",
+      "source_id": "nfga-dongying-facility-flowers"
+    }
+  ],
+  "wheat": [
+    {
+      "title": "2025年小麦秋冬种技术意见",
+      "url": "https://www.agri.cn/sc/nszd/202509/t20250918_8768573.htm",
+      "scope": "按区分播栽、施肥和越冬管理。保留适用年度。",
+      "access": "public",
+      "source_id": "natesc-wheat-autumn-2025"
+    }
+  ],
+  "maize": [
+    {
+      "title": "玉米大豆水肥一体化单产提升技术方案",
+      "url": "https://www.agri.cn/sc/nszd/202606/t20260611_8843542.htm",
+      "scope": "田间水肥专题。提取时保留作物和产区条件。",
+      "access": "public",
+      "source_id": "natesc-maize-soy-2026"
+    },
+    {
+      "title": "2026年长江流域冬油菜秸秆科学还田指导意见",
+      "url": "https://www.agri.cn/sc/nszd/202604/t20260423_8830715.htm",
+      "scope": "秸秆还田专题，文中也有后茬水稻和玉米的施肥背景。",
+      "access": "public",
+      "source_id": "natesc-winter-rape-2026"
+    }
+  ],
+  "soybean": [
+    {
+      "title": "玉米大豆水肥一体化单产提升技术方案",
+      "url": "https://www.agri.cn/sc/nszd/202606/t20260611_8843542.htm",
+      "scope": "田间水肥专题。提取时保留作物和产区条件。",
+      "access": "public",
+      "source_id": "natesc-maize-soy-2026"
+    }
+  ],
+  "rapeseed": [
+    {
+      "title": "2026年长江流域冬油菜秸秆科学还田指导意见",
+      "url": "https://www.agri.cn/sc/nszd/202604/t20260423_8830715.htm",
+      "scope": "秸秆还田专题，文中也有后茬水稻和玉米的施肥背景。",
+      "access": "public",
+      "source_id": "natesc-winter-rape-2026"
+    }
+  ],
+  "rice": [
+    {
+      "title": "2026年长江流域冬油菜秸秆科学还田指导意见",
+      "url": "https://www.agri.cn/sc/nszd/202604/t20260423_8830715.htm",
+      "scope": "秸秆还田专题，文中也有后茬水稻和玉米的施肥背景。",
+      "access": "public",
+      "source_id": "natesc-winter-rape-2026"
+    },
+    {
+      "title": "地理标志产品质量要求 五常大米",
+      "url": "https://openstd.samr.gov.cn/bzgk/std/std_list?p.p1=0&p.p2=GB%2FT19266&p.p90=circulation_date&p.p91=desc",
+      "scope": "2024 版现行，2008 版废止。产地与质量资料，栽培条件待核对正文。",
+      "access": "index",
+      "source_id": "wuchang-rice-gb-2024"
+    }
+  ],
+  "monstera": [
+    {
+      "title": "Common Houseplant Care",
+      "url": "https://extension.wvu.edu/lawn-gardening-pests/indoor-plants/common-houseplant-care",
+      "scope": "室内观叶养护，按植物/光照/排水对照，仅作家庭容器参考。",
+      "access": "public",
+      "source_id": "wvu-houseplant-care"
+    }
+  ],
+  "pothos": [
+    {
+      "title": "Common Houseplant Care",
+      "url": "https://extension.wvu.edu/lawn-gardening-pests/indoor-plants/common-houseplant-care",
+      "scope": "室内观叶养护，按植物/光照/排水对照，仅作家庭容器参考。",
+      "access": "public",
+      "source_id": "wvu-houseplant-care"
+    }
+  ],
+  "rubber-plant": [
+    {
+      "title": "Common Houseplant Care",
+      "url": "https://extension.wvu.edu/lawn-gardening-pests/indoor-plants/common-houseplant-care",
+      "scope": "室内观叶养护，按植物/光照/排水对照，仅作家庭容器参考。",
+      "access": "public",
+      "source_id": "wvu-houseplant-care"
+    }
+  ],
+  "snake-plant": [
+    {
+      "title": "Common Houseplant Care",
+      "url": "https://extension.wvu.edu/lawn-gardening-pests/indoor-plants/common-houseplant-care",
+      "scope": "室内观叶养护，按植物/光照/排水对照，仅作家庭容器参考。",
+      "access": "public",
+      "source_id": "wvu-houseplant-care"
+    }
+  ],
+  "spider-plant": [
+    {
+      "title": "Common Houseplant Care",
+      "url": "https://extension.wvu.edu/lawn-gardening-pests/indoor-plants/common-houseplant-care",
+      "scope": "室内观叶养护，按植物/光照/排水对照，仅作家庭容器参考。",
+      "access": "public",
+      "source_id": "wvu-houseplant-care"
+    }
+  ],
+  "peace-lily": [
+    {
+      "title": "Common Houseplant Care",
+      "url": "https://extension.wvu.edu/lawn-gardening-pests/indoor-plants/common-houseplant-care",
+      "scope": "室内观叶养护，按植物/光照/排水对照，仅作家庭容器参考。",
+      "access": "public",
+      "source_id": "wvu-houseplant-care"
+    }
+  ],
+  "snapdragon": [
+    {
+      "title": "Gardening in Containers",
+      "url": "https://extension.uga.edu/content/dam/extension-county-offices/forsyth-county/anr/C%20787_5.PDF",
+      "scope": "容器配置与花卉选种。地区农时需另查。",
+      "access": "public",
+      "source_id": "uga-flowers-containers"
+    }
+  ],
+  "calendula": [
+    {
+      "title": "Gardening in Containers",
+      "url": "https://extension.uga.edu/content/dam/extension-county-offices/forsyth-county/anr/C%20787_5.PDF",
+      "scope": "容器配置与花卉选种。地区农时需另查。",
+      "access": "public",
+      "source_id": "uga-flowers-containers"
+    }
+  ],
+  "nasturtium": [
+    {
+      "title": "Gardening in Containers",
+      "url": "https://extension.uga.edu/content/dam/extension-county-offices/forsyth-county/anr/C%20787_5.PDF",
+      "scope": "容器配置与花卉选种。地区农时需另查。",
+      "access": "public",
+      "source_id": "uga-flowers-containers"
+    }
+  ],
+  "impatiens": [
+    {
+      "title": "Gardening in Containers",
+      "url": "https://extension.uga.edu/content/dam/extension-county-offices/forsyth-county/anr/C%20787_5.PDF",
+      "scope": "容器配置与花卉选种。地区农时需另查。",
+      "access": "public",
+      "source_id": "uga-flowers-containers"
+    }
+  ],
+  "vinca": [
+    {
+      "title": "Gardening in Containers",
+      "url": "https://extension.uga.edu/content/dam/extension-county-offices/forsyth-county/anr/C%20787_5.PDF",
+      "scope": "容器配置与花卉选种。地区农时需另查。",
+      "access": "public",
+      "source_id": "uga-flowers-containers"
+    }
+  ],
+  "pelargonium": [
+    {
+      "title": "Gardening in Containers",
+      "url": "https://extension.uga.edu/content/dam/extension-county-offices/forsyth-county/anr/C%20787_5.PDF",
+      "scope": "容器配置与花卉选种。地区农时需另查。",
+      "access": "public",
+      "source_id": "uga-flowers-containers"
+    }
+  ],
+  "swiss-chard": [
+    {
+      "title": "Raising Vegetables in Mini Gardens",
+      "url": "https://www.uaf.edu/ces/publications/database/food/raising-vegetables.php",
+      "scope": "小容器菜园资料。叶用甜菜和小萝卜等可参考栽培方式；农时不用于中国。",
+      "access": "public",
+      "source_id": "uaf-mini-vegetables"
+    }
+  ],
+  "cherry-radish": [
+    {
+      "title": "Raising Vegetables in Mini Gardens",
+      "url": "https://www.uaf.edu/ces/publications/database/food/raising-vegetables.php",
+      "scope": "小容器菜园资料。叶用甜菜和小萝卜等可参考栽培方式；农时不用于中国。",
+      "access": "public",
+      "source_id": "uaf-mini-vegetables"
+    }
+  ],
+  "narcissus": [
+    {
+      "title": "漳州水仙花 种球繁育技术规范",
+      "url": "https://std.samr.gov.cn/db/search/stdDBDetailed?id=91D99E4D77312E24E05397BE0A0A3A10",
+      "scope": "适用于漳州水仙一、二年生种球，全文和家庭应用另行核对。",
+      "access": "index",
+      "source_id": "fj-narcissus-bulbs-db35"
+    }
+  ],
+  "tea": [
+    {
+      "title": "地理标志产品 福鼎白茶",
+      "url": "https://std.samr.gov.cn/db/search/stdDBDetailedCNF?id=91D99E4D5E8A2E24E05397BE0A0A3A10",
+      "scope": "地理标志、保护范围和质量要求。单独补核茶园栽培条款。",
+      "access": "index",
+      "source_id": "fuding-white-tea-db35"
+    }
+  ],
+  "pear": [
+    {
+      "title": "库尔勒香梨清洁种植技术规范",
+      "url": "https://sthjt.xinjiang.gov.cn/xjepd/eportal/fileDir/xjepb/resource/cms/article/1716/undefined/2018092612061741015.pdf",
+      "scope": "公开 PDF，适用范围和标准当前状态待逐条复核。",
+      "access": "public",
+      "source_id": "korla-pear-clean-db65"
+    }
+  ]
+}

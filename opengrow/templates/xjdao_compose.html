@@ -1,0 +1,23 @@
+{% extends 'base.html' %}{% block title %}发布到乡建 DAO · 知耕{% endblock %}
+{% block content %}
+<div class="wrap page narrow">
+  <p class="crumb"><a href="{% url 'community' %}">知识共创</a> / 发布到乡建 DAO</p>
+  <h1>发布到乡建 DAO</h1>
+  <p class="lead">把一条观察、病虫害求助或农事记录发到乡建社区广场；正文最多 300 字，可附一个 HTTPS 文章链接。</p>
+  {% if not configured %}
+  <div class="message">服务端还没有配置 xjdao 凭证。可以先复制文案，打开乡建发布页粘贴发布。配置变量见 <code>.env.example</code>。</div>
+  {% endif %}
+  {% if identity and identity.handle %}<p class="meta">当前身份：{{ identity.handle }}</p>{% endif %}
+  <form method="post" class="panel editor">{% csrf_token %}
+    <label>正文（最多 300 字）<textarea name="text" rows="6" maxlength="300">{{ text }}</textarea></label>
+    <label>文章链接（可选，HTTPS）<input type="url" name="article_url" value="{{ article_url }}" placeholder="https://..."></label>
+    <div class="actions">
+      <button {% if not configured %}disabled{% endif %}>发布到社区广场</button>
+      {% if not identity %}<a class="outline" href="{% url 'xjdao_start' %}?next={{ request.path|urlencode }}">先连接乡建 DAO</a>{% endif %}
+      <a class="outline" href="https://xjdao.net/compose" target="_blank" rel="noopener">打开乡建发布页</a>
+    </div>
+  </form>
+  {% if posts %}<section class="panel"><h2>最近发布</h2>{% for post in posts %}<p>{{ post.created_at|date:"Y-m-d H:i" }} · {{ post.get_status_display }}{% if post.post_url %} · <a href="{{ post.post_url }}" target="_blank" rel="noopener">查看帖子</a>{% endif %}{% if post.error %}<small>{{ post.error|truncatechars:120 }}</small>{% endif %}</p>{% endfor %}</section>{% endif %}
+  <p class="meta">发布需要乡建 DAO 授权（scope: identity profile posts:write）。令牌约 15 分钟有效；过期后重新连接。</p>
+</div>
+{% endblock %}

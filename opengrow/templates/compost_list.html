@@ -1,0 +1,8 @@
+{% extends 'base.html' %}{% block title %}堆肥批次记录 · 知耕{% endblock %}{% block content %}
+<div class="wrap page"><p class="crumb"><a href="{% url 'guide_list' %}">种植指南</a> / 堆肥批次</p>
+<h1>堆肥批次记录</h1><p class="lead">每批只记实际投入与去向；成品用到地块或种植周期后，会生成对应的农事记录。</p>
+<div class="actions"><a class="button" href="{% url 'compost_new' %}">新建堆肥批次</a></div>
+<div class="table-scroll"><table><thead><tr><th>开始</th><th>方法</th><th>状态</th><th>投入原料</th><th>已施用</th><th>成品重量</th><th></th></tr></thead><tbody>
+{% for row in rows %}<tr><td>{{ row.batch.started_on }}</td><td>{{ row.batch.get_method_display }}</td><td>{{ row.batch.get_status_display }}</td><td>{{ row.input_kg }} kg</td><td>{{ row.applied_kg }} kg</td><td>{{ row.batch.finished_weight_kg|default:"—" }} kg</td><td><a href="{% url 'compost_detail' row.batch.pk %}">查看</a></td></tr>
+{% empty %}<tr><td colspan="7">还没有堆肥批次。先新建一批，按实际投料和翻堆记录。</td></tr>{% endfor %}
+</tbody></table></div></div>{% endblock %}

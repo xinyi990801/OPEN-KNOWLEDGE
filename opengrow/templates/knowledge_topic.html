@@ -1,0 +1,15 @@
+{% extends 'base.html' %}{% load static %}{% block title %}{{ topic.title }} · 知识库 · 知耕{% endblock %}
+
+{% block content %}
+<div class="wrap page zg-atlas zg-soil">
+  <p class="zg-crumb"><a href="{% url 'knowledge' %}">知识库</a> / {{ topic.title }}</p>
+  <header class="zg-banner zg-soil-banner"><div class="zg-banner-copy"><p class="zg-kicker">FIELD NOTE / 知识专题</p><h1>{{ topic.title }}</h1><p class="zg-lead">{{ topic.intro }}</p></div><div class="zg-soil-art">{% if topic.title == "土壤与肥力" %}<img src="{% static 'field-atlas/soil.svg' %}" alt="根系和土层概念示意" width="240" height="160"><small>根系与土层 · 概念插画</small>{% elif topic.title == "堆肥与循环" %}<img src="{% static 'field-atlas/compost.svg' %}" alt="" width="240" height="160">{% elif topic.title == "种植技术" %}<img src="{% static 'field-atlas/growing.svg' %}" alt="" width="240" height="160">{% elif topic.title == "病虫与养护" %}<img src="{% static 'field-atlas/pest.svg' %}" alt="" width="240" height="160">{% else %}<img src="{% static 'field-atlas/watercolor/field.webp' %}" alt="" width="320" height="160">{% endif %}</div></header>
+  <div class="zg-article-layout"><aside class="zg-contents"><p class="zg-kicker">本篇手账 / CONTENTS</p><nav aria-label="专题目录">{% for section in topic.sections %}<a href="#topic-note-{{ forloop.counter }}"><span>{{ forloop.counter|stringformat:"02d" }}</span>{{ section.heading }}</a>{% endfor %}{% if topic.sources %}<a href="#topic-sources"><span>↳</span>资料来源</a>{% endif %}</nav>{% if topic.links %}<div class="zg-related"><p class="zg-kicker">继续探索</p>{% for label, href in topic.links %}<a href="{{ href }}">{{ label }} →</a>{% endfor %}</div>{% endif %}</aside>
+  <div class="zg-article">
+    {% for section in topic.sections %}<section class="zg-note" id="topic-note-{{ forloop.counter }}"><div class="zg-note-head"><span class="zg-note-index">{{ forloop.counter|stringformat:"02d" }}</span><h2>{{ section.heading }}</h2></div><p>{{ section.body }}</p>{% if section.bullets %}<ul>{% for point in section.bullets %}<li>{{ point }}</li>{% endfor %}</ul>{% endif %}</section>{% endfor %}
+    {% if topic.visual %}<figure class="zg-original-figure"><img src="{% static topic.visual.image %}" alt="{{ topic.visual.alt }}" loading="lazy"><figcaption>{{ topic.visual.caption }}</figcaption></figure>{% endif %}
+    {% if topic.sources %}<section class="zg-sources" id="topic-sources"><h2>资料来源</h2><p>以上为通用园艺资料摘要；具体品种、当地气候和农药/生物制剂登记，仍以当地标准和产品标签为准。</p><ul>{% for source in topic.sources %}<li><a href="{{ source.url }}" target="_blank" rel="noopener noreferrer">{{ source.title }} ↗</a></li>{% endfor %}</ul></section>{% endif %}
+    <div class="zg-bottom-links"><a href="{% url 'knowledge' %}">← 回知识库</a><a class="zg-cta" href="{% url 'knowledge_crops' %}">去作物图鉴 →</a></div>
+  </div></div>
+</div>
+{% endblock %}

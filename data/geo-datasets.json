@@ -1,0 +1,9 @@
+[
+  {"key":"tianditu","name":"天地图","provider":"国家地理信息公共服务平台","documentation_url":"https://www.tianditu.gov.cn/","kind":"map","usage_notes":"候选。接入前核实密钥、调用额度、地图版权、坐标系与依据的审图信息。"},
+  {"key":"open-meteo-forecast","name":"Open-Meteo 天气预报","provider":"Open-Meteo","documentation_url":"https://open-meteo.com/en/docs","kind":"forecast","usage_notes":"候选。模型预报，只用于短期天气和风险提示，按部署用途核实授权。"},
+  {"key":"open-meteo-history","name":"Open-Meteo 历史气象","provider":"Open-Meteo","documentation_url":"https://open-meteo.com/en/docs/historical-weather-api","kind":"reanalysis","usage_notes":"候选。保留所选模型、年份范围、网格分辨率和统计方法。"},
+  {"key":"open-meteo-elevation","name":"Open-Meteo 高程","provider":"Open-Meteo","documentation_url":"https://open-meteo.com/en/docs/elevation-api","kind":"terrain","usage_notes":"候选。单点高程不用于推断坡向和坡度。"},
+  {"key":"isric-soilgrids","name":"ISRIC SoilGrids","provider":"ISRIC","documentation_url":"https://soilgrids.org/","kind":"soil-model","usage_notes":"候选。土壤模型估算，记录深度、分辨率和不确定性，保留地块实测来源。"},
+  {"key":"national-data","name":"国家数据","provider":"国家统计局","documentation_url":"https://data.stats.gov.cn/","kind":"statistics","usage_notes":"候选。记录地区、年份、作物及生产统计口径；行政区统计不能推断任意点适种。"},
+  {"key":"cropwatch","name":"CropWatch","provider":"中国科学院 CropWatch","documentation_url":"https://cloud.cropwatch.com.cn/","kind":"remote-sensing","usage_notes":"候选。保留观测或反演产品定义、版本和覆盖条件。"}
+]

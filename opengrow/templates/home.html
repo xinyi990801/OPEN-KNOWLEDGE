@@ -1,0 +1,49 @@
+{% extends 'base.html' %}{% load static %}{% block title %}身土不二，因地适种 · 知耕 OpenGrow{% endblock %}{% block content %}
+<div class="wrap home-simple fj-home">
+  <section class="home-manifesto">
+    <div class="fj-home-hero"><div class="fj-home-copy"><p class="home-kicker">身土不二 · 因地适种 · OPEN KNOWLEDGE</p>
+    <h1>身土不二，<br><em>因地适种。</em></h1>
+    <p class="home-manifesto-lead">「身土不二」：身体和土地不是两件事。你吃下的东西，来自某一片具体的土地——它的土、水、气候和季节。土地被怎样对待，最终会回到身体里。</p>
+    <p class="home-manifesto-lead">因地适种，就是承认没有一套方法适合所有地方：先看你在哪里，再决定种什么、怎么种。</p>
+    </div><div class="fj-home-landscape" aria-hidden="true"></div></div>
+    <nav class="home-grow-links" aria-label="开始园艺">
+      <a class="home-grow-primary" href="{% url 'map_explore' %}">
+        <strong>我的阳台／小院能种什么？</strong>
+        <span>在地图上选地点，看看当地当季可以种什么。</span>
+      </a>
+      <a href="{% url 'quick_plan' %}">
+        <strong>我已经想好种什么</strong>
+        <span>选城市，搜索作物，再按日照和种植空间看方案。</span>
+      </a>
+      <a href="{% url 'knowledge' %}">
+        <strong>浏览知识图鉴</strong>
+        <span>查作物、种植协议和资料来源。</span>
+      </a>
+    </nav>
+    <blockquote class="home-quote">「先富裕土壤，再富裕作物。」</blockquote>
+
+    <div class="home-reasons">
+      <article class="home-reason">
+        <span class="home-reason-num">01</span>
+        <h2>堆肥怎么养土？</h2>
+        <p>作物的根需要空气、水和适量养分。落叶和菜叶充分腐熟后变成堆肥，把有机质还给土壤。土壤结构改善后，能留住一部分水分，也让多余的水排出去，根就有更好的生长环境。</p>
+        <p>这就是我说的「先富裕土壤」。先看土壤的状态，再按作物需要少量用成熟、来源清楚的堆肥。</p>
+      </article>
+      <article class="home-reason">
+        <span class="home-reason-num">02</span>
+        <h2>养好土以后，怎么施肥？</h2>
+        <p>作物需要氮磷钾，我们不反对科学施肥；反对的是把化肥当成唯一答案。长期过量、单一施用化肥，容易让土壤有机质下降、板结酸化；氮磷随雨水流失，会造成水体富营养化，氮肥还会产生温室气体。</p>
+        <p>更稳的做法是：先测土、先养土，用成熟堆肥和轮作打底，再按检测和作物需要补肥——减量、精准，而不是盲目多施。</p>
+      </article>
+      <article class="home-reason">
+        <span class="home-reason-num">03</span>
+        <h2>从养土到种给自己吃</h2>
+        <p>少用化肥、用成熟堆肥种出来的本地当季食物，把身体重新接回本地的水土和季节，也支持愿意养土的人、减少面源污染。</p>
+        <p>但「少化肥」不等于绝对安全：堆肥要腐熟、土壤要检测，农药、清洗和储存同样重要。我们想做的不是制造焦虑，而是让每一次选择都有依据。</p>
+      </article>
+    </div>
+
+    <p class="home-sources">依据：<a href="{% url 'guide_detail' 'my-first-growing-cycle' %}">我的用法｜测土、堆肥和种一茬</a> · <a href="{% url 'guide_detail' 'my-compost-methods' %}">我的堆肥方法手册</a> · <a href="https://www.epa.gov/recycle/composting-home" target="_blank" rel="noopener">EPA 家庭堆肥</a> · <a href="https://www.fao.org/soils-portal/soil-management/soil-fertility/en/" target="_blank" rel="noopener">FAO 土壤肥力</a></p>
+  </section>
+</div>
+{% endblock %}

@@ -1,0 +1,18 @@
+{% if record.observation_labels %}<p>{{ record.observation_labels|join:"、" }}</p>{% endif %}
+{% if record.observation %}<p>{{ record.observation|linebreaksbr }}</p>{% endif %}
+{% if record.has_photo %}<p><a href="{% url 'trial_photo' record.pk %}">查看观察照片</a></p>{% endif %}
+{% if "wilting" in record.observation_items or "leaf-damage" in record.observation_items %}
+<p><a class="outline" href="{% url 'trial_troubleshooting' record.pk %}">帮我排查</a></p>
+{% endif %}
+{% if record.troubleshooting_choice %}
+<form method="post" action="{% url 'trial_follow_up' record.pk %}">
+  {% csrf_token %}
+  <fieldset>
+    <legend>处理后有什么变化？</legend>
+    {% for value, label in record.follow_up_options %}
+    <label><input type="radio" name="follow_up" value="{{ value }}"{% if record.follow_up == value %} checked{% endif %} required> {{ label }}</label>
+    {% endfor %}
+  </fieldset>
+  <button class="outline">保存变化</button>
+</form>
+{% endif %}

@@ -1,0 +1,447 @@
+{
+ "cucumber": {
+  "北京市": {
+   "months": [
+    2,
+    3,
+    4
+   ],
+   "source": "春茬设施黄瓜定植期管理技术指导意见",
+   "url": "https://nyncj.beijing.gov.cn/nyj/zwgk/ztgk/nyjstgqk/743929234/index.html",
+   "protocols": [
+    "京郊北部冷凉区 · 春茬塑料大棚黄瓜定植期",
+    "京郊日光温室 · 春茬黄瓜定植期",
+    "京郊平原塑料大棚 · 春茬黄瓜定植期"
+   ]
+  }
+ },
+ "tomato": {
+  "福建省": {
+   "months": [
+    1,
+    8
+   ],
+   "source": "番茄露地栽培技术规范",
+   "url": "https://dbba.sacinfo.org.cn/portal/download/feda49bb30ca84c19759b80eeb75a8b885261c7714f6a0060ce1c7467868eae2",
+   "protocols": [
+    "厦门 · 番茄露地栽培"
+   ]
+  }
+ },
+ "narcissus": {
+  "上海市": {
+   "months": [
+    9,
+    10
+   ],
+   "source": "崇明水仙生产技术规程",
+   "url": "https://dbba.sacinfo.org.cn/stdDetail/b4f5a5ece7a6ee9fce3a986897dd20e9ec9d4fb69c16ab6f06a788e6d4632e34",
+   "protocols": [
+    "上海 · 崇明水仙生产参考"
+   ]
+  }
+ },
+ "chili-pepper": {
+  "福建省": {
+   "months": [
+    1,
+    8
+   ],
+   "source": "辣椒露地栽培技术规程",
+   "url": "https://dbba.sacinfo.org.cn/attachment/downloadStdFile?pk=feda49bb30ca84c19759b80eeb75a8b8da6d3d317ebb1485a186d3d3792552d0",
+   "protocols": [
+    "厦门 · 辣椒露地栽培"
+   ]
+  }
+ },
+ "daikon": {
+  "吉林省": {
+   "months": [
+    5,
+    6
+   ],
+   "source": "白萝卜生产技术规程",
+   "url": "https://dbba.sacinfo.org.cn/stdDetail/300db6e129c747f8b3dc2260d0a3a0c838517c2a0d95d5241a322cf7a46a1a8a",
+   "protocols": [
+    "吉林 · 白萝卜露地生产"
+   ]
+  }
+ },
+ "carrot": {
+  "福建省": {
+   "months": [
+    9,
+    10,
+    11
+   ],
+   "source": "胡萝卜栽培技术规程",
+   "url": "https://dbba.sacinfo.org.cn/stdDetail/feda49bb30ca84c19759b80eeb75a8b862daef2b553b42ba86a247e74836464d",
+   "protocols": [
+    "厦门 · 胡萝卜栽培"
+   ]
+  }
+ },
+ "stem-lettuce": {
+  "西藏自治区": {
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "source": "莴笋生产技术规程",
+   "url": "https://dbba.sacinfo.org.cn/stdDetail/a6b810ace974945a33c72fed7a6c6d5c6f6150e4082fc30fc7f95138cada3ba0",
+   "protocols": [
+    "西藏 · 莴笋生产"
+   ]
+  }
+ },
+ "green-bean": {
+  "河北省": {
+   "months": [
+    2,
+    6,
+    7,
+    8
+   ],
+   "source": "设施四季豆安全高效生产技术规程",
+   "url": "https://dbba.sacinfo.org.cn/stdDetail/ecd15327121610c923d08d4823a576eff6b5f90d5a4e0fe2fc358740e19b9191",
+   "protocols": [
+    "河北 · 塑料大棚夏秋茬四季豆",
+    "河北 · 日光温室早春茬四季豆"
+   ]
+  }
+ },
+ "celery": {
+  "北京市": {
+   "months": [
+    1,
+    2,
+    6,
+    7,
+    8,
+    10,
+    11,
+    12
+   ],
+   "source": "芹菜生产技术规程",
+   "url": "https://dbba.sacinfo.org.cn/stdDetail/a5fd36da9b451daf8cee83936e535af22a01352afccb0c5dd13035c75f9816ee",
+   "protocols": [
+    "北京 · 芹菜生产"
+   ]
+  }
+ },
+ "lettuce": {
+  "北京市": {
+   "months": [
+    7
+   ],
+   "source": "露地秋茬结球生菜绿色高效生产技术指导意见",
+   "url": "https://nyncj.beijing.gov.cn/nyj/zwgk/ztgk/nyjstgqk/744058094/index.html",
+   "protocols": [
+    "京郊中南部平原 · 露地秋茬结球生菜",
+    "京郊北部山区 · 露地秋茬结球生菜"
+   ]
+  },
+  "安徽省": {
+   "months": [
+    2,
+    3,
+    4,
+    8,
+    9
+   ],
+   "source": "生菜栽培技术规程",
+   "url": "https://std.samr.gov.cn/db/search/stdDBDetailedCNF?id=30D0D7B603EA93A5E06397BE0A0ADB9E",
+   "protocols": [
+    "安徽 · 生菜秋季栽培",
+    "安徽 · 生菜春季栽培"
+   ]
+  }
+ },
+ "garlic-chives": {
+  "北京市": {
+   "months": [
+    4,
+    5,
+    8,
+    9
+   ],
+   "source": "韭菜生产技术规程",
+   "url": "https://dbba.sacinfo.org.cn/stdDetail/bd47f2158919ac5d73733ce25aeaada36b10ac0cafee97e432527e70b3c68cf3",
+   "protocols": [
+    "北京 · 韭菜生产"
+   ]
+  }
+ },
+ "tulip": {
+  "浙江省": {
+   "months": [
+    1,
+    11,
+    12
+   ],
+   "source": "郁金香露地应用栽培技术规程",
+   "url": "https://dbba.sacinfo.org.cn/stdDetail/91d160170df359394620944637b548a3bad58cba1af0a2f01756f5c12200bf99",
+   "protocols": [
+    "杭州 · 郁金香露地应用栽培"
+   ]
+  }
+ },
+ "potato": {
+  "西藏自治区": {
+   "months": [
+    3,
+    4,
+    5
+   ],
+   "source": "马铃薯生产技术规程",
+   "url": "https://dbba.sacinfo.org.cn/stdDetail/f0a563217b62f7ce210a383586892ef94267fddcb9b3f0dec5a6cb5f78591792",
+   "protocols": [
+    "西藏 · 马铃薯生产"
+   ]
+  }
+ },
+ "yardlong-bean": {
+  "河南省": {
+   "months": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "source": "豇豆露地生产技术规程",
+   "url": "https://dbba.sacinfo.org.cn/stdDetail/e5579607172ec342d76eadd1ffb48d9220371f88f4b7b62f39f724a5f9289ecb",
+   "protocols": [
+    "河南 · 豇豆露地生产"
+   ]
+  }
+ },
+ "daffodil": {
+  "上海市": {
+   "months": [
+    9,
+    10
+   ],
+   "source": "什么是喇叭水仙？",
+   "url": "https://nyncw.sh.gov.cn/bwbdzzl/20190117/0009-112027.html",
+   "protocols": [
+    "上海 · 洋水仙阳台盆栽"
+   ]
+  }
+ },
+ "cabbage": {
+  "西藏自治区": {
+   "months": [
+    4,
+    6,
+    12
+   ],
+   "source": "结球甘蓝生产技术规程",
+   "url": "https://dbba.sacinfo.org.cn/stdDetail/5e69bfb8df2ed4442861d070b2ea529d2706f718dddcd314ba5287914ab9a185",
+   "protocols": [
+    "西藏 · 结球甘蓝生产"
+   ]
+  }
+ },
+ "cherry-tomato": {
+  "浙江省": {
+   "months": [
+    1,
+    6,
+    7,
+    9,
+    10,
+    11,
+    12
+   ],
+   "source": "樱桃番茄设施栽培技术规范",
+   "url": "https://dbba.sacinfo.org.cn/portal/online/403f2f51aca95ac893b26cc6c2be8c182f1ced498d5772bce3c91755ef770f2a",
+   "protocols": [
+    "浙江 · 樱桃番茄设施栽培（冬春早熟）",
+    "浙江 · 樱桃番茄设施栽培（秋作）"
+   ]
+  }
+ },
+ "spinach": {
+  "福建省": {
+   "months": [
+    1,
+    2,
+    3,
+    10,
+    11,
+    12
+   ],
+   "source": "菠菜栽培技术规程",
+   "url": "https://dbba.sacinfo.org.cn/stdDetail/feda49bb30ca84c19759b80eeb75a8b8f54bfecb3100445004a7ac5aab9313ae",
+   "protocols": [
+    "厦门 · 菠菜栽培"
+   ]
+  }
+ },
+ "sweet-pepper": {
+  "甘肃省": {
+   "months": [
+    2,
+    3
+   ],
+   "source": "绿色食品 甜椒生产技术规程",
+   "url": "https://dbba.sacinfo.org.cn/stdDetail/404d9d82d115db74793193156cc75e680bde358a78213d8bc322fa8630647ae4",
+   "protocols": [
+    "甘肃 · 绿色食品甜椒生产"
+   ]
+  }
+ },
+ "welsh-onion": {
+  "辽宁省": {
+   "months": [
+    1,
+    3,
+    4,
+    9,
+    12
+   ],
+   "source": "大葱绿色生产技术规程",
+   "url": "https://dbba.sacinfo.org.cn/stdDetail/4631e431a37c23254a8360aa15cc28976124b8a25c0dcc74f6bd7895984088c5",
+   "protocols": [
+    "辽宁 · 大葱绿色生产"
+   ]
+  }
+ },
+ "pumpkin": {
+  "河南省": {
+   "months": [
+    3,
+    4
+   ],
+   "source": "露地南瓜栽培技术规程",
+   "url": "https://dbba.sacinfo.org.cn/stdDetail/1b6784881457e5f32517155ebc398b40669ae98b0fcec0cadef56446f92b76ef",
+   "protocols": [
+    "河南 · 露地南瓜栽培"
+   ]
+  }
+ },
+ "water-spinach": {
+  "安徽省": {
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "source": "蕹菜（空心菜）栽培技术规程",
+   "url": "https://dbba.sacinfo.org.cn/stdDetail/31e5a21685d8ab84bdb4d3e2bf5152a7e7eedaa20d4bb0cb3ee371faf013cc8d",
+   "protocols": [
+    "安徽 · 蕹菜（空心菜）露地栽培"
+   ]
+  }
+ },
+ "garlic": {
+  "新疆维吾尔自治区": {
+   "months": [
+    3,
+    4,
+    9
+   ],
+   "source": "大蒜栽培技术规程",
+   "url": "https://dbba.sacinfo.org.cn/stdDetail/06392d507acd22a6883998536e0bf2c529e05e1b7a5477d054376efff3f65497",
+   "protocols": [
+    "新疆 · 大蒜栽培"
+   ]
+  }
+ },
+ "strawberry": {
+  "浙江省": {
+   "months": [
+    9
+   ],
+   "source": "大棚草莓生产技术规程",
+   "url": "https://bzchaxun.com/view/6031230021000000.html",
+   "protocols": [
+    "浙江 · 大棚草莓生产"
+   ]
+  }
+ },
+ "napa-cabbage": {
+  "河北省": {
+   "months": [
+    3
+   ],
+   "source": "春季大白菜露地栽培技术规程",
+   "url": "https://scjg.sjz.gov.cn/attachments/1/202404/02/DB1301_T%20511-2024%20%E6%98%A5%E5%AD%A3%E5%A4%A7%E7%99%BD%E8%8F%9C%E9%9C%B2%E5%9C%B0%E6%A0%BD%E5%9F%B9%E6%8A%80%E6%9C%AF%E8%A7%84%E7%A8%8B20240402094430537.pdf?sid=",
+   "protocols": [
+    "石家庄 · 春季大白菜露地栽培"
+   ]
+  }
+ },
+ "broccoli": {
+  "安徽省": {
+   "months": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "source": "青花菜生产技术规程",
+   "url": "https://dbba.sacinfo.org.cn/stdDetail/9191fa0f3dceefed94bd91a1969d8bee0b4c04fdfef0b09c2dbe8b72926b32dc",
+   "protocols": [
+    "安徽 · 青花菜生产"
+   ]
+  }
+ },
+ "cauliflower": {
+  "河北省": {
+   "months": [
+    2,
+    3,
+    4,
+    7,
+    8
+   ],
+   "source": "花椰菜生产技术规程",
+   "url": "https://dbba.sacinfo.org.cn/stdDetail/e6b594f33bb0a1a8b8951c5c92536f2d49ea9c3d2b18bbe9d27cb04a2a2ba4a1",
+   "protocols": [
+    "河北 · 花椰菜生产"
+   ]
+  }
+ },
+ "bok-choy": {
+  "湖北省": {
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "source": "小白菜周年生产技术规程",
+   "url": "https://dbba.sacinfo.org.cn/stdDetail/f652c0f9ff3e881de52b7d12ce3ae38d030216340a0846a7326a095e1f68f089",
+   "protocols": [
+    "湖北 · 小白菜周年生产"
+   ]
+  }
+ }
+}

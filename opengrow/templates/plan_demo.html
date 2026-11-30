@@ -1,0 +1,132 @@
+{% extends 'base.html' %}{% load static %}{% block title %}本茬方案生成器 · 演示 · 知耕{% endblock %}{% block content %}
+<div class="wrap page plan-demo-page">
+  <header class="plan-head">
+    <p class="home-kicker">本茬方案生成器 · 交互演示</p>
+    <h1>南京阳台，11 月种草莓。</h1>
+    <p class="lead"><a href="{% url 'start_plan' %}">切换到全作物方案生成器 →</a></p>
+    <p class="lead">这不是通用教程。系统先判断：<strong>这个地点、这个月份、这个光照条件，不适合草莓</strong>；但你可以坚持种，那就必须按下面这套严格方案执行。每一张卡都写清楚依据、失败信号和替代方案。</p>
+    <div class="plan-scenario">
+      <span>南京 · 江苏</span><span>11 月</span><span>阳台 2–5 小时直射光</span><span class="warn">草莓 · 非推荐窗口</span>
+    </div>
+  </header>
+
+  <div class="plan-layout">
+    <div class="plan-cards" id="plan-cards" aria-live="polite"></div>
+    <aside class="plan-side">
+      <div class="plan-side-card">
+        <p class="home-kicker">MY PLAN</p>
+        <h2>这一茬的方案</h2>
+        <p class="plan-side-note">点左边的选项，右侧会实时更新。</p>
+        <div id="plan-summary"></div>
+        <label class="plan-date-label" for="plan-start">定植日期<input type="date" id="plan-start" value="2026-11-15"></label>
+        <button type="button" class="button" id="plan-generate">生成我的本茬计划</button>
+        <p class="meta">演示版：不写数据库，不会保存到地块。</p>
+      </div>
+    </aside>
+  </div>
+
+
+  <section class="sowing-demo" id="sowing-demo">
+    <div class="sowing-head">
+      <div><p class="home-kicker">VISUAL DEMO</p><h2>定植过程，慢动作看一遍</h2><p>以草莓 20–25cm 深盆为例：装土 → 挖穴 → 放苗 → 浇定根水。画面是示意，动作按你的实际盆和苗调整。</p></div>
+      <div class="sowing-controls"><button type="button" class="button" id="sowing-play">播放演示</button><span class="sowing-status" id="sowing-status">1 / 4</span></div>
+    </div>
+    <div class="sowing-stage" data-step="1" id="sowing-stage">
+      <svg viewBox="0 0 720 320" role="img" aria-label="草莓定植过程示意图">
+        <rect width="720" height="320" fill="#F1F4E9"/>
+        <path d="M250 128h220l-32 148H282Z" fill="#D9B892" stroke="#6C7F5B" stroke-width="3"/>
+        <path d="M250 128h220v18H250Z" fill="#C9A87E" stroke="#6C7F5B" stroke-width="2"/>
+        <path d="M268 168h184l-24 108H292Z" fill="#6D5843"/>
+        <g fill="#B9C9A5"><circle cx="308" cy="250" r="8"/><circle cx="332" cy="258" r="6"/><circle cx="408" cy="248" r="8"/><circle cx="386" cy="258" r="5"/></g>
+        <ellipse class="sow-hole" cx="360" cy="180" rx="48" ry="13" fill="#4A3A2A"/>
+        <g class="sow-plant">
+          <path d="M360 180v-36" stroke="#6C7F5B" stroke-width="5" stroke-linecap="round"/>
+          <path d="M360 156c-26-2-40-20-42-42 24 3 39 18 42 42Z" fill="#8FA27C"/>
+          <path d="M360 148c26-2 40-20 42-42-24 3-39 18-42 42Z" fill="#A9BBA0"/>
+          <path d="M360 136c-16-2-25-12-27-27 15 2 24 11 27 27Z" fill="#7C9470"/>
+          <circle cx="398" cy="116" r="7" fill="#C9795E"/>
+          <path d="M344 182c-9 12-12 24-8 32M376 182c9 12 12 24 8 32M360 182v34" fill="none" stroke="#C9A87E" stroke-width="3" stroke-linecap="round"/>
+        </g>
+        <g class="sow-water">
+          <path d="M500 92h44l-8 26h-28Z" fill="#9FB6C9" stroke="#57764F" stroke-width="2"/>
+          <path d="M500 92c0-12 44-12 44 0" fill="none" stroke="#57764F" stroke-width="2"/>
+          <path d="M544 96c14 4 24 16 26 30" fill="none" stroke="#57764F" stroke-width="3" stroke-linecap="round"/>
+          <circle cx="566" cy="132" r="4" fill="#7FA6C9"/><circle cx="558" cy="142" r="3" fill="#7FA6C9"/><circle cx="552" cy="152" r="3" fill="#7FA6C9"/>
+          <path d="M486 150c-8 8-8 18 0 26M500 150c-8 8-8 18 0 26" fill="none" stroke="#7FA6C9" stroke-width="3" stroke-linecap="round"/>
+        </g>
+        <path d="M470 206c-20 14-44 20-70 20" fill="none" stroke="#7FA6C9" stroke-width="3" stroke-dasharray="5 7" opacity=".7"/>
+      </svg>
+    </div>
+    <div class="sowing-steps" role="tablist" aria-label="定植步骤">
+      <button type="button" class="sowing-step is-active" data-step="1"><span>1</span>装土</button>
+      <button type="button" class="sowing-step" data-step="2"><span>2</span>挖穴</button>
+      <button type="button" class="sowing-step" data-step="3"><span>3</span>放苗</button>
+      <button type="button" class="sowing-step" data-step="4"><span>4</span>浇定根水</button>
+    </div>
+    <p class="sowing-caption" id="sowing-caption">装土到七分满；盆底必须有排水孔，陶粒只能辅助，不能替代排水孔。</p>
+  </section>
+
+  <section class="plan-result" id="plan-result" hidden aria-live="polite">
+    <div class="plan-result-head"><div><p class="home-kicker">YOUR PLAN</p><h2>南京草莓 · 11 月严格方案</h2><p>按条件执行，不是保证成功。任何一步不满足，失败风险都会上升。</p></div><button type="button" class="outline" id="plan-print">打印 / 存 PDF</button></div>
+    <div class="plan-calendar-block"><div class="plan-calendar-head"><div><h3>本茬日历</h3><p>导入手机/电脑日历后，任务当天和提前一天都会提醒；网页里也能直接看接下来要做什么。</p></div><button type="button" class="outline" id="plan-download-2">下载 .ics</button></div><div id="plan-calendar"></div><div id="plan-upcoming"></div></div>
+    <div id="plan-result-body"></div>
+    <div class="plan-result-actions"><button type="button" class="button" id="plan-save">保存到我的地块（演示）</button><button type="button" class="button" id="plan-download">下载 .ics 导入日历</button><button type="button" class="outline" id="plan-reset">重新选择</button></div>
+  </section>
+
+
+
+  <section class="growth-log" id="growth-log">
+    <div class="growth-head"><div><p class="home-kicker">GROWTH LOG</p><h2>本茬记录</h2><p>尽量把过程都留下来：定植、检查、浇水、施肥、病虫、收获。记录会排成时间线，也能发到社区或拿去炫耀。</p></div><button type="button" class="button" id="growth-add">记录此刻</button></div>
+    <div id="growth-timeline" class="growth-timeline"></div>
+  </section>
+
+
+  <section class="nutrient-demo" id="nutrient-demo">
+    <div class="nutrient-head"><div><p class="home-kicker">SOIL &amp; COMPOST RECIPE</p><h2>元素缺什么，堆肥里加什么</h2><p>先看草莓需要哪些元素，再按缺素信号选择堆肥加料。所有用量都是参考，不能替代土壤检测。</p></div></div>
+    <div class="nutrient-layout">
+      <div class="nutrient-main">
+        <h3>草莓的元素需求</h3>
+        <div class="table-scroll"><table class="nutrient-table"><thead><tr><th>元素</th><th>作用</th><th>观察到的信号</th><th>堆肥可用材料</th></tr></thead><tbody id="nutrient-rows"></tbody></table></div>
+        <h3>你看到 / 测到的是哪一种？</h3>
+        <div class="nutrient-choices" id="nutrient-choices">
+          <button type="button" data-def="ca">新叶焦边 / 果软</button>
+          <button type="button" data-def="p">叶背发紫</button>
+          <button type="button" data-def="k">老叶边缘黄褐</button>
+          <button type="button" data-def="mg">老叶脉间黄</button>
+          <button type="button" data-def="b">生长点畸形</button>
+          <button type="button" data-def="unknown" class="is-active">看不出来</button>
+        </div>
+        <div id="nutrient-advice" class="nutrient-advice"></div>
+        <h3>你更想要什么结果？</h3>
+        <div class="nutrient-goals" id="nutrient-goals">
+          <button type="button" data-goal="sweet">想更甜</button>
+          <button type="button" data-goal="yellow">黄叶了</button>
+        </div>
+        <div id="nutrient-goal-advice" class="nutrient-advice"></div>
+        <p class="nutrient-sources">依据：<a href="https://www.haifa-group.com/crop-guide/vegetables/strawberry-fertilizer/crop-guide-strawberry-fertilizer-recommendations" target="_blank" rel="noopener">Haifa 草莓施肥指南</a> · <a href="https://nmt.nmg.gov.cn/yw/syjs/zzy/201910/t20191011_1590761.html" target="_blank" rel="noopener">草莓缺钙症状</a> · <a href="http://web.extension.uiuc.edu/regions/newsletters/archive/tgt/pdf/GT-Dec-08.pdf" target="_blank" rel="noopener">UIUC 草木灰用量</a> · <a href="https://www.homesandgardens.com/gardens/are-eggshells-good-for-plants" target="_blank" rel="noopener">蛋壳钙释放慢</a></p>
+
+      </div>
+      <aside class="nutrient-aside">
+        <h3>先记住三件事</h3>
+        <ol><li>家里没检测条件也能用：先看症状、一次只试一种、拍照记录 7–10 天；检测是可选，不是门槛。</li><li>堆肥不是平衡肥：元素含量随原料波动，只能少量补。</li><li>元素会互相拮抗：钾多会压钙镁，氮多会抑制钙吸收。</li></ol>
+        <p class="meta">草莓适宜 pH 5.5–6.5。蛋壳、草木灰、白云石都会抬高 pH；如果最近刚大量用过石灰/草木灰，先别再补钙镁。喜酸的蓝莓不要照搬这套。</p>
+      </aside>
+    </div>
+  </section>
+  <section class="community-demo" id="community-demo">
+    <div class="community-head"><div><p class="home-kicker">COMMUNITY DEMO</p><h2>把这一茬发到社区</h2><p>定植、检查、病虫害都可以发。有人回复、有人帮你判断；演示数据只存在本机浏览器，不写数据库。</p></div></div>
+    <div class="community-layout">
+      <div class="community-main">
+        <div class="community-tabs"><button type="button" class="is-active" data-tab="feed">种植动态 <span id="feed-count">0</span></button><button type="button" data-tab="help">病虫害求助 <span id="help-count">0</span></button></div>
+        <div id="community-list" class="community-list"></div>
+      </div>
+      <aside class="community-aside"><h3>怎么用</h3><ol><li>从下面的「接下来」任务点「发到社区」，会自动带上任务和日期。</li><li>遇到问题点「求助」，选类型、写两句、可附照片。</li><li>演示版没有真实用户，回复和解决按钮仅演示交互。</li></ol><button type="button" class="button" id="community-share">发一条种植动态</button><button type="button" class="outline" id="community-help">发起病虫害求助</button><button type="button" class="outline" id="community-showoff">炫耀我的收获</button></aside>
+    </div>
+    <div class="community-modal" id="community-modal" hidden></div>
+  </section>
+
+  <p class="game-foot">演示数据与方案依据：阳台参考窗口（通用 9–10 月；浙江 9 月，出处为《大棚草莓生产技术规程》）、科证法草莓协议、我的用法｜测土、堆肥和种一茬。正式版会把方案保存到地块并进入记录闭环。</p>
+</div>
+<script src="{% static 'plan-demo.js' %}" defer></script>
+<script id="plan-data" type="application/json">{"protocolUrl":"{{ protocol_url|escapejs }}","protocolVersion":"{{ protocol_version|escapejs }}","cropUrl":"{% url 'crop' 'strawberry' %}","guideUrl":"{% url 'guide_detail' 'my-first-growing-cycle' %}"}</script>
+{% endblock %}
