@@ -1,0 +1,468 @@
+[
+  {
+    "crop": "blackberry",
+    "name": "黑莓",
+    "source_title": "Rubus fruticosus Blackberry, Shrubby blackberry PFAF Plant Database",
+    "source_url": "https://pfaf.org/user/Plant.aspx?LatinName=Rubus%20fruticosus",
+    "summary": "Easily grown in a good well-drained loamy soil[1, 11, 200]. Succeeds in acid and calcareous soils[186]. Tolerates poor soils[202]. Established plants are drought resistant[132]. Succeeds in sun or semi-shade[1, 11, 200], though it fruits less well in the shade[202]. Plants will also fruit when grown in fairly deep shade or against a north facing wall, though the fruit will ripen later[219]. Plants tolerate quite severe exposure[186]. Hardy to at least -18°c[202]. R. fruticosus is an aggregate species made up of several hundred slightly differing species. The reason for this is that most seed is produced by a non-sexual method (Apomixis) and is therefore genetically identical to the parent plant. On occasions when sexual production of seed takes place the offspring will all be slightly different from the parent plant and will then usually reproduce as a new species by means of apomixy. Mo",
+    "planting": "Established plants are drought resistant[132].",
+    "care": "Easily grown in a good well-drained loamy soil[1, 11, 200].",
+    "harvest": "Succeeds in sun or semi-shade[1, 11, 200], though it fruits less well in the shade[202].",
+    "steps": [
+      "Established plants are drought resistant[132].",
+      "Easily grown in a good well-drained loamy soil[1, 11, 200].",
+      "Succeeds in sun or semi-shade[1, 11, 200], though it fruits less well in the shade[202].",
+      "Succeeds in acid and calcareous soils[186]."
+    ]
+  },
+  {
+    "crop": "passionfruit",
+    "name": "百香果",
+    "source_title": "Passiflora edulis Passion Flower, Purple granadilla PFAF Plant Database",
+    "source_url": "https://pfaf.org/user/Plant.aspx?LatinName=Passiflora%20edulis",
+    "summary": "Requires a well-drained soil with plenty of moisture in the growing season, otherwise it is not fussy[1, 3]. Plants are not very frost tolerant and are best grown in a greenhouse[3]. However, the roots are somewhat hardier and can survive the winter outdoors in many areas of Britain if the soil is prevented from freezing[88]. If plants are cut down to the ground by frost they can regenerate from the base[200]. There is also the possibility of growing plants on rootstocks of P. caerulea which might make them hardier[200]. This species is often cultivated in warmer climes than Britain for its edible fruit, there are some named varieties[46, 183]. The fruit can be freely produced in Britain in hot summers[166]. Roots of outdoor grown plants should be restricted to encourage fruiting[1]. Any pruning is best carried out in the spring[219]. If fruit is required it is best to hand pollinate, us",
+    "planting": "Plants are not very frost tolerant and are best grown in a greenhouse[3].",
+    "care": "Requires a well-drained soil with plenty of moisture in the growing season, otherwise it is not fussy[1, 3].",
+    "harvest": "If plants are cut down to the ground by frost they can regenerate from the base[200].",
+    "steps": [
+      "Plants are not very frost tolerant and are best grown in a greenhouse[3].",
+      "Requires a well-drained soil with plenty of moisture in the growing season, otherwise it is not fussy[1, 3].",
+      "If plants are cut down to the ground by frost they can regenerate from the base[200]."
+    ]
+  },
+  {
+    "crop": "kumquat",
+    "name": "金柑",
+    "source_title": "Citrus japonica Round Kumquat PFAF Plant Database",
+    "source_url": "https://pfaf.org/user/Plant.aspx?LatinName=Citrus%20japonica",
+    "summary": "Prefers a moderately heavy loam with a generous amount of compost and sand added and a very sunny position[200]. Prefers a pH of 5 to 6[200]. Plants are intolerant of water logging[200]. This species is not hardy in the colder areas of the country, when dormant it tolerates temperatures down to about -5°c[200]. The young growth in spring, even on mature plants, is frost-tender and so it is best to grow the plants in a position sheltered from the early morning sun[K]. Kumquats are widely cultivated in China for their edible fruit, there are many named varieties[3]. The plant is less vigorous, somewhat thorny and considerably more cold tolerant[183] (the report gives no details of what this is in comparison to!). Kumquats are hardier than the various Citrus species since they cease growth when temperatures drop below 13°c but, for best results, it is best to grow them in a climate where te",
+    "planting": "Plants are intolerant of water logging[200].",
+    "care": "Prefers a moderately heavy loam with a generous amount of compost and sand added and a very sunny position[200].",
+    "harvest": "Kumquats are widely cultivated in China for their edible fruit, there are many named varieties[3].",
+    "steps": [
+      "Plants are intolerant of water logging[200].",
+      "Prefers a moderately heavy loam with a generous amount of compost and sand added and a very sunny position[200].",
+      "Kumquats are widely cultivated in China for their edible fruit, there are many named varieties[3]."
+    ]
+  },
+  {
+    "crop": "lemon",
+    "name": "柠檬",
+    "source_title": "Citrus limon Lemon PFAF Plant Database",
+    "source_url": "https://pfaf.org/user/Plant.aspx?LatinName=Citrus%20limon",
+    "summary": "Prefers a moderately heavy loam with a generous amount of compost and sand added and a very sunny position[1, 200]. Prefers a pH between 5 and 6[200]. Tolerates a pH in the range 4.8 to 8.3. Plants are intolerant of water logging[3]. When growing plants in pots, a compost comprising equal quantities of loam and leafmould plus a little charcoal should produce good results[260]. Do not use manure since Citrus species dislike it[260]. When watering pot plants it is important to neither overwater or underwater since the plant will soon complain by turning yellow and dying. Water only when the compost is almost dry, but do not allow it to become completely dry[260]. Dormant plants can withstand temperatures down to about -6°c so long as this is preceded by a spell of 2 - 3 weeks of cool weather to allow the plant to acclimatize[3]. If the change from mild to cold weather is more sudden then t",
+    "planting": "Plants are intolerant of water logging[3].",
+    "care": "Prefers a moderately heavy loam with a generous amount of compost and sand added and a very sunny position[1, 200].",
+    "harvest": "The lemon is widely grown for its edible fruit in warm temperate and tropical zones, there are many named varieties[183].",
+    "steps": [
+      "Plants are intolerant of water logging[3].",
+      "Prefers a moderately heavy loam with a generous amount of compost and sand added and a very sunny position[1, 200].",
+      "The lemon is widely grown for its edible fruit in warm temperate and tropical zones, there are many named varieties[183].",
+      "Prefers a pH between 5 and 6[200]."
+    ]
+  },
+  {
+    "crop": "pear",
+    "name": "梨",
+    "source_title": "Pyrus Roundleaf Serviceberry, Gaspé serviceberry PFAF Plant Database",
+    "source_url": "https://pfaf.org/user/Plant.aspx?LatinName=Pyrus",
+    "summary": "Prefers a rich loamy soil in a sunny position or semi-shade[1, 200, but thrives in any soil that is not water-logged[11]. Grows well in heavy clay soils. Tolerates dry soils[200]. All members of this genus have edible fruits and, whilst this is dry and uninteresting in some species, in many others it is sweet and juicy. Many of the species have potential for use in the garden as edible ornamentals. The main draw-back to this genus is that birds adore the fruit and will often completely strip a tree before it is fully ripe[K]. Plants produce suckers and form thickets[200]. Hybridizes with A. stolonifera, A. laevis and A. bartramiana. Grafting onto seedlings of A. lamarckii or Sorbus aucuparia is sometimes practised in order to avoid the potential problem of hybridizing[1]. References Carbon Farming Information and Carbon Sequestration Information Temperature Converter Type a value in the ",
+    "planting": "Plants produce suckers and form thickets[200].",
+    "care": "Prefers a rich loamy soil in a sunny position or semi-shade[1, 200, but thrives in any soil that is not water-logged[11].",
+    "harvest": "All members of this genus have edible fruits and, whilst this is dry and uninteresting in some species, in many others it is sweet and juicy.",
+    "steps": [
+      "Plants produce suckers and form thickets[200].",
+      "Prefers a rich loamy soil in a sunny position or semi-shade[1, 200, but thrives in any soil that is not water-logged[11].",
+      "All members of this genus have edible fruits and, whilst this is dry and uninteresting in some species, in many others it is sweet and juicy.",
+      "Grows well in heavy clay soils."
+    ]
+  },
+  {
+    "crop": "litchi",
+    "name": "荔枝",
+    "source_title": "Litchi chinensis Lychee, Litchi PFAF Plant Database",
+    "source_url": "https://pfaf.org/user/Plant.aspx?LatinName=Litchi%20chinensis",
+    "summary": "The litchi is adapted to the tropics and warm subtropics, producing best in regions with winters that are short, dry and cool but frost free, and summers that are long and hot with high rainfall[303 ]. In the tropics it may thrive better at some elevation because of its requirement for winter chilling[303 ]. It grows best in areas where annual daytime temperatures are within the range 20 - 35°c, but can tolerate 15 - 40°c[418 ]. When dormant, the plant can survive temperatures down to about -5°c, but young growth can be severely damaged at -1°c[418 ]. It prefers a mean annual rainfall in the range 1,000 - 1,700mm, but tolerates 700 - 2,800mm[418 ]. A position in full sun is best for fruit production, but young plants grow better if they are given some shade[418 ]. Plants are tolerant of a range of soil types, including heavy clays, so long as they are well drained, but grow best on deep,",
+    "planting": "When dormant, the plant can survive temperatures down to about -5°c, but young growth can be severely damaged at -1°c[418 ].",
+    "care": "A position in full sun is best for fruit production, but young plants grow better if they are given some shade[418 ].",
+    "harvest": "A position in full sun is best for fruit production, but young plants grow better if they are given some shade[418 ].",
+    "steps": [
+      "When dormant, the plant can survive temperatures down to about -5°c, but young growth can be severely damaged at -1°c[418 ].",
+      "A position in full sun is best for fruit production, but young plants grow better if they are given some shade[418 ].",
+      "The litchi is adapted to the tropics and warm subtropics, producing best in regions with winters that are short, dry and cool but frost free, and summers that are long and hot with high rainfall[303 ].",
+      "In the tropics it may thrive better at some elevation because of its requirement for winter chilling[303 ]."
+    ]
+  },
+  {
+    "crop": "longan",
+    "name": "龙眼",
+    "source_title": "Dimocarpus longan Longan, Lungan, Dragon's Eye, Cat's Eye PFAF Plant Database",
+    "source_url": "https://pfaf.org/user/Plant.aspx?LatinName=Dimocarpus%20longan",
+    "summary": "Whilst the longan succeeds in warm temperate to tropical areas, it requires a distinct cool season of up to 3 months with virtually no frost to initiate blooming[ 303 ] and so does not fruit well at low elevations in the tropics[ 335 ]. Flowering is poor after a warm winter and in areas with no clear cool season[ 303 ]. It needs chilling temperatures of about 7 - 12°c, or a 2 - 3 month period with temperatures about 15 - 22°c and a short dry period in order to stimulate flowering[ 303 ]. From fruit set onwards high temperatures do not hamper development, but nights should not be warmer than 20 - 25°c[ 303 ]. The temperature range for growth is reported to be 7 - 36°c with the optimum between 18 - 30°c[ 303 ]. Ample soil moisture is needed from fruit set until maturity; suitable annual precipitation is about 1,500 - 2,000mm[ 303 ]. The annual rainfall range for growth is reported to be 80",
+    "planting": "Seedling trees take 7 - 10 years to commence bearing fruit, whilst vegetatively propagated trees can fruit in 3 - 5 years[ 335 ].",
+    "care": "Ample soil moisture is needed from fruit set until maturity; suitable annual precipitation is about 1,500 - 2,000mm[ 303 ].",
+    "harvest": "Whilst the longan succeeds in warm temperate to tropical areas, it requires a distinct cool season of up to 3 months with virtually no frost to initiate blooming[ 303 ] and so does not fruit well at low elevations in the tropics[ 335 ].",
+    "steps": [
+      "Seedling trees take 7 - 10 years to commence bearing fruit, whilst vegetatively propagated trees can fruit in 3 - 5 years[ 335 ].",
+      "Ample soil moisture is needed from fruit set until maturity; suitable annual precipitation is about 1,500 - 2,000mm[ 303 ].",
+      "Whilst the longan succeeds in warm temperate to tropical areas, it requires a distinct cool season of up to 3 months with virtually no frost to initiate blooming[ 303 ] and so does not fruit well at low elevations in the tropics[ 335 ].",
+      "Flowering is poor after a warm winter and in areas with no clear cool season[ 303 ]."
+    ]
+  },
+  {
+    "crop": "mango",
+    "name": "芒果",
+    "source_title": "Mangifera indica Mango, Bowen Mango PFAF Plant Database",
+    "source_url": "https://pfaf.org/user/Plant.aspx?LatinName=Mangifera%20indica",
+    "summary": "The optimal climate for growing mango ranges from the monsoon tropics to the frost-free subtropics, with a marked dry, or cool, season of at least three months to promote flowering[200 , 303 ]. It succeeds at any elevation up to about 1,200 metres, but for commercial purposes 600 metres is the maximum elevation[303 , 418 ]. It grows best in areas where annual daytime temperatures are within the range 24 - 30°c, but can tolerate 8 - 48°c[418 ]. When dormant, the plant can survive short-lived temperatures down to about -1°c, but young growth can be severely damaged at 0°c[418 ]. It prefers a mean annual rainfall in the range 600 - 1,500mm, but tolerates 300 - 2,600mm[418 ]. The dry season of equatorial regions is too unreliable for commercial cultivation[200 ]. Whilst trees generally grow best in moderately dry climates, some cultivars can thrive and produce even under rainforest condition",
+    "planting": "When dormant, the plant can survive short-lived temperatures down to about -1°c, but young growth can be severely damaged at 0°c[418 ].",
+    "care": "Prefers a sunny position[307 ].",
+    "harvest": "Plants take 5 - 8 years from seed before they begin to fruit[296 ].",
+    "steps": [
+      "When dormant, the plant can survive short-lived temperatures down to about -1°c, but young growth can be severely damaged at 0°c[418 ].",
+      "Prefers a sunny position[307 ].",
+      "Plants take 5 - 8 years from seed before they begin to fruit[296 ].",
+      "The optimal climate for growing mango ranges from the monsoon tropics to the frost-free subtropics, with a marked dry, or cool, season of at least three months to promote flowering[200 , 303 ]."
+    ]
+  },
+  {
+    "crop": "banana",
+    "name": "香蕉",
+    "source_title": "Musa Ethiopian Banana, Abyssinian banana PFAF Plant Database",
+    "source_url": "https://pfaf.org/user/Plant.aspx?LatinName=Musa",
+    "summary": "Requires a very sheltered sunny position in a fertile moisture-retentive soil[200]. This species is not very hardy in Britain but it succeeds outdoors on the Scilly Islands[134] and is sometimes used in sub-tropical bedding[1]. Plants can survive light frosts but they require ample shelter from the wind[166]. It should be possible to grow plants in tubs, keeping them outdoors in the summer and bringing them into a greenhouse or conservatory in the winter[K]. The leaves can be up to 6 metres long[188]. References Carbon Farming Information and Carbon Sequestration Information Temperature Converter Type a value in the Celsius field to convert the value to Fahrenheit: Celsius Fahrenheit:",
+    "planting": "Plants can survive light frosts but they require ample shelter from the wind[166].",
+    "care": "Requires a very sheltered sunny position in a fertile moisture-retentive soil[200].",
+    "harvest": "",
+    "steps": [
+      "Plants can survive light frosts but they require ample shelter from the wind[166].",
+      "Requires a very sheltered sunny position in a fertile moisture-retentive soil[200].",
+      "This species is not very hardy in Britain but it succeeds outdoors on the Scilly Islands[134] and is sometimes used in sub-tropical bedding[1]."
+    ]
+  },
+  {
+    "crop": "papaya",
+    "name": "番木瓜",
+    "source_title": "Carica papaya Papaya, Mamo, Melon Tree PFAF Plant Database",
+    "source_url": "https://pfaf.org/user/Plant.aspx?LatinName=Carica%20papaya",
+    "summary": "Papaya succeeds in tropical and subtropical areas, where it can be found between 32°N and S. It produces best at elevations below 900 metres, though it can also succeed as high as 2,100 metres near the equator[ 335 , 418 ]. It grows best in areas where annual daytime temperatures are within the range 21 - 30°c, but can tolerate 12 - 44°c[ 418 ]. It can be killed by temperatures of -1°c or lower[ 418 ]. It prefers a climate with well-distributed rainfall and a mean annual rainfall in the range 1,500 - 2,500mm, but tolerates 1,000 - 3,000mm[ 200 , 335 , 418 ]. Low temperatures cause smaller fruit size and low quality. Prefers a sunny position in a deep, humus- rich soil[ 296 ]. Requires a well-drained, well-aerated soil, trees can die within a few days if the soil becomes waterlogged[ 200 ]. Grows best in a position sheltered from strong winds[ 200 ]. Plants produce masses of easily damage",
+    "planting": "Plants produce masses of easily damaged feeding roots near the surface and so are best hand-weeded when young and given a good organic mulch as they grow[ 200 ].",
+    "care": "Prefers a sunny position in a deep, humus- rich soil[ 296 ].",
+    "harvest": "Low temperatures cause smaller fruit size and low quality.",
+    "steps": [
+      "Plants produce masses of easily damaged feeding roots near the surface and so are best hand-weeded when young and given a good organic mulch as they grow[ 200 ].",
+      "Prefers a sunny position in a deep, humus- rich soil[ 296 ].",
+      "Low temperatures cause smaller fruit size and low quality.",
+      "Papaya succeeds in tropical and subtropical areas, where it can be found between 32°N and S."
+    ]
+  },
+  {
+    "crop": "guava",
+    "name": "番石榴",
+    "source_title": "Psidium guajava Guava, Tropical Guava, Goiaba, Araçá-goiaba PFAF Plant Database",
+    "source_url": "https://pfaf.org/user/Plant.aspx?LatinName=Psidium%20guajava",
+    "summary": "The guava is a hardy tree that adapts to a wide range of growing conditions from the humid lowland tropics to the cooler elevations, fruiting at elevations up to 1,500 metres and surviving as high as 2,000 metres[200 , 303 ]. It can stand a wide range of temperatures; the highest yields are recorded at mean temperatures of 23 - 28°c, whilst in the subtropics quiescent trees can withstand light frost, and 3.5 - 6 months (depending on the cultivar) of mean temperatures above 16°c are sufficient for flowering and fruiting[303 ]. When dormant, the plant can survive temperatures down to about -5°c, but young growth can be severely damaged at -1°c[418 ]. It can also tolerate low to moderate rainfall levels though, for good fruiting, it requires at least 1,000mm per annum with a clear dry period to allow its fruit to ripen[200 ]. It prefers a mean annual rainfall in the range 1,000 - 3,000mm, b",
+    "planting": "When dormant, the plant can survive temperatures down to about -5°c, but young growth can be severely damaged at -1°c[418 ].",
+    "care": "Prefers a fertile, moisture-retentive soil and a sunny position[307 ].",
+    "harvest": "The guava is a hardy tree that adapts to a wide range of growing conditions from the humid lowland tropics to the cooler elevations, fruiting at elevations up to 1,500 metres and surviving as high as 2,000 metres[200 , 303 ].",
+    "steps": [
+      "When dormant, the plant can survive temperatures down to about -5°c, but young growth can be severely damaged at -1°c[418 ].",
+      "Prefers a fertile, moisture-retentive soil and a sunny position[307 ].",
+      "The guava is a hardy tree that adapts to a wide range of growing conditions from the humid lowland tropics to the cooler elevations, fruiting at elevations up to 1,500 metres and surviving as high as 2,000 metres[200 , 303 ].",
+      "It can stand a wide range of temperatures; the highest yields are recorded at mean temperatures of 23 - 28°c, whilst in the subtropics quiescent trees can withstand light frost, and 3.5 - 6 months (depending on the cultivar) of mean temperatures above 16°c are sufficient for flowering and fruiting[303 ]."
+    ]
+  },
+  {
+    "crop": "mandarin",
+    "name": "宽皮柑橘",
+    "source_title": "Citrus reticulata Mandarin, Tangerine, Unshu orange, Satsuma Orange,Temple Orange, Tangerine PFAF Plant Database",
+    "source_url": "https://pfaf.org/user/Plant.aspx?LatinName=Citrus%20reticulata",
+    "summary": "Landscape Uses:Container, Espalier, Standard, Specimen. Three main climates are suitable for commercial citrus production - tropical climates, subtropical with winter rain such as in the Mediterranean and semitropical with summer rainfall as found in Florida and southern Brazil[ 200 ]. The optimal temperatures for citrus cultivation range between 25 - 30°c, with the coldest month having an average minimum of at least 15°c[ 200 ]. Growth generally ceases below 13°c and above 38°c[ 200 ]. If there are dry periods of more than three months, then irrigation will be necessary[ 200 ]. This species grows better in the subtropics than in the tropics[ 307 ]. Prefers a moderately heavy loam with a generous amount of compost and sand added plus a very sunny position[ 1 , 200 ]. Prefers a pH between 5 and 6[ 200 ]. Tolerates a pH in the range 4.3 to 8.3. Plants are intolerant of water logging[ 3 ]. ",
+    "planting": "Plants are intolerant of water logging[ 3 ].",
+    "care": "Prefers a moderately heavy loam with a generous amount of compost and sand added plus a very sunny position[ 1 , 200 ].",
+    "harvest": "Most Citrus species are self-fertile, meaning they can produce fruit without needing another plant for cross-pollination, though cross-pollination can improve fruit set in some varieties.",
+    "steps": [
+      "Plants are intolerant of water logging[ 3 ].",
+      "Prefers a moderately heavy loam with a generous amount of compost and sand added plus a very sunny position[ 1 , 200 ].",
+      "Most Citrus species are self-fertile, meaning they can produce fruit without needing another plant for cross-pollination, though cross-pollination can improve fruit set in some varieties.",
+      "Landscape Uses:Container, Espalier, Standard, Specimen."
+    ]
+  },
+  {
+    "crop": "sweet-orange",
+    "name": "甜橙",
+    "source_title": "Citrus sinensis Sweet Orange PFAF Plant Database",
+    "source_url": "https://pfaf.org/user/Plant.aspx?LatinName=Citrus%20sinensis",
+    "summary": "Landscape Uses:Espalier, Standard, Specimen. Prefers a moderately heavy loam with a generous amount of compost and sand added and a very sunny position[1, 200]. Prefers a pH between 5 and 6[200]. Tolerates a pH in the range 4.3 to 8.3. Plants are intolerant of water logging[3]. When growing plants in pots, a compost comprising equal quantities of loam and leafmould plus a little charcoal should produce good results[260]. Do not use manure since Citrus species dislike it[260]. When watering pot plants it is important to neither overwater or underwater since the plant will soon complain by turning yellow and dying. Water only when the compost is almost dry, but do not allow it to become completely dry[260]. The sweet orange is widely grown for its edible fruit in warm temperate and tropical zones, there are many named varieties[183]. In Britain it can be grown in a pot placed outdoors in t",
+    "planting": "Plants are intolerant of water logging[3].",
+    "care": "Prefers a moderately heavy loam with a generous amount of compost and sand added and a very sunny position[1, 200].",
+    "harvest": "The sweet orange is widely grown for its edible fruit in warm temperate and tropical zones, there are many named varieties[183].",
+    "steps": [
+      "Plants are intolerant of water logging[3].",
+      "Prefers a moderately heavy loam with a generous amount of compost and sand added and a very sunny position[1, 200].",
+      "The sweet orange is widely grown for its edible fruit in warm temperate and tropical zones, there are many named varieties[183].",
+      "Landscape Uses:Espalier, Standard, Specimen."
+    ]
+  },
+  {
+    "crop": "coconut",
+    "name": "椰子",
+    "source_title": "Cocos nucifera Coconut Palm, Coconut PFAF Plant Database",
+    "source_url": "https://pfaf.org/user/Plant.aspx?LatinName=Cocos%20nucifera",
+    "summary": "Agroforestry Services: Crop shade Global Crop Industrial Crop: Fiber Management: Standard Other Systems: Homegarden Other Systems: Multistrata Staple Crop: Oil Staple Crop: Sugar Coconuts grow well in lowland tropical regions as far as 26° north and south of the Equator and up to a maximum elevation of around 1,000 metres[ 297 ], though most commercial cultivation takes place within 20° of the Equator and below 300 metres[ 200 ]. They grow best in areas with a high rainfall[ 297 ]. Plants succeed in moist tropical climates where temperatures never fall below 10c, the average annual rainfall is 1,500mm or more and the driest month has 25mm or more rain[ 297 ]. The coconut palm thrives in a wide range of soils, from coarse sand to clay, so long as the soils have adequate drainage and aeration[ 303 ]. Requires a well-drained soil with a high water table[ 297 ]. Plants grow well in full sun,",
+    "planting": "Plants succeed in moist tropical climates where temperatures never fall below 10c, the average annual rainfall is 1,500mm or more and the driest month has 25mm or more rain[ 297 ].",
+    "care": "Plants succeed in moist tropical climates where temperatures never fall below 10c, the average annual rainfall is 1,500mm or more and the driest month has 25mm or more rain[ 297 ].",
+    "harvest": "It has therefore been intercropped with cereals (cassava, sweet potatoes, yams) or fruits (bananas, passion fruit, pineapples and ground nuts) in many countries[ 303 ].",
+    "steps": [
+      "Plants succeed in moist tropical climates where temperatures never fall below 10c, the average annual rainfall is 1,500mm or more and the driest month has 25mm or more rain[ 297 ].",
+      "It has therefore been intercropped with cereals (cassava, sweet potatoes, yams) or fruits (bananas, passion fruit, pineapples and ground nuts) in many countries[ 303 ].",
+      "They grow best in areas with a high rainfall[ 297 ]."
+    ]
+  },
+  {
+    "crop": "durian",
+    "name": "榴莲",
+    "source_title": "Durio zibethinus Durian PFAF Plant Database",
+    "source_url": "https://pfaf.org/user/Plant.aspx?LatinName=Durio%20zibethinus",
+    "summary": "Durian is a strictly tropical plant, growing successfully at elevations up to 800 metres near the equator, and up to 18° from it in Thailand and Australia[ 303 ]. At its further distances from the equators, extension growth comes to a halt during the coolest months, when mean temperatures fall below 22?c[ 303 ]. It grows best in areas where annual daytime temperatures are within the range 22 - 40°c, but can tolerate 12 - 45°c[ 418 ]. It prefers a mean annual rainfall in the range 1,500 - 2,500mm, but tolerates 1,200 - 3,500mm[ 418 ]. The tree needs abundant, well-distributed rainfall but it can tolerate 2 - 3 dry months[ 303 ]. Flowering and fruiting appear to be more prolific when the plant is grown in a more seasonal climate, as found at further distances from the equator[ 303 ]. Prefers a sunny position in a deep, fertile, humus-rich loamy soil[ 200 ]. Young trees should be given up t",
+    "planting": "Durian is a strictly tropical plant, growing successfully at elevations up to 800 metres near the equator, and up to 18° from it in Thailand and Australia[ 303 ].",
+    "care": "Prefers a sunny position in a deep, fertile, humus-rich loamy soil[ 200 ].",
+    "harvest": "Flowering and fruiting appear to be more prolific when the plant is grown in a more seasonal climate, as found at further distances from the equator[ 303 ].",
+    "steps": [
+      "Durian is a strictly tropical plant, growing successfully at elevations up to 800 metres near the equator, and up to 18° from it in Thailand and Australia[ 303 ].",
+      "Prefers a sunny position in a deep, fertile, humus-rich loamy soil[ 200 ].",
+      "Flowering and fruiting appear to be more prolific when the plant is grown in a more seasonal climate, as found at further distances from the equator[ 303 ].",
+      "At its further distances from the equators, extension growth comes to a halt during the coolest months, when mean temperatures fall below 22?c[ 303 ]."
+    ]
+  },
+  {
+    "crop": "mangosteen",
+    "name": "山竹",
+    "source_title": "Garcinia mangostana Mangosteen, Manggis PFAF Plant Database",
+    "source_url": "https://pfaf.org/user/Plant.aspx?LatinName=Garcinia%20mangostana",
+    "summary": "The mangosteen is an ultra-tropical plant, usually only grown in areas without a dry season and within 10 degrees of the equator. It is usually grown from sea level up to 1,000 metres elevation, but the growth rate is higher in lowland areas[303 , 418 ]. It grows best in areas where annual daytime temperatures are within the range 20 - 30°c, but can tolerate 15 - 40°c[418 ]. It cannot tolerate temperatures below 4°c, nor above 38°c[303 ]. It prefers a mean annual rainfall in the range 1,600 - 2,000mm, but tolerates 1,100 - 2,800mm[418 ]. Succeeds in full sun and in light shade[418 ]. Requires a good, deep, rich organic soil that retains moisture but is also well-drained[296 ]. Grows best in a fertile clay with good drainage[200 ]. Prefers an acid soil[307 ]. Prefers a pH in the range 5 - 6, tolerating 4.3 - 7.5[418 ]. Plants are intolerant of drought[296 ]. The mangosteen must be shelter",
+    "planting": "The mangosteen is an ultra-tropical plant, usually only grown in areas without a dry season and within 10 degrees of the equator.",
+    "care": "Succeeds in full sun and in light shade[418 ].",
+    "harvest": "It takes at least 8 years before a tree commences bearing fruit, but yields of 200 - 1,500 fruits per tree have been recorded from mature specimens[200 ].",
+    "steps": [
+      "The mangosteen is an ultra-tropical plant, usually only grown in areas without a dry season and within 10 degrees of the equator.",
+      "Succeeds in full sun and in light shade[418 ].",
+      "It takes at least 8 years before a tree commences bearing fruit, but yields of 200 - 1,500 fruits per tree have been recorded from mature specimens[200 ].",
+      "It is usually grown from sea level up to 1,000 metres elevation, but the growth rate is higher in lowland areas[303 , 418 ]."
+    ]
+  },
+  {
+    "crop": "rambutan",
+    "name": "红毛丹",
+    "source_title": "Nephelium lappaceum Rambutan, Hairy Lychee PFAF Plant Database",
+    "source_url": "https://pfaf.org/user/Plant.aspx?LatinName=Nephelium%20lappaceum",
+    "summary": "Rambutan grows best in the lowland humid tropics at an elevation below 600 metres, though it can also be grown non-commercially up to 1,950 metres[303 ]. It grows best in areas where annual daytime temperatures are within the range 21 - 35°c, but can tolerate 10 - 42°c[418 ]. When dormant, a mature plant mat survive temperatures down to about -1°c, but young growth does not tolerate any frost and will be severely damaged at 4°c[418 ]. Temperatures down to about 5 - 6°c will cause defoliation[418 ]. It prefers a mean annual rainfall in the range 2,000 - 3,000mm, but tolerates 1,400 - 4,000mm[418 ]. It prefers climates with all-year rain, but can tolerate up to 2 - 3 dry months[418 ]. Prefers a sunny position, though young trees appreciate the shelter and dappled shade of trees growing overhead[307 , 418 ]. Prefers a clay loam soil, though it can be grown in a wide range of soil types, eve",
+    "planting": "When dormant, a mature plant mat survive temperatures down to about -1°c, but young growth does not tolerate any frost and will be severely damaged at 4°c[418 ].",
+    "care": "Prefers a sunny position, though young trees appreciate the shelter and dappled shade of trees growing overhead[307 , 418 ].",
+    "harvest": "Seedling trees take 6 - 8 years to produce their first crop, whilst grafted trees can fruit in their second year[296 ].",
+    "steps": [
+      "When dormant, a mature plant mat survive temperatures down to about -1°c, but young growth does not tolerate any frost and will be severely damaged at 4°c[418 ].",
+      "Prefers a sunny position, though young trees appreciate the shelter and dappled shade of trees growing overhead[307 , 418 ].",
+      "Seedling trees take 6 - 8 years to produce their first crop, whilst grafted trees can fruit in their second year[296 ].",
+      "Rambutan grows best in the lowland humid tropics at an elevation below 600 metres, though it can also be grown non-commercially up to 1,950 metres[303 ]."
+    ]
+  },
+  {
+    "crop": "ground-cherry",
+    "name": "毛酸浆",
+    "source_title": "Physalis peruviana Goldenberry, Peruvian groundcherry PFAF Plant Database",
+    "source_url": "https://pfaf.org/user/Plant.aspx?LatinName=Physalis%20peruviana",
+    "summary": "Succeeds in a sheltered position in any well-drained soil in full sun or light shade[196, 200]. Prefers a rich loam[38] but tolerates poor soils[196]. If the soil is too rich it encourages leaf production at the expense of fruiting[196]. Plants tolerate a pH in the range 4.5 to 8.2[196]. The Cape Gooseberry is an evergreen shrub in its native environment. It is not very cold-hardy in Britain, however, though it can succeed outdoors as a herbaceous perennial in the mildest areas of the country or when grown in favoured positions such as the foot of a sunny wall. Some cultivars will tolerate temperatures down to about -10° when grown in this way[K]. It would be wise to apply a good protective mulch to the roots in late autumn after the top growth has been cut back by frosts. In most areas of Britain, however, it needs to be grown as an annual in much the same way as tomatoes. The plant is ",
+    "planting": "Plants tolerate a pH in the range 4.5 to 8.2[196].",
+    "care": "Succeeds in a sheltered position in any well-drained soil in full sun or light shade[196, 200].",
+    "harvest": "If the soil is too rich it encourages leaf production at the expense of fruiting[196].",
+    "steps": [
+      "Plants tolerate a pH in the range 4.5 to 8.2[196].",
+      "Succeeds in a sheltered position in any well-drained soil in full sun or light shade[196, 200].",
+      "If the soil is too rich it encourages leaf production at the expense of fruiting[196].",
+      "Prefers a rich loam[38] but tolerates poor soils[196]."
+    ]
+  },
+  {
+    "crop": "snake-gourd",
+    "name": "蛇瓜",
+    "source_title": "Trichosanthes kirilowii Chinese Cucumber PFAF Plant Database",
+    "source_url": "https://pfaf.org/user/Plant.aspx?LatinName=Trichosanthes%20kirilowii",
+    "summary": "Requires a rich well-drained soil and plenty of moisture in the growing season[1, 200]. Sometimes cultivated in China for its edible fruit and medicinal uses. Male plants are favoured for root production[238]. This species is not winter hardy in Britain and usually requires greenhouse cultivation[238]. However, it may be possible to grow it as an annual in a very warm sheltered bed outdoors[1]. A climbing plant, supporting itself by means of tendrils[238]. Dioecious, male and female plants must be grown if seed is required[238]. References Carbon Farming Information and Carbon Sequestration Information Temperature Converter Type a value in the Celsius field to convert the value to Fahrenheit: Celsius Fahrenheit:",
+    "planting": "Male plants are favoured for root production[238].",
+    "care": "Requires a rich well-drained soil and plenty of moisture in the growing season[1, 200].",
+    "harvest": "Sometimes cultivated in China for its edible fruit and medicinal uses.",
+    "steps": [
+      "Male plants are favoured for root production[238].",
+      "Requires a rich well-drained soil and plenty of moisture in the growing season[1, 200].",
+      "Sometimes cultivated in China for its edible fruit and medicinal uses."
+    ]
+  },
+  {
+    "crop": "arrowhead",
+    "name": "慈姑",
+    "source_title": "Sagittaria trifolia Chinese Arrowroot, Threeleaf arrowhead PFAF Plant Database",
+    "source_url": "https://pfaf.org/user/Plant.aspx?LatinName=Sagittaria%20trifolia",
+    "summary": "There is considerable confusion over the correct name of this species. We have adopted the approach followed in the Flora of China[266] which seperates this species from S. sagittifolia and then divides it into two varieties, S. trifolia var trifolia - the wild form with smaller tubers, and S. trifolia var sinensis - a cultivated form with larger tubers. Found from the temperate zone through to the tropics. It grows best in areas where annual daytime temperatures are within the range 16 - 24°c, but can tolerate 12 - 28°c[418\r\n\r\n]. When dormant, the plant can survive temperatures down to about -10°c, but young growth can be severely damaged at 0°c[206\r\n\r\n, 418\r\n\r\n]. It prefers a mean annual rainfall in the range 00 - 1,200mm, but tolerates 600 - 1,500mm[418\r\n\r\n].\r\nA pond or bog garden plant, it requires a moist or wet loamy soil in a sunny position[1\r\n\r\n]. Grows best in a rich soil[296\r\n\r",
+    "planting": "When dormant, the plant can survive temperatures down to about -10°c, but young growth can be severely damaged at 0°c[206\r\n\r\n, 418\r\n\r\n].",
+    "care": "A pond or bog garden plant, it requires a moist or wet loamy soil in a sunny position[1\r\n\r\n].",
+    "harvest": "",
+    "steps": [
+      "When dormant, the plant can survive temperatures down to about -10°c, but young growth can be severely damaged at 0°c[206\r\n\r\n, 418\r\n\r\n].",
+      "A pond or bog garden plant, it requires a moist or wet loamy soil in a sunny position[1\r\n\r\n].",
+      "There is considerable confusion over the correct name of this species.",
+      "We have adopted the approach followed in the Flora of China[266] which seperates this species from S."
+    ]
+  },
+  {
+    "crop": "water-chestnut",
+    "name": "荸荠",
+    "source_title": "Eleocharis dulcis Chinese Water Chestnut PFAF Plant Database",
+    "source_url": "https://pfaf.org/user/Plant.aspx?LatinName=Eleocharis%20dulcis",
+    "summary": "A plant of marshes and shallow water, it prefers slightly acid soil conditions and a sunny position[200]. Requires a rich fertile soil[206]. Plants are not very frost hardy, the tubers should be harvested at the end of the growing season and stored in a cool damp but frost-free position until the spring[206]. The water chestnut is widely cultivated for its edible tubers in China, there are some named varieties[183, 200]. It requires a 7-month frost-free growing season in order to produce a crop[116, 117]. Plants perform best at temperatures between 30 - 35°c during the leafy stage of growth, and about 5°c lower when the tubers are being formed[206]. This species is unlikely to succeed outdoors in Britain, though by starting the plants off early in a greenhouse it might be possible to obtain reasonable yields in good summers[K]. Eleocharis dulcis grows well in tropical and sub-tropical ar",
+    "planting": "A plant of marshes and shallow water, it prefers slightly acid soil conditions and a sunny position[200].",
+    "care": "A plant of marshes and shallow water, it prefers slightly acid soil conditions and a sunny position[200].",
+    "harvest": "Plants are not very frost hardy, the tubers should be harvested at the end of the growing season and stored in a cool damp but frost-free position until the spring[206].",
+    "steps": [
+      "A plant of marshes and shallow water, it prefers slightly acid soil conditions and a sunny position[200].",
+      "Plants are not very frost hardy, the tubers should be harvested at the end of the growing season and stored in a cool damp but frost-free position until the spring[206].",
+      "Requires a rich fertile soil[206]."
+    ]
+  },
+  {
+    "crop": "pachyrhizus",
+    "name": "豆薯",
+    "source_title": "Pachyrhizus erosus Yam Bean, Jicama, Mexican Yam PFAF Plant Database",
+    "source_url": "https://pfaf.org/user/Plant.aspx?LatinName=Pachyrhizus%20erosus",
+    "summary": "Plants are tolerant of a wide range of climatic conditions but grows best in lowland tropical areas at elevations up to 1,000 metres and a moderate rainfall[200 , 300 ]. The plant grows best in areas where the mean minimum temperature is about 20°c and the maximum is 30°c, though they can succeed where they are 15 - 36°c[418 ]. It prefers an annual rainfall in the range 1,300 - 1,700mm, but can tolerate 250 - 7,000mm[418 ]. Grows best in a sunny position[418 ]. Tolerates a wide range of soils[300 ]. Prefers a light, rich, well-drained, sandy soil[1 , 300 ]. Dislikes water-logged soils[300 ]. The plant prefers a pH in the range 6.5 - 8, but can tolerate 4.3 - 8[418 ]. Immature pods are ready for harvest about 200 - 240 days from sowing[418 ]. Tubers may be harvested after 150 - 270 days, before they become fibrous[418 ]. In warmer parts of Mexico with light, rich soil, mature tubers are c",
+    "planting": "Plants are tolerant of a wide range of climatic conditions but grows best in lowland tropical areas at elevations up to 1,000 metres and a moderate rainfall[200 , 300 ].",
+    "care": "Grows best in a sunny position[418 ].",
+    "harvest": "Immature pods are ready for harvest about 200 - 240 days from sowing[418 ].",
+    "steps": [
+      "Plants are tolerant of a wide range of climatic conditions but grows best in lowland tropical areas at elevations up to 1,000 metres and a moderate rainfall[200 , 300 ].",
+      "Grows best in a sunny position[418 ].",
+      "Immature pods are ready for harvest about 200 - 240 days from sowing[418 ].",
+      "The plant grows best in areas where the mean minimum temperature is about 20°c and the maximum is 30°c, though they can succeed where they are 15 - 36°c[418 ]."
+    ]
+  },
+  {
+    "crop": "chickpea",
+    "name": "鹰嘴豆",
+    "source_title": "Cicer arietinum Chick Pea PFAF Plant Database",
+    "source_url": "https://pfaf.org/user/Plant.aspx?LatinName=Cicer%20arietinum",
+    "summary": "Requires a hot sunny position[33, 37, 200], tolerating drought once established[27, 57]. Prefers a light well-drained fertile soil[33, 200]. Tolerates a pH in the range 5.5 to 8.6. Plants are hardy to about -25°c when covered by snow[74]. This suggests that plants can be autumn sown - some trials are called for, especially of some of the hardier cultivars[K]. The chickpea is widely cultivated in warm temperate and tropical areas for its edible seed[46, 50]. There are many named varieties, some of which should be suitable for cultivation in Britain[141]. Plants only succeed outdoors in Britain in hot summers[33, 37]. Plants are about as hardy as broad beans[141] but they often do not succeed in mild moist maritime climates because the seedpods are hairy and this holds moisture. The moisture then encourages fungal growth and the seed usually rots before it is fully mature[K]. Plants requir",
+    "planting": "Plants are hardy to about -25°c when covered by snow[74].",
+    "care": "Requires a hot sunny position[33, 37, 200], tolerating drought once established[27, 57].",
+    "harvest": "",
+    "steps": [
+      "Plants are hardy to about -25°c when covered by snow[74].",
+      "Requires a hot sunny position[33, 37, 200], tolerating drought once established[27, 57].",
+      "Prefers a light well-drained fertile soil[33, 200]."
+    ]
+  },
+  {
+    "crop": "coreopsis",
+    "name": "金鸡菊",
+    "source_title": "Coreopsis Tickseed, Lobed tickseed,Mouse-eared Coreopsis, Eared Coreopsis PFAF Plant Database",
+    "source_url": "https://pfaf.org/user/Plant.aspx?LatinName=Coreopsis",
+    "summary": "Succeeds in ordinary garden soil[1]. Prefers a fertile well-drained moisture retentive medium soil[111, 200]. Requires a sunny position[111, 200]. Established plants are drought resistant[1]. Plants are apt to die out overwinter if they are grown on clay soils[111]. A good bee plant[200]. The plant is heat tolerant in zones 9 through 1. (Plant Hardiness Zones show how well plants withstand cold winter temperatures. \r\nPlant Heat Zones show when plants would start suffering from the heat.  \r\nThe Plant Heat Zone map is based on the number of \"heat days\" experienced in a given area where the temperature climbs to over 86 degrees F (30°C). \r\nAt this temperature, many plants begin to suffer physiological damage. Heat Zones range from 1 (no heat days) to 12 (210 or more heat days). \r\nFor example Heat Zone. 11-1 indicates that the plant is heat tolerant in zones 11 through 1.)  For polyculture d",
+    "planting": "Established plants are drought resistant[1].",
+    "care": "Succeeds in ordinary garden soil[1].",
+    "harvest": "",
+    "steps": [
+      "Established plants are drought resistant[1].",
+      "Succeeds in ordinary garden soil[1].",
+      "Prefers a fertile well-drained moisture retentive medium soil[111, 200]."
+    ]
+  },
+  {
+    "crop": "verbena",
+    "name": "美女樱",
+    "source_title": "Verbena American Blue Vervain, Swamp verbena PFAF Plant Database",
+    "source_url": "https://pfaf.org/user/Plant.aspx?LatinName=Verbena",
+    "summary": "Succeeds in any moderately fertile well-drained but moisture retentive soil in a sunny position[1, 200]. Plants are hardy to about -20°c[187]. References Carbon Farming Information and Carbon Sequestration Information Temperature Converter Type a value in the Celsius field to convert the value to Fahrenheit: Celsius Fahrenheit:",
+    "planting": "Plants are hardy to about -20°c[187].",
+    "care": "Succeeds in any moderately fertile well-drained but moisture retentive soil in a sunny position[1, 200].",
+    "harvest": "",
+    "steps": [
+      "Plants are hardy to about -20°c[187].",
+      "Succeeds in any moderately fertile well-drained but moisture retentive soil in a sunny position[1, 200]."
+    ]
+  },
+  {
+    "crop": "dahlia",
+    "name": "大丽花",
+    "source_title": "Dahlia pinnata Dahlia, Pinnate dahlia PFAF Plant Database",
+    "source_url": "https://pfaf.org/user/Plant.aspx?LatinName=Dahlia%20pinnata",
+    "summary": "An easily grown plant so long as the soil does not dry out[260]. It requires a deep rich soil and a sunny position[164], disliking shade[200]. The growing plant is very frost-tender, though the tubers are somewhat hardier tolerating temperatures down to about -5°c[260]. However, these tubers are not reliably hardy if left in the ground over winter in Britain[200]. They are best harvested after the foliage is killed off by frost and then stored in a cool but frost-free place over the winter, planting out in April/May[200]. References Carbon Farming Information and Carbon Sequestration Information Temperature Converter Type a value in the Celsius field to convert the value to Fahrenheit: Celsius Fahrenheit:",
+    "planting": "An easily grown plant so long as the soil does not dry out[260].",
+    "care": "An easily grown plant so long as the soil does not dry out[260].",
+    "harvest": "They are best harvested after the foliage is killed off by frost and then stored in a cool but frost-free place over the winter, planting out in April/May[200].",
+    "steps": [
+      "An easily grown plant so long as the soil does not dry out[260].",
+      "They are best harvested after the foliage is killed off by frost and then stored in a cool but frost-free place over the winter, planting out in April/May[200].",
+      "It requires a deep rich soil and a sunny position[164], disliking shade[200]."
+    ]
+  },
+  {
+    "crop": "agapanthus",
+    "name": "百子莲",
+    "source_title": "Agapanthus africanus African Lily, Lily of the nile PFAF Plant Database",
+    "source_url": "https://pfaf.org/user/Plant.aspx?LatinName=Agapanthus%20africanus",
+    "summary": "Landscape Uses:Border, Container, Foundation, Massing, Specimen. Succeed in most soils[175], but prefers a light very well-drained porous soil with plenty of leaf-mold[1, 200]. Plants need to be kept moderately dry during the growing season but with some moisture in winter[1]. They only flower freely if growing in a very sunny position[175]. Plants succeed in maritime gardens[233]. The rhizomes are best planted only just below soil level - a mulch of gravel or stone chips will help to keep the crown of the plant free from excess moisture[282]. This species does not usually do well in cultivation[282]. In the wild it usually only flowers freely in the year following a bush fire[282]. This species is not very hardy in Britain[1], but some forms of the plant tolerate several degrees of frost[200]. They are best given a good mulch if temperatures lower than 0°c occur[200]. Plants are growing",
+    "planting": "Plants need to be kept moderately dry during the growing season but with some moisture in winter[1].",
+    "care": "Succeed in most soils[175], but prefers a light very well-drained porous soil with plenty of leaf-mold[1, 200].",
+    "harvest": "Special Features:\r\nAttractive foliage, Not North American native, Naturalizing, Attracts butterflies, Suitable for cut flowers, Suitable for dried flowers, Attractive flowers or blooms.",
+    "steps": [
+      "Plants need to be kept moderately dry during the growing season but with some moisture in winter[1].",
+      "Succeed in most soils[175], but prefers a light very well-drained porous soil with plenty of leaf-mold[1, 200].",
+      "Special Features:\r\nAttractive foliage, Not North American native, Naturalizing, Attracts butterflies, Suitable for cut flowers, Suitable for dried flowers, Attractive flowers or blooms.",
+      "Landscape Uses:Border, Container, Foundation, Massing, Specimen."
+    ]
+  },
+  {
+    "crop": "peony",
+    "name": "牡丹",
+    "source_title": "Paeonia suffruticosa Moutan, Moutan peony, Tree Peony, Japanese Tree Peony PFAF Plant Database",
+    "source_url": "https://pfaf.org/user/Plant.aspx?LatinName=Paeonia%20suffruticosa",
+    "summary": "Landscape Uses:Border, Foundation, Seashore, Specimen. Requires a deep rich soil, preferably neutral or slightly alkaline[1], doing quite well in sun or light shade[1]. Prefers a limy soil and a sheltered position[200]. Plants are tolerant of a wide range of soil conditions, but will not survive if the soil becomes waterlogged or is too dry[250]. This species is lime tolerant[200]. Plants grown on sandy soils tend to produce more leaves and less flowers, whilst those growing on clay take longer to become established but produce better blooms[250]. Hardy to about -20°c[184], plants do better in the north of Britain than they do in the south and are generally best if given an open northerly aspect[11]. Plants come into growth early in the year and are then subject to damage by late frosts, they are therefore best sited in a position that is shaded from the early morning sun[11]. The branch",
+    "planting": "Plants are tolerant of a wide range of soil conditions, but will not survive if the soil becomes waterlogged or is too dry[250].",
+    "care": "Requires a deep rich soil, preferably neutral or slightly alkaline[1], doing quite well in sun or light shade[1].",
+    "harvest": "It is, however, very tolerant of pruning and can be cut right back to ground level if it requires rejuvenation[200].",
+    "steps": [
+      "Plants are tolerant of a wide range of soil conditions, but will not survive if the soil becomes waterlogged or is too dry[250].",
+      "Requires a deep rich soil, preferably neutral or slightly alkaline[1], doing quite well in sun or light shade[1].",
+      "It is, however, very tolerant of pruning and can be cut right back to ground level if it requires rejuvenation[200].",
+      "Landscape Uses:Border, Foundation, Seashore, Specimen."
+    ]
+  },
+  {
+    "crop": "chinese-peony",
+    "name": "芍药",
+    "source_title": "Paeonia lactiflora Chinese Peony, Peony PFAF Plant Database",
+    "source_url": "https://pfaf.org/user/Plant.aspx?LatinName=Paeonia%20lactiflora",
+    "summary": "Landscape Uses:Border, Foundation, Massing, Seashore, Specimen. An easily grown and undemanding plant[250], it does best in a deep rich soil, preferably neutral or slightly alkaline[1], doing quite well in sun or light shade[1, 200]. Plants are tolerant of a wide range of soil conditions, but will not survive if the soil becomes waterlogged or is too dry[250]. This species is lime tolerant[200]. Plants grown on sandy soils tend to produce more leaves and less flowers, whilst those growing on clay take longer to become established but produce better blooms[250]. Prefers a rich heavy soil that is well-drained but remains moist in the summer[187]. The species is hardy to about -25°c, but there are many named varieties some of which are hardy to about -50°[187]. Cultivated as a medicinal plant in China[178]. A very ornamental[1] and long-lived plant, surviving in gardens for 50 years or more",
+    "planting": "An easily grown and undemanding plant[250], it does best in a deep rich soil, preferably neutral or slightly alkaline[1], doing quite well in sun or light shade[1, 200].",
+    "care": "An easily grown and undemanding plant[250], it does best in a deep rich soil, preferably neutral or slightly alkaline[1], doing quite well in sun or light shade[1, 200].",
+    "harvest": "Special Features:Attractive foliage, Naturalizing, Suitable for cut flowers, Suitable for dried flowers, Fragrant flowers.",
+    "steps": [
+      "An easily grown and undemanding plant[250], it does best in a deep rich soil, preferably neutral or slightly alkaline[1], doing quite well in sun or light shade[1, 200].",
+      "Special Features:Attractive foliage, Naturalizing, Suitable for cut flowers, Suitable for dried flowers, Fragrant flowers.",
+      "Landscape Uses:Border, Foundation, Massing, Seashore, Specimen."
+    ]
+  },
+  {
+    "crop": "lilac",
+    "name": "丁香",
+    "source_title": "Syringa Lian Qiao, Weeping forsythia PFAF Plant Database",
+    "source_url": "https://pfaf.org/user/Plant.aspx?LatinName=Syringa",
+    "summary": "An easily grown plant, it succeeds in all soil types[202] but prefers a rich soil. Succeeds in limey soils. Grows well in heavy clay soils. It prefers a sunny position but succeeds in semi shade though it is apt to get leggy if grown in the shade of trees[182]. Succeeds against a north-facing wall[219]. Plants are hardy to about -25°c[184]. The flowers are produced quite early in the year and are frost-resistant[182]. Plants are medium to fast growing[202]. Flowers are produced on wood that is more than one year old[202]. Any pruning is best done after the plant has finished flowering[182]. A very ornamental plant, there are several named varieties[182]. This species is notably susceptible to honey fungus[200]. Special Features:\r\nNot North American native, Blooms are very showy. In garden design, as well as the above-ground architecture of a plant, root structure considerations help in c",
+    "planting": "An easily grown plant, it succeeds in all soil types[202] but prefers a rich soil.",
+    "care": "An easily grown plant, it succeeds in all soil types[202] but prefers a rich soil.",
+    "harvest": "",
+    "steps": [
+      "An easily grown plant, it succeeds in all soil types[202] but prefers a rich soil.",
+      "Grows well in heavy clay soils."
+    ]
+  }
+]

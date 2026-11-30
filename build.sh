@@ -23,3 +23,9 @@ python manage.py seed_verified_supplement_batch --file data/supplement-verified-
 python manage.py seed_verified_supplement_batch --file data/supplement-verified-batch8.json
 
 python manage.py seed_verified_supplement_batch --file data/supplement-verified-batch9.json
+
+python manage.py seed_ncsu_supplement_batch
+
+python manage.py seed_pfaf_supplement_batch
+
+python manage.py seed_pfaf_supplement_batch --file data/pfaf-supplements-remaining.json
