@@ -1,0 +1,35 @@
+[
+  {
+    "crop": "peanut", "name": "花生",
+    "source_title": "Iowa State University Extension — Growing Peanuts in the Home Garden",
+    "source_url": "https://yardandgarden.extension.iastate.edu/article/1997/5-2-1997/peanuts.html",
+    "region": "暖季；疏松排水良好的土壤",
+    "summary": "花生喜疏松、排水良好的土壤和阳光；土温约 18℃ 以上再播，忌长期积水。",
+    "steps": ["等霜冻结束、土壤温度稳定在约 18℃ 以上再播种。", "选阳光充足、疏松排水好的地块；不要用低洼积水或过黏的土。", "开花下针后保持均匀水分；叶片转黄、荚果成熟后整株拔起晾干。"],
+    "planting": "土温约 18℃ 以上播种；疏松排水好的土壤，避免低洼积水。",
+    "care": "阳光充足；开花下针期保持均匀水分，不要积水。",
+    "harvest": "叶片转黄、荚果成熟后整株拔起晾干。"
+  },
+  {
+    "crop": "adzuki", "name": "小豆",
+    "source_title": "University of Hawaii CTAHR — Adzuki Bean",
+    "source_url": "https://gms.ctahr.hawaii.edu/gs/handler/getmedia.ashx?moid=3262&dt=3&g=12",
+    "region": "暖季、无霜期；排水良好",
+    "summary": "小豆在无霜暖季生长，忌水涝；短日照品种，播种和水分管理要按当地条件调整。",
+    "steps": ["等无霜、土壤温暖后播种，选择排水良好的地块。", "出苗后保持均匀水分，避免水涝；杂草及时清除。", "豆荚成熟、植株转黄后分批采或整株拔起晾晒脱粒。"],
+    "planting": "无霜暖季直播；排水良好，避免水涝。",
+    "care": "均匀水分，防涝，及时除草。",
+    "harvest": "豆荚成熟、植株转黄后采收晾晒。"
+  },
+  {
+    "crop": "lentil", "name": "兵豆",
+    "source_title": "Montana State University Extension — Lentils",
+    "source_url": "https://naturefilm.montana.edu/extension/nutrition/nutrition-cooking-culture/food-fact-sheets/lentils.html",
+    "region": "冷凉季节；温带",
+    "summary": "兵豆是冷凉季豆类，可在春季霜前播种；水分不宜过多，荚果开始干燥时停止灌溉。",
+    "steps": ["在冷凉季节、土壤可耕作时播种；不要等太晚，以免花期遇热。", "出苗后间苗，保持通风；水分适中，避免长期过湿。", "植株转黄、豆荚干燥时采收；收获前停止浇水，防止霉变。"],
+    "planting": "冷凉季播种；土壤可耕作时进行，株行距按当地资料。",
+    "care": "水分适中，避免过湿；及时除草。",
+    "harvest": "豆荚干燥、植株转黄时收；收前停水。"
+  }
+]
