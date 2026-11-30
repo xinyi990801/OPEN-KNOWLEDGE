@@ -1,0 +1,98 @@
+[
+  {
+    "crop": "arugula",
+    "name": "芝麻菜",
+    "source_title": "NC State Extension — Eruca vesicaria (garden arugula)",
+    "source_url": "https://plants.ces.ncsu.edu/plants/eruca-vesicaria/",
+    "region": "温带家庭菜园；冷凉季节",
+    "summary": "喜全日照到半阴、湿润肥沃土壤；高温易抽薹，适合春末和秋季分批播种。",
+    "steps": [
+      "选全日照到半阴的位置，土壤保持湿润肥沃；热天可适当遮阴，减少抽薹。",
+      "在冷凉季节直播，出苗后间苗到约 15cm 间距；高温期不要硬种。",
+      "保持土壤湿润但不积水，观察跳甲和蚜虫；叶片长到可食大小后分批采。"
+    ],
+    "planting": "冷凉季节直播，出苗后间苗到约 15cm；高温易抽薹，可适当遮阴。",
+    "care": "保持土壤湿润、肥沃；注意跳甲和蚜虫，先物理/生物处理。",
+    "harvest": "按叶片大小分批采摘；高温抽薹后风味变差。"
+  },
+  {
+    "crop": "swiss-chard",
+    "name": "叶用甜菜",
+    "source_title": "University of Illinois Extension — Top Five Cool-Season Annuals for Containers",
+    "source_url": "https://extension.illinois.edu/sites/default/files/gardenerscornerspringvol12iss03.pdf",
+    "region": "温带；冷凉季节/容器",
+    "summary": "适合冷凉季节和容器种植，株高约 30–45cm；可采外层叶，夏季高温风味会变化。",
+    "steps": [
+      "选择排水良好的盆或菜床，冷凉季节播种；容器至少给根系 20cm 以上深度。",
+      "保持均匀水分，避免忽干忽湿；光照不足时植株会细弱。",
+      "从外层叶开始采，保留中心生长点；高温期风味变粗，可继续观察。"
+    ],
+    "planting": "冷凉季节播种；容器或菜床，排水良好，株高可达 30–45cm。",
+    "care": "保持均匀水分和光照；外层叶采收，保留中心生长点。",
+    "harvest": "从外层叶分批采；夏季高温风味会变化。"
+  },
+  {
+    "crop": "endive",
+    "name": "苦苣",
+    "source_title": "University of Minnesota Extension — Growing lettuce, endive and radicchio in home gardens",
+    "source_url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-lettuce-endive-and-radicchio",
+    "region": "温带家庭菜园；冷凉季节",
+    "summary": "与生菜近似的冷凉季叶菜；保持均匀水分，采收前浇水可让叶片更脆。",
+    "steps": [
+      "按当地冷凉季节播种或育苗，株行距参考生菜/苦苣的包装与当地资料。",
+      "保持土壤均匀湿润；可用无除草剂的草屑或秸秆覆盖，减少杂草和水分波动。",
+      "采收前几天保持水分，按叶球/叶片成熟度分批采；高温期品质下降。"
+    ],
+    "planting": "冷凉季节播种或育苗；株行距按品种和当地资料核对。",
+    "care": "均匀浇水，覆盖除草剂-free 的草屑/秸秆；避免干旱后猛灌。",
+    "harvest": "采收前保持水分，按叶片或叶球成熟度分批采。"
+  },
+  {
+    "crop": "malabar-spinach",
+    "name": "落葵",
+    "source_title": "NC State Extension — Basella alba (Malabar spinach)",
+    "source_url": "https://plants.ces.ncsu.edu/plants/basella-alba/",
+    "region": "温暖季节；攀援",
+    "summary": "热带起源的攀援叶菜，怕霜冻；需要温暖、排水良好且富含有机质的土壤和支架。",
+    "steps": [
+      "等霜冻风险过去、气温稳定后播种；种子可先划伤/浸种帮助发芽。",
+      "选阳光充足、避风的位置，给攀援支架；土壤保持湿润且排水良好。",
+      "藤蔓上架后按需采嫩叶和嫩梢，别一次剪光；冷季前结束。"
+    ],
+    "planting": "温暖季节直播；种子可划伤/浸种；需支架。",
+    "care": "阳光充足、避风、土壤湿润且排水好；给攀援支撑。",
+    "harvest": "采嫩叶和嫩梢，保留部分生长点；霜冻前结束。"
+  },
+  {
+    "crop": "watercress",
+    "name": "豆瓣菜",
+    "source_title": "Utah State University Extension — Watercress in the Garden",
+    "source_url": "https://digitalcommons.usu.edu/cgi/viewcontent.cgi?article=1285&context=extension_curall",
+    "region": "冷凉、湿润；容器/水边",
+    "summary": "喜冷凉湿润和富含有机质土壤；容器种植可让花盆坐在浅水盘里保持湿润。",
+    "steps": [
+      "选冷凉、半阴到有光的位置；用富含有机质、保水的土壤。",
+      "容器种植时把花盆放在浅水盘中，保持基质湿润但不淹没生长点。",
+      "采嫩茎叶，留基部继续长；高温期生长停滞，注意遮阴和换水。"
+    ],
+    "planting": "冷凉季节育苗/扦插；容器或湿润菜床，保持基质湿润。",
+    "care": "花盆坐浅水盘；避免积水淹没生长点；高温期遮阴。",
+    "harvest": "采嫩茎叶，留基部继续生长。"
+  },
+  {
+    "crop": "asparagus",
+    "name": "芦笋",
+    "source_title": "Virginia Cooperative Extension — Asparagus",
+    "source_url": "https://www.pubs.ext.vt.edu/426/426-401/426-401.html",
+    "region": "温带；多年生",
+    "summary": "多年生作物，需要充足阳光、排水良好土壤和长期地块；定植后不要当年重采。",
+    "steps": [
+      "选全日照、排水良好的地块，先清理多年生杂草并改良土壤。",
+      "用健康芦笋冠/苗定植，根系展开；定植后保持水分，不要积水。",
+      "第一年以养根为主，按当地资料决定少量采收；秋季枯黄后清理地上部。"
+    ],
+    "planting": "用健康冠/苗定植；全日照、排水良好，定植沟按当地资料。",
+    "care": "多年生地块，防积水与杂草；第一年以养根为主。",
+    "harvest": "按当地资料决定初采年限；不要当年重采。"
+  }
+]
