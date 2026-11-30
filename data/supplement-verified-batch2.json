@@ -1,0 +1,114 @@
+[
+  {
+    "crop": "tatsoi",
+    "name": "塌菜",
+    "source_title": "University of California ANR — Asian Greens",
+    "source_url": "https://sonomamg.ucanr.edu/Food_Gardening/Feature_Vegetables/Asian_Greens/",
+    "region": "冷凉季节；家庭菜园/容器",
+    "summary": "塌菜是容易栽培的冷凉季亚洲叶菜；适合春秋，保持土壤湿润，低温下品质更好。",
+    "steps": [
+      "选冷凉季节播种，盆或菜床均可；出苗后间苗，保留足够叶展空间。",
+      "保持土壤均匀湿润；冷凉季雨水多时注意排水，不让根区长期积水。",
+      "叶片长到可食大小后分批采，优先采外层叶；高温前结束。"
+    ],
+    "planting": "冷凉季节直播或育苗；盆/菜床，出苗后间苗。",
+    "care": "保持均匀湿润并排水；冷凉季注意蜗牛/跳甲，先物理处理。",
+    "harvest": "分批采外层叶，保留中心生长点。"
+  },
+  {
+    "crop": "celtuce-chicory",
+    "name": "菊苣（莴苣类）",
+    "source_title": "UF/IFAS Extension Duval County — Green Is My Favorite Fall Color",
+    "source_url": "https://blogs.ifas.ufl.edu/duvalco/2025/09/02/green-is-my-favorite-fall-color/",
+    "region": "冷凉季节；家庭菜园",
+    "summary": "莴苣类冷凉季叶菜；可先育苗再定植，保持土壤健康与适量水分。",
+    "steps": [
+      "冷凉季节播种，可先在室内育苗，天气转凉后定植。",
+      "选光照充足、排水良好的位置；保持土壤湿润但不积水。",
+      "按叶片/茎部成熟度采收；高温期品质下降，注意遮阴。"
+    ],
+    "planting": "冷凉季育苗后定植；株行距按品种和当地资料核对。",
+    "care": "土壤健康、适量浇水与追肥；避免高温期硬种。",
+    "harvest": "按叶片或茎部成熟度分批采收。"
+  },
+  {
+    "crop": "soybean",
+    "name": "大豆",
+    "source_title": "Missouri Extension (via Missouri Ag Connection) — How to Grow Edamame",
+    "source_url": "https://missouriagconnection.com/news/how-to-grow-edamame-tips-for-a-successful-harvest",
+    "region": "温带；暖季",
+    "summary": "毛豆/大豆在土壤温度达到约 15℃ 后播种，管理类似菜豆；可接种根瘤菌帮助固氮。",
+    "steps": [
+      "等土壤温度稳定在约 15℃ 以上再播种，避免低温烂种。",
+      "按行距播种，保持土壤湿润但排水良好；必要时用大豆根瘤菌接种。",
+      "豆荚饱满但未老熟时分批采毛豆；留种则等豆荚完全成熟。"
+    ],
+    "planting": "土壤温度约 15℃ 以上播种；可接种根瘤菌。",
+    "care": "保持水分、排水和杂草管理；不要过早播种。",
+    "harvest": "毛豆在豆荚饱满未老熟时采；留种等完全成熟。"
+  },
+  {
+    "crop": "mung-bean",
+    "name": "绿豆",
+    "source_title": "University of Arkansas Extension — Home Gardening Series: Mung Beans",
+    "source_url": "http://www.uaex.edu/Other_Areas/publications/PDF/FSA-6090.pdf",
+    "region": "暖季；家庭菜园",
+    "summary": "喜温暖、排水良好的壤土，pH 约 5.5–7.0；暖季直播，保持中等水分。",
+    "steps": [
+      "等天气温暖后直播，选排水良好的壤土，避免低洼积水。",
+      "出苗后保持中等水分和除草；不要施重肥。",
+      "豆荚成熟后分批采，或整株拔起晾晒脱粒。"
+    ],
+    "planting": "暖季直播，行株距按当地资料；土壤排水良好。",
+    "care": "中等水分、浅锄除草；避免积水。",
+    "harvest": "豆荚成熟后分批采或整株晾晒。"
+  },
+  {
+    "crop": "watermelon",
+    "name": "西瓜",
+    "source_title": "Iowa State University Extension — Growing Watermelon in the Home Garden",
+    "source_url": "https://yardandgarden.extension.iastate.edu/how-to/growing-watermelon-home-garden",
+    "region": "暖季；全日照",
+    "summary": "西瓜需要全日照、肥沃排水良好的土壤和充足空间；家庭种植可选小果品种。",
+    "steps": [
+      "等霜冻结束后、土壤温暖时播种或定植；选全日照和排水好的位置。",
+      "给藤蔓留足空间，保持均匀水分；结果期避免忽干忽湿。",
+      "看卷须干枯、果底颜色变化和声音判断成熟；不要只看大小。"
+    ],
+    "planting": "霜后土壤温暖时直播/定植；全日照，留足藤蔓空间。",
+    "care": "均匀水分，结果期稳水；注意排水和病害。",
+    "harvest": "看卷须、果底颜色等成熟标志分批采。"
+  },
+  {
+    "crop": "muskmelon",
+    "name": "甜瓜",
+    "source_title": "Iowa State University Extension — Growing Cantaloupe, Muskmelon, and Other Melons",
+    "source_url": "https://yardandgarden.extension.iastate.edu/how-to/growing-cantaloupe-muskmelon-and-other-melons-home-garden",
+    "region": "暖季；全日照",
+    "summary": "甜瓜喜全日照、肥沃排水良好土壤，需至少 6 小时直射光；水分要稳定但不能积水。",
+    "steps": [
+      "霜冻结束后、土壤温暖时定植；选至少 6 小时直射光的位置。",
+      "保持稳定而充足的水分，不要让植株干透；同时保证排水。",
+      "果皮网纹/颜色和香气出现后采；过早采风味不足。"
+    ],
+    "planting": "霜后土壤温暖时定植；全日照至少 6 小时。",
+    "care": "稳定供水、排水良好；避免根区积水。",
+    "harvest": "按网纹、颜色和香气判断成熟。"
+  },
+  {
+    "crop": "basil",
+    "name": "罗勒",
+    "source_title": "University of Wyoming Extension — Start an Indoor Culinary Herb Garden",
+    "source_url": "https://uwyoextension.org/uwnutrition/newsletters/start-an-indoor-culinary-herb-garden/",
+    "region": "温暖；室内/阳台",
+    "summary": "罗勒需要充足阳光和温暖，低于约 10℃ 不耐；室内窗台要定期转盆，避免徒长。",
+    "steps": [
+      "保持每天约 6 小时直射光；室内窗台定期转盆，让各面受光均匀。",
+      "保持温暖，避免冷窗边；土表干后再浇，盆底不积水。",
+      "株高约 10cm 后摘心促分枝；持续采嫩梢，不让它过早开花。"
+    ],
+    "planting": "温暖季节播种/买苗；每天约 6 小时直射光。",
+    "care": "避免低温，见干见湿；定期转盆防徒长。",
+    "harvest": "摘心促分枝，持续采嫩梢。"
+  }
+]
