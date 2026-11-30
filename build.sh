@@ -6,3 +6,4 @@ python manage.py migrate --noinput
 python manage.py seed_opengrow
 python manage.py seed_learning
 python manage.py ensure_demo_account
+python manage.py seed_supplement_methods
