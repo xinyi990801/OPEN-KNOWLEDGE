@@ -1,0 +1,7 @@
+[
+ {"crop":"snapdragon","name":"金鱼草","source_title":"NC State Extension — Antirrhinum majus","source_url":"https://plants.ces.ncsu.edu/plants/antirrhinum-majus/","region":"冷凉季、全日照","summary":"金鱼草喜冷凉、全日照和排水良好土壤；摘心可促分枝，高秆需支撑。","steps":["冷凉季节播种/定植，选全日照、排水好的位置。","苗期摘心促分枝；高秆品种插支撑。","花后剪残花；热天生长变弱，及时结束。"]},
+ {"crop":"hydrangea","name":"绣球","source_title":"NC State Extension — Hydrangea macrophylla","source_url":"https://plants.ces.ncsu.edu/plants/hydrangea-macrophylla/","region":"半阴、湿润排水土","summary":"绣球喜半阴、湿润且排水良好的土壤；花色受土壤 pH 影响，修剪要看开花类型。","steps":["选上午有光、午后遮阴的位置，用富含有机质且排水好的土。","保持稳定水分，覆盖根区；避免长期积水。","按品种决定修剪时间；不要在不了解开花类型时重剪。"]},
+ {"crop":"monstera","name":"龟背竹","source_title":"NC State Extension — Monstera deliciosa","source_url":"https://plants.ces.ncsu.edu/plants/monstera-deliciosa/","region":"明亮散射光、室内","summary":"龟背竹喜明亮散射光、排水良好的基质和较高湿度；忌积水。","steps":["放明亮散射光处，避免强烈直射；用排水良好的盆土。","土表干后再浇，盆底不积水；空气干时适当加湿。","给立柱/支架，定期擦叶；株过大时分株。"]},
+ {"crop":"pansy","name":"三色堇","source_title":"NC State Extension — Viola tricolor","source_url":"https://plants.ces.ncsu.edu/plants/viola-tricolor/","region":"冷凉季、半阴到全日照","summary":"三色堇喜冷凉、湿润和排水良好土壤；热天易衰弱。","steps":["冷凉季节定植，选半阴到全日照、排水好的位置。","保持水分，花后摘残花；热天遮阴或结束。","采种等蒴果成熟；不要连作在积水处。"]},
+ {"crop":"calendula","name":"金盏菊","source_title":"NC State Extension — Calendula officinalis","source_url":"https://plants.ces.ncsu.edu/plants/calendula-officinalis/","region":"冷凉季、全日照","summary":"金盏菊喜冷凉、全日照和排水良好土壤；花后摘残花可延长花期。","steps":["冷凉季节直播/定植，选全日照、排水好的位置。","保持水分，花后摘残花；热天生长变弱。","留种等花盘干燥后收；注意蚜虫。"]}
+]

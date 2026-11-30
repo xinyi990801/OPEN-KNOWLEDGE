@@ -1,0 +1,7 @@
+[
+ {"crop":"camellia","name":"山茶","source_title":"NC State Extension — Camellia japonica","source_url":"https://plants.ces.ncsu.edu/plants/camellia-japonica/","region":"半阴、酸性排水土","summary":"山茶喜半阴、酸性且排水良好的土壤，根系不宜反复扰动；保持稳定水分和覆盖。","steps":["选半阴、避强风的位置，用酸性、排水良好的土；不要频繁移栽。","根区覆盖树皮/落叶，保持稳定水分但不积水。","花后轻剪整形；不要重剪老枝。"]},
+ {"crop":"gardenia","name":"栀子","source_title":"NC State Extension — Gardenia jasminoides","source_url":"https://plants.ces.ncsu.edu/plants/gardenia-jasminoides/","region":"半阴、酸性土","summary":"栀子喜半阴、湿润且酸性的排水土；碱性土/硬水容易黄叶。","steps":["选半阴、避午后暴晒的位置，用酸性排水土。","保持土壤湿润但不积水；硬水地区尽量用雨水/放置后的水。","花后轻剪；黄叶先查土壤 pH 和浇水，不要盲目加肥。"]},
+ {"crop":"hibiscus","name":"朱槿","source_title":"NC State Extension — Hibiscus rosa-sinensis","source_url":"https://plants.ces.ncsu.edu/plants/hibiscus-rosa-sinensis/","region":"全日照、温暖","summary":"朱槿喜全日照、温暖和排水良好土壤；盆栽冬季要防寒。","steps":["选全日照、温暖位置，用排水良好的土。","保持水分，花期适量追肥；盆栽冬季移入避寒处。","花后/春季修剪，促分枝；注意介壳虫和红蜘蛛。"]},
+ {"crop":"morning-glory","name":"牵牛花","source_title":"NC State Extension — Ipomoea purpurea","source_url":"https://plants.ces.ncsu.edu/plants/ipomoea-purpurea/","region":"全日照、暖季","summary":"牵牛花暖季一年生藤本，喜全日照；种子可浸种，需支架。","steps":["霜后直播，种子可先浸水数小时；选全日照位置。","给支架或牵引绳，保持水分但不积水。","花后收种子；藤蔓过密时疏剪。"]},
+ {"crop":"lily","name":"百合","source_title":"NC State Extension — Lilium lancifolium","source_url":"https://plants.ces.ncsu.edu/plants/lilium-lancifolium/","region":"全日照/半阴、排水好","summary":"百合用鳞茎种植，喜排水良好的土壤和充足光照；忌积水。","steps":["选排水良好的位置，鳞茎按大小深植；盆栽要有排水孔。","出苗后保持水分但不要积水；现蕾期可少量追肥。","花后剪残花、保留叶片养球；叶片枯黄后再清理。"]}
+]
