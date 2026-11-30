@@ -9,3 +9,5 @@ python manage.py ensure_demo_account
 python manage.py seed_supplement_methods
 python manage.py seed_verified_supplement_batch
 python manage.py seed_verified_supplement_batch --file data/supplement-verified-batch2.json
+
+python manage.py seed_verified_supplement_batch --file data/supplement-verified-batch3.json

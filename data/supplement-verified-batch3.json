@@ -1,0 +1,79 @@
+[
+  {
+    "crop": "rosemary", "name": "迷迭香",
+    "source_title": "NC State Extension — Salvia rosmarinus",
+    "source_url": "https://plants.ces.ncsu.edu/plants/salvia-rosmarinus/",
+    "region": "温暖、全日照；容器/小院",
+    "summary": "耐旱常绿香草；喜全日照和排水良好土壤，忌长期积水。",
+    "steps": ["选全日照、排水良好的位置或盆，土干后再浇，不长期积水。", "植株长大后修剪过密枝，保持通风；不要重剪老木质部。", "需要时剪取嫩枝，少量多次；冬季冷凉地区移入避寒处。"],
+    "planting": "全日照、排水良好；容器或小院，避免积水。",
+    "care": "偏干管理，土干再浇；修剪保持通风。",
+    "harvest": "剪取嫩枝，少量多次。"
+  },
+  {
+    "crop": "thyme", "name": "百里香",
+    "source_title": "NC State Extension — Thymus vulgaris",
+    "source_url": "https://plants.ces.ncsu.edu/plants/thymus-vulgaris/",
+    "region": "全日照；容器/小院",
+    "summary": "多年生低矮香草；喜全日照、排水良好，管理简单，忌过湿。",
+    "steps": ["选全日照、排水好的位置或盆；株间留出通风空间。", "土干再浇，避免长期潮湿；花后轻剪，保持株形。", "剪取嫩梢使用，不要一次剪到老枝。"],
+    "planting": "全日照、排水良好；株间留通风空间。",
+    "care": "偏干、通风；花后轻剪。",
+    "harvest": "剪取嫩梢，保留老枝。"
+  },
+  {
+    "crop": "oregano", "name": "牛至",
+    "source_title": "NC State Extension — Origanum vulgare",
+    "source_url": "https://plants.ces.ncsu.edu/plants/origanum-vulgare/",
+    "region": "全日照；容器/小院",
+    "summary": "适应力强的多年生香草；全日照、排水好即可，偏贫瘠土壤也能长。",
+    "steps": ["选全日照、排水好的位置；不要用过度肥沃、易积水的土。", "土干再浇；开花前修剪可促进分枝。", "采嫩梢或叶片，留一部分植株继续生长。"],
+    "planting": "全日照、排水好；不追求高肥。",
+    "care": "偏干管理，开花前修剪。",
+    "harvest": "采嫩梢/叶片，保留生长点。"
+  },
+  {
+    "crop": "parsley", "name": "欧芹",
+    "source_title": "NC State Extension — Petroselinum crispum",
+    "source_url": "https://plants.ces.ncsu.edu/plants/petroselinum-crispum/",
+    "region": "半阴到全日照；容器/菜床",
+    "summary": "二年生叶用香草；喜湿润、肥沃土壤，可半阴，适合容器和菜床。",
+    "steps": ["播种前浸种可帮助发芽；用湿润、肥沃、排水好的土。", "保持土壤均匀湿润，半阴到全日照都可；夏季热时适当遮阴。", "从外层叶柄采，保留中心生长点；第二年抽薹后风味变差。"],
+    "planting": "湿润肥沃土；可半阴；播种前可浸种。",
+    "care": "均匀水分，夏季遮阴。",
+    "harvest": "采外层叶柄，保留中心。"
+  },
+  {
+    "crop": "dill", "name": "莳萝",
+    "source_title": "NC State Extension — Anethum graveolens",
+    "source_url": "https://plants.ces.ncsu.edu/plants/anethum-graveolens/",
+    "region": "全日照；直播",
+    "summary": "直根性一年生香草；适合直接播种，不耐移栽，喜全日照和排水良好。",
+    "steps": ["选全日照、排水好的位置直播；不要用育苗盘长时间移栽。", "保持土壤湿润到出苗，之后适度浇水；植株密时及时间苗。", "采嫩叶或等种子成熟采籽；留几株继续开花结籽。"],
+    "planting": "全日照、排水好；直播，不耐移栽。",
+    "care": "出苗期保湿，之后适度；间苗。",
+    "harvest": "采嫩叶或成熟种子。"
+  },
+  {
+    "crop": "lemongrass", "name": "柠檬草",
+    "source_title": "NC State Extension — Cymbopogon citratus",
+    "source_url": "https://plants.ces.ncsu.edu/plants/cymbopogon-citratus/",
+    "region": "温暖、全日照；容器/小院",
+    "summary": "热带多年生草本；喜温暖、全日照和湿润但排水良好的土壤，冷凉地区盆栽。",
+    "steps": ["选全日照、温暖位置；用排水良好的肥沃土，保持湿润。", "可分株繁殖；冷凉地区用盆，冬季移入避寒处。", "从基部剪取成熟茎秆，剥去外层叶鞘使用。"],
+    "planting": "温暖、全日照；可分株；冷凉地区盆栽。",
+    "care": "保持湿润但排水好；冬季防寒。",
+    "harvest": "剪取成熟茎秆，剥去外层叶鞘。"
+  },
+  {
+    "crop": "okra", "name": "秋葵",
+    "source_title": "Iowa State University Extension — Growing Okra in the Home Garden",
+    "source_url": "https://yardandgarden.extension.iastate.edu/how-to/growing-okra-home-garden",
+    "region": "暖季、全日照；小院/大盆",
+    "summary": "喜热、全日照和排水良好土壤；播种前浸种可帮助发芽，嫩荚要及时采。",
+    "steps": ["等土壤温暖后播种；播前可浸种数小时，覆土约 2–3cm。", "选全日照、排水好的位置，保持水分但不要积水。", "嫩荚长到约 7–10cm 时及时采，过老纤维化；定期采促进继续结荚。"],
+    "planting": "暖季直播，播前浸种；全日照、排水好。",
+    "care": "保持水分，避免积水；及时采收。",
+    "harvest": "嫩荚约 7–10cm 时采，过老纤维化。"
+  }
+]
