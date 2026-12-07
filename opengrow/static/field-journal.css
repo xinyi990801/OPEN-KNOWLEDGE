@@ -162,3 +162,11 @@
   .top .brand{font-size:1.05rem}
   .top .nav nav a{font-size:.82rem}
 }
+
+/* Map first on phones: keep the title, drop the decorative hero padding. */
+@media(max-width:760px){
+  .field-journal .fj-map .atlas-intro{padding:10px 12px 12px;background:none;min-height:0}
+  .field-journal .fj-map .atlas-intro h1{font-size:1.95rem;margin:2px 0 5px}
+  .field-journal .fj-map .atlas-intro .atlas-kicker{font-size:.68rem;margin-bottom:3px}
+  .field-journal .fj-map .atlas-intro .atlas-lead{font-size:.8rem;line-height:1.62;margin:0}
+}
