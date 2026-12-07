@@ -3,14 +3,14 @@
   <h1>我的</h1>
   <p class="lead">我的地块、我的记录、我的方案，三个入口就够了。</p>
   <div class="mine-grid">
-    <a class="mine-card" href="{% url 'growing_sites' %}"><span>01</span><h2>我的地块</h2><p>保存过的阳台、小院和农场。</p><strong>{{ sites|length }} 个地块 →</strong></a>
-    <a class="mine-card" href="#my-diaries"><span>02</span><h2>我的记录</h2><p>什么时候种、什么时候追肥、照片。</p><strong>{{ diaries|length }} 条记录 →</strong></a>
+    <a class="mine-card" href="{% url 'growing_sites' %}"><span>01</span><h2>我的地块</h2><p>保存过的阳台、小院和农场。</p><strong>{{ sites_count }} 个地块 →</strong></a>
+    <a class="mine-card" href="#my-diaries"><span>02</span><h2>我的记录</h2><p>什么时候种、什么时候追肥、照片。</p><strong>{{ diaries_count }} 条记录 →</strong></a>
     <a class="mine-card" href="#my-plans"><span>03</span><h2>我的方案</h2><p>自己保存和复制过的种植法。</p><strong>{{ versions|length }} 份方案 →</strong></a>
   </div>
 
   <section class="section" id="my-diaries">
     <div class="heading"><div><h2>我的记录</h2><p>每一茬的种植日期、追肥时间表和照片。</p></div><a class="outline" href="{% url 'map_explore' %}">去种一茬</a></div>
-    {% if diaries %}<div class="diary-record-grid">{% for diary in diaries %}<a class="diary-record-card" href="{% url 'diary_detail' diary.pk %}">{% if diary.has_photo %}<img src="{% url 'diary_photo' diary.pk %}" alt="{{ diary.crop.name }}照片" loading="lazy">{% endif %}<strong>{{ diary.crop.name }}</strong><p>{{ diary.planted_on|date:"Y-m-d" }} 种下{% if diary.city %} · {{ diary.city }}{% endif %}</p></a>{% endfor %}</div>{% else %}<p class="empty">还没有记录。去种植地图选一块地，生成方案后点「记录这一茬」。</p>{% endif %}
+    {% if diaries %}<div class="diary-record-grid">{% for diary in diaries %}<a class="diary-record-card" href="{% url 'diary_detail' diary.pk %}">{% if diary.has_photo %}<img src="{% url 'diary_photo' diary.pk %}" alt="{{ diary.crop.name }}照片" loading="lazy">{% endif %}<strong>{{ diary.crop.name }}</strong><p>{{ diary.planted_on|date:"Y-m-d" }} 种下{% if diary.city %} · {{ diary.city }}{% endif %}</p></a>{% endfor %}</div>{% if diaries_count > 8 %}<p class="actions"><a class="outline" href="{% url 'my_diaries' %}">查看全部 {{ diaries_count }} 条记录 →</a></p>{% endif %}{% else %}<p class="empty">还没有记录。去种植地图选一块地，生成方案后点「记录这一茬」。</p>{% endif %}
   </section>
 
   <section class="section" id="my-plans">

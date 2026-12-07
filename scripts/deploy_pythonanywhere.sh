@@ -7,7 +7,6 @@ echo "== 初始化数据库 =="
 python3 manage.py migrate --noinput
 python3 manage.py seed_opengrow
 python3 manage.py seed_learning
-python3 manage.py ensure_demo_account
 python3 manage.py seed_supplement_methods
 for f in data/supplement-verified-batch*.json; do
   [ -f "$f" ] && python3 manage.py seed_verified_supplement_batch --file "$f"

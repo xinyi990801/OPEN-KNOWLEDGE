@@ -131,7 +131,6 @@
   .fj-crop .crop-info-tabs{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;padding-bottom:3px;scrollbar-width:none}
   .fj-crop .crop-info-tabs::-webkit-scrollbar{display:none}
   .fj-crop .crop-info-tabs a{flex:0 0 auto}
-  .fj-crop .crop-info-tabs::-webkit-overflow-scrolling:touch
   .crop-hero{padding:14px}
   .crop-hero h1{font-size:clamp(2.2rem,9vw,3rem)}
   .field-journal .fj-home .home-manifesto{padding-top:14px;padding-bottom:8px}

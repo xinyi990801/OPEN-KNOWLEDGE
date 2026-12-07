@@ -1,28 +1,62 @@
 (() => {
   const el = document.getElementById('atlas-map');
+  const searchUrl = el ? el.dataset.searchUrl : '';
+  const fallbackSearch = () => {
+    const input = document.getElementById('atlas-search');
+    const suggest = document.getElementById('atlas-suggest');
+    if (!input || !suggest || !searchUrl) return;
+    let timer = null;
+    input.addEventListener('input', () => {
+      const q = input.value.trim();
+      clearTimeout(timer);
+      if (!q) { suggest.hidden = true; return; }
+      timer = setTimeout(async () => {
+        try {
+          const response = await fetch(`${searchUrl}?q=${encodeURIComponent(q)}`);
+          const data = await response.json();
+          if (!data.results?.length) { suggest.hidden = true; return; }
+          suggest.innerHTML = data.results.map((item) =>
+            `<button type="button" data-fallback-code="${String(item.code).replace(/"/g, '')}"><span>${String(item.display).replace(/[<>&]/g, '')}</span><small>${String(item.level_label).replace(/[<>&]/g, '')}</small></button>`).join('');
+          suggest.hidden = false;
+          suggest.querySelectorAll('button').forEach((button) => {
+            button.addEventListener('click', () => {
+              location.href = `/map/region/${encodeURIComponent(button.dataset.fallbackCode)}/crops/`;
+            });
+          });
+        } catch (error) { suggest.hidden = true; }
+      }, 220);
+    });
+  };
   if (!el || !window.maplibregl) {
-    if (el) el.innerHTML = '<div style="padding:30px;color:#284D39">地图组件加载失败，请使用上方搜索查找地区。</div>';
+    if (el) el.innerHTML = '<div style="padding:30px;color:#284D39">地图组件加载失败；仍可用上方搜索查找地区并进入作物列表。</div>';
+    fallbackSearch();
     return;
   }
   const childrenUrl = el.dataset.childrenUrl;
   const regionUrl = el.dataset.regionUrl;
   const weatherUrl = el.dataset.weatherUrl;
-  const searchUrl = el.dataset.searchUrl;
   const reverseUrl = el.dataset.reverseUrl;
   const cropSearchUrl = el.dataset.cropSearchUrl;
   const urlFor = (base, code) => base.replace('000000', code);
   const colors = {paper:'#E9EEE7', ink:'#284D39', leaf:'#c8d8bc', line:'#9eb292', gold:'#BF9B61'};
-  const map = new maplibregl.Map({
-    container: el,
-    style: {
-      version: 8,
-      sources: {},
-      layers: [{id: 'background', type: 'background', paint: {'background-color': colors.paper}}]
-    },
-    center: [104.2, 35.4], zoom: 3.1, minZoom: 2.2, maxZoom: 11,
-    attributionControl: false, dragRotate: false, pitchWithRotate: false,
-    renderWorldCopies: false
-  });
+  let map;
+  try {
+    map = new maplibregl.Map({
+      container: el,
+      style: {
+        version: 8,
+        sources: {},
+        layers: [{id: 'background', type: 'background', paint: {'background-color': colors.paper}}]
+      },
+      center: [104.2, 35.4], zoom: 3.1, minZoom: 2.2, maxZoom: 11,
+      attributionControl: false, dragRotate: false, pitchWithRotate: false,
+      renderWorldCopies: false
+    });
+  } catch (error) {
+    el.innerHTML = '<div style="padding:30px;color:#284D39">地图在当前浏览器无法初始化；仍可用上方搜索查找地区并进入作物列表。</div>';
+    fallbackSearch();
+    return;
+  }
   map.addControl(new maplibregl.AttributionControl({compact: true, customAttribution: '行政边界：DataV GeoAtlas（示意，非测绘成果）'}));
   map.getCanvas().setAttribute('aria-label', '中国种植地图，可拖动和缩放');
 
@@ -260,10 +294,10 @@
       html += `<p><span class="pill">气候参考</span> 最近的常年气候城市：${escape(k.climate_city || '')}</p>`;
       if (k.normals && k.normals.length) {
         const months = k.normals.slice(0, 4).map((n) => `${n.month}月 ${n.temp_mean ?? '—'}℃`).join(' · ');
-        html += `<p class="meta">2020–2024 常年值摘录：${escape(months)}</p>`;
+        html += `<p class="meta">2020–2024 年月平均摘录（5 年参考）：${escape(months)}</p>`;
       }
     } else {
-      html += '<p class="meta">气候：暂未匹配到内置常年值城市，可先保存地点，后续补充。</p>';
+      html += '<p class="meta">气候：暂未匹配到内置气候参考城市，可先保存地点，后续补充。</p>';
     }
     $('detail-knowledge').innerHTML = html;
   }

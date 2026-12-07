@@ -2,6 +2,7 @@ import csv
 import io
 import json
 import uuid
+from urllib.parse import urlsplit
 from functools import lru_cache
 
 import yaml
@@ -703,8 +704,9 @@ def try_now(request):
     user.save(update_fields=["password"])
     GuestProfile.objects.create(user=user)
     login(request, user, backend="django.contrib.auth.backends.ModelBackend")
-    request.session["quick_location"] = {
-        "city": "大理", "province": "云南省", "county": "大理市", "region_code": "532901"}
+    if not request.session.get("quick_location"):
+        request.session["quick_location"] = {
+            "city": "大理", "province": "云南省", "county": "大理市", "region_code": "532901"}
     analytics.record(request, AnalyticsEvent.Kind.GUEST_START)
     return redirect("quick_plan")
 
@@ -727,7 +729,11 @@ def feedback(request):
         item = form.save(commit=False)
         if request.user.is_authenticated:
             item.user = request.user
-        item.page_url = (request.POST.get("page_url") or request.GET.get("page") or "")[:300]
+        raw_page = (request.POST.get("page_url") or request.GET.get("page") or "").strip()
+        page_path = urlsplit(raw_page).path if raw_page.startswith("/") else ""
+        if not page_path.startswith("/") or page_path.startswith("//"):
+            page_path = ""
+        item.page_url = page_path[:300]
         item.save()
         analytics.record(request, AnalyticsEvent.Kind.FEEDBACK, path=item.page_url)
         messages.success(request, "已收到。谢谢你把问题写具体，我们会按类型处理。")
@@ -759,15 +765,26 @@ def signup(request):
 @login_required
 def mine(request):
     from .models import GardenDiary, GrowingSite
+    diaries_qs = GardenDiary.objects.filter(owner=request.user)
+    sites_qs = GrowingSite.objects.filter(owner=request.user).order_by("kind", "name")
     return render(request, "mine.html", {
         "versions": [p.versions.first() for p in Protocol.objects.filter(
             owner=request.user, method_id="personal").select_related("crop", "method").prefetch_related("versions")],
         "favorites": [row.protocol.versions.first() for row in Favorite.objects.filter(user=request.user)
                       .select_related("protocol__crop", "protocol__method").prefetch_related("protocol__versions")
                       if can_view(row.protocol, request.user)],
-        "diaries": GardenDiary.objects.filter(owner=request.user).select_related("crop")[:8],
-        "sites": GrowingSite.objects.filter(owner=request.user).order_by("kind", "name")[:8],
+        "diaries": diaries_qs.select_related("crop")[:8],
+        "diaries_count": diaries_qs.count(),
+        "sites": sites_qs[:8],
+        "sites_count": sites_qs.count(),
     })
+
+
+@login_required
+def my_diaries(request):
+    from .models import GardenDiary
+    rows = GardenDiary.objects.filter(owner=request.user).select_related("crop").order_by("-planted_on", "-pk")
+    return render(request, "my_diaries.html", {"diaries": rows})
 
 
 def form_response(request, form, title, submit, **context):
@@ -992,7 +1009,8 @@ def community(request):
     help_requests = CommunityHelpRequest.objects.select_related("trial__version__protocol__crop").order_by("-is_featured", "-created")
     from .models import DiaryEntry, GardenDiary
     diaries = GardenDiary.objects.select_related("crop").filter(visibility="public").order_by("-planted_on", "-pk")[:12]
-    entries = DiaryEntry.objects.select_related("diary__crop").filter(publish=True).order_by("-occurred_on", "-pk")[:12]
+    entries = DiaryEntry.objects.select_related("diary__crop").filter(
+        publish=True, diary__visibility=GardenDiary.Visibility.PUBLIC).order_by("-occurred_on", "-pk")[:12]
     return render(request, "community.html", {
         "rows": rows.select_related("base", "supplement__crop").order_by("-created"),
         "help_requests": help_requests[:30],

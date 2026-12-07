@@ -4,8 +4,12 @@ pip install -r requirements.txt
 python manage.py collectstatic --noinput
 python manage.py migrate --noinput
 python manage.py seed_opengrow
+python manage.py seed_balcony
+python manage.py seed_balcony_sources
+python manage.py seed_crop_nutrients
+python manage.py seed_gardening_guides
+python manage.py sync_knowledge --output data/knowledge-content.json --page-output data/knowledge-page-copy.json
 python manage.py seed_learning
-python manage.py ensure_demo_account
 python manage.py seed_supplement_methods
 python manage.py seed_verified_supplement_batch
 python manage.py seed_verified_supplement_batch --file data/supplement-verified-batch2.json

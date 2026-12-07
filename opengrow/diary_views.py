@@ -171,13 +171,17 @@ def diary_detail(request, pk):
     diary = get_object_or_404(GardenDiary.objects.select_related("crop", "owner"), pk=pk)
     if not _can_view(diary, request.user):
         raise Http404
+    can_manage = request.user.is_authenticated and (request.user == diary.owner or request.user.is_staff)
     schedule = _schedule(diary.crop, diary.planted_on)
     today = timezone.localdate()
     selected_date = parse_date(request.GET.get("date", ""))
     selected_task = (request.GET.get("task") or "").strip()[:80]
     selected_entries = []
     if selected_date:
-        selected_entries = diary.entries.filter(occurred_on=selected_date, task_title=selected_task).order_by("created")
+        entries = diary.entries.filter(occurred_on=selected_date, task_title=selected_task)
+        if not can_manage:
+            entries = entries.filter(publish=True)
+        selected_entries = entries.order_by("created")
     cal_month, prev_cal, next_cal = _pick_calendar(_calendar(schedule), request.GET.get("cal"),
                                                     selected_date or today)
     return render(request, "diary_detail.html", {
@@ -185,7 +189,7 @@ def diary_detail(request, pk):
         "prev_cal": prev_cal, "next_cal": next_cal,
         "next_task": _next_task(schedule, today), "today": today,
         "prev_cal_query": _calendar_query(request, prev_cal), "next_cal_query": _calendar_query(request, next_cal),
-        "entry_form": DiaryEntryForm(initial={"publish": True}),
+        "entry_form": DiaryEntryForm(initial={"publish": bool(can_manage and diary.visibility == GardenDiary.Visibility.PUBLIC)}),
         "selected_date": selected_date, "selected_task": selected_task,
         "selected_entries": selected_entries,
     })
@@ -196,16 +200,27 @@ def diary_entry_new(request, pk):
     diary = get_object_or_404(GardenDiary, pk=pk, owner=request.user)
     if request.method != "POST":
         return redirect("diary_detail", pk=pk)
-    occurred_on = parse_date(request.POST.get("occurred_on", "")) or timezone.localdate()
+    try:
+        occurred_on = parse_date(request.POST.get("occurred_on", ""))
+    except (TypeError, ValueError):
+        occurred_on = None
+    occurred_on = occurred_on or timezone.localdate()
     today = timezone.localdate()
     if occurred_on > today:
         messages.error(request, "未来日期只是计划，不能当作已经发生的记录；请等实际做过再记。")
         return redirect(f"{reverse('diary_detail', args=[pk])}?date={occurred_on.isoformat()}")
     task_title = (request.POST.get("task_title") or "").strip()[:80]
     form = DiaryEntryForm(request.POST, request.FILES)
+    if not form.is_valid():
+        message = "记录未保存：" + "；".join(
+            error for errors in form.errors.values() for error in errors)
+        messages.error(request, message[:240])
+        return redirect(f"{reverse('diary_detail', args=[pk])}?date={occurred_on.isoformat()}&task={task_title}")
     if form.is_valid():
+        publish = bool(form.cleaned_data.get("publish", False)
+                       and diary.visibility == GardenDiary.Visibility.PUBLIC)
         entry = DiaryEntry(diary=diary, occurred_on=occurred_on, task_title=task_title,
-                           notes=form.cleaned_data.get("notes", ""), publish=form.cleaned_data.get("publish", False))
+                           notes=form.cleaned_data.get("notes", ""), publish=publish)
         photo = form.cleaned_data.get("photo")
         entry.photo = photo or b""
         entry.has_photo = bool(photo)
@@ -217,8 +232,11 @@ def diary_entry_photo(request, pk):
     entry = get_object_or_404(DiaryEntry.objects.select_related("diary"), pk=pk)
     if not entry.has_photo:
         raise Http404
-    if not (entry.publish or (request.user.is_authenticated and
-                              (request.user == entry.diary.owner or request.user.is_staff))):
+    if not _can_view(entry.diary, request.user):
+        raise Http404
+    can_manage = request.user.is_authenticated and (
+        request.user == entry.diary.owner or request.user.is_staff)
+    if not entry.publish and not can_manage:
         raise Http404
     return HttpResponse(bytes(entry.photo), content_type="image/jpeg")
 

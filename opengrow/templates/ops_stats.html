@@ -2,7 +2,7 @@
 <div class="wrap page ops-page">
   <p class="crumb"><a href="{% url 'home' %}">首页</a> / 运营统计</p>
   <h1>公测统计</h1>
-  <p class="lead">仅统计匿名事件，不展示 IP、设备信息或账号密码。数据保留 14 天窗口。</p>
+  <p class="lead">仅统计匿名事件，不展示 IP、设备信息或账号密码。报表展示最近 14 天；原始匿名事件需按保留策略定期清理。</p>
   <div class="ops-cards">
     <div><b>{{ stats.visitors }}</b><span>匿名访客</span></div><div><b>{{ stats.pageviews }}</b><span>页面访问</span></div>
     <div><b>{{ stats.crop_views }}</b><span>作物浏览</span></div><div><b>{{ stats.map_views }}</b><span>地图使用</span></div>

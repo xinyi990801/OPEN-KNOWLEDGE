@@ -268,8 +268,8 @@ class DiaryPhotoField(ObservationPhotoField):
 
 class GardenDiaryForm(forms.ModelForm):
     photo = DiaryPhotoField()
-    publish = forms.BooleanField(label="公开到知识共创", required=False, initial=True,
-                                 help_text="公开后照片和记录会出现在知识共创页。")
+    publish = forms.BooleanField(label="公开到知识共创", required=False, initial=False,
+                                 help_text="默认仅自己可见；勾选后记录会出现在知识共创页。")
 
     class Meta:
         from .models import GardenDiary
@@ -299,7 +299,8 @@ class DiaryEntryForm(forms.Form):
     notes = forms.CharField(label="这一步记录了什么", required=False,
                             widget=forms.Textarea(attrs={"rows": 3, "placeholder": "例如：今天追肥，用了成熟堆肥 100g/盆；叶片颜色……"}))
     photo = DiaryPhotoField()
-    publish = forms.BooleanField(label="同步上传到知识共创", required=False, initial=True)
+    publish = forms.BooleanField(label="同步上传到知识共创", required=False, initial=False,
+                                 help_text="仅公开日记可用；私密日记不会公开这条记录。")
 
     def clean(self):
         cleaned = super().clean()

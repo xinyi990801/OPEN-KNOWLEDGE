@@ -106,11 +106,21 @@
         root.appendChild(line);
       }
     }).then(function (canvas) {
+      var dataUrl = canvas.toDataURL('image/png');
       var link = document.createElement('a');
       link.download = '知耕-{{ crop.name }}-种植方案.png';
-      link.href = canvas.toDataURL('image/png');
+      link.href = dataUrl;
       link.click();
-      if (status) status.textContent = '已生成图片，查看浏览器下载。';
+      var preview = document.getElementById('plan-image-preview');
+      if (!preview) {
+        preview = document.createElement('img');
+        preview.id = 'plan-image-preview';
+        preview.alt = '知耕种植方案图片，可长按保存';
+        preview.style.cssText = 'display:block;width:min(100%,520px);margin:12px 0;border:1px solid #d1d8c4;border-radius:8px;background:#fbfaf4';
+        if (status && status.parentNode) status.parentNode.insertBefore(preview, status.nextSibling);
+      }
+      preview.src = dataUrl;
+      if (status) status.textContent = '图片已生成。若没有自动下载，可长按下方图片保存。';
     }).catch(function () {
       if (status) status.textContent = '图片生成失败，请刷新后再试。';
     }).finally(function () { button.disabled = false; });

@@ -103,3 +103,52 @@ class FeedbackAndAnalyticsTests(TestCase):
         self.assertTrue(AnalyticsEvent.objects.filter(kind=AnalyticsEvent.Kind.PAGE_VIEW).exists())
         self.assertTrue(AnalyticsEvent.objects.filter(kind=AnalyticsEvent.Kind.CROP_VIEW, crop_key=crop.pk).exists())
         self.assertTrue(all(not event.visitor_hash == "" for event in AnalyticsEvent.objects.all()))
+
+
+class DiaryPrivacyTests(TestCase):
+    @classmethod
+    def setUpTestData(cls):
+        call_command("seed_opengrow", stdout=StringIO())
+
+    def _user(self, name):
+        return get_user_model().objects.create_user(name, password="secret123")
+
+    def test_unpublished_entry_hidden_from_public_diary(self):
+        from .models import DiaryEntry, GardenDiary
+        owner = self._user("diary-owner")
+        viewer = self._user("diary-viewer")
+        diary = GardenDiary.objects.create(owner=owner, crop_id="lettuce", planted_on="2026-11-01",
+                                           visibility="public")
+        DiaryEntry.objects.create(diary=diary, occurred_on="2026-11-02", task_title="浇水",
+                                  notes="私密笔记", publish=False)
+        self.client.force_login(viewer)
+        page = self.client.get(reverse("diary_detail", args=[diary.pk]), {"date": "2026-11-02", "task": "浇水"})
+        self.assertNotContains(page, "私密笔记")
+        self.client.force_login(owner)
+        page = self.client.get(reverse("diary_detail", args=[diary.pk]), {"date": "2026-11-02", "task": "浇水"})
+        self.assertContains(page, "私密笔记")
+
+    def test_private_diary_cannot_publish_entry(self):
+        from .models import DiaryEntry, GardenDiary
+        owner = self._user("private-owner")
+        diary = GardenDiary.objects.create(owner=owner, crop_id="lettuce", planted_on="2026-11-01",
+                                           visibility="private")
+        self.client.force_login(owner)
+        self.client.post(reverse("diary_entry_new", args=[diary.pk]), {
+            "occurred_on": "2026-11-02", "task_title": "浇水", "notes": "私密记录", "publish": "on",
+        })
+        entry = DiaryEntry.objects.get(diary=diary)
+        self.assertFalse(entry.publish)
+
+
+class LocationTests(TestCase):
+    @classmethod
+    def setUpTestData(cls):
+        call_command("seed_opengrow", stdout=StringIO())
+
+    def test_one_click_preserves_existing_map_choice(self):
+        self.client.get(reverse("map_region", args=["532900"]))
+        saved = self.client.session.get("quick_location")
+        self.assertTrue(saved)
+        self.client.post(reverse("try_now"))
+        self.assertEqual(self.client.session.get("quick_location"), saved)

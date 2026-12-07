@@ -1,5 +1,5 @@
 {% if weather %}
-<section class="section weather-section"><div class="heading"><div><h2>{{ weather_city|default:weather.city }} · 天气与农事提示</h2><p>7 天模型预报，非官方预警；历史常年值为 2020–2024 月平均。</p></div></div>
+<section class="section weather-section"><div class="heading"><div><h2>{{ weather_city|default:weather.city }} · 天气与农事提示</h2><p>7 天模型预报，非官方预警；历史参考为 2020–2024 年月平均（5 年参考）。</p></div></div>
 {% if weather.error %}<p class="message">{{ weather.error }}</p>
 {% else %}
 {% if weather.alerts %}<div class="actions">{% for alert in weather.alerts %}<span class="pill">{{ alert.label }}</span>{% endfor %}</div>
@@ -7,7 +7,7 @@
 <div class="table-scroll"><table><thead><tr><th>日期</th><th>最高/最低温</th><th>降水</th><th>最大风速</th></tr></thead><tbody>
 {% for day in weather.days %}<tr><td>{{ day.date }}</td><td>{{ day.tmax|default:"—" }} / {{ day.tmin|default:"—" }} ℃</td><td>{{ day.precip|default:"0" }} mm</td><td>{{ day.wind|default:"—" }} km/h</td></tr>{% endfor %}
 </tbody></table></div>
-{% if weather.normals %}<details><summary>历史常年值（2020–2024 平均）</summary>
+{% if weather.normals %}<details><summary>2020–2024 年月平均（5 年参考）</summary>
 <div class="table-scroll"><table><thead><tr><th>月份</th><th>平均气温</th><th>月降水量</th></tr></thead><tbody>
 {% for row in weather.normals %}<tr><td>{{ row.month }} 月</td><td>{{ row.temp_mean|default:"—" }} ℃</td><td>{{ row.precip_mean|default:"—" }} mm</td></tr>{% endfor %}
 </tbody></table></div></details>{% endif %}

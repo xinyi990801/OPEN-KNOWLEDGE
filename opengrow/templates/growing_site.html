@@ -5,7 +5,7 @@
 <dt>雨棚</dt><dd>{{ site.has_rain_shelter|yesno:"有,无" }}</dd>
 <dt>面积</dt><dd>{% if site.area_m2 %}{{ site.area_m2 }} 平方米{% else %}未记录{% endif %}</dd>
 </dl>{% if can_edit %}<a class="outline" href="{% url 'growing_site_edit' site.pk %}">补充地块条件</a>{% endif %}</section></div>
-<aside><section class="panel"><h2>天气数据</h2><p>天气来自 Open-Meteo 模型预报（7 天温度/降水/风速）；历史常年值为 2020–2024 月平均。断网时显示“天气暂不可用”，不影响记录。</p><p class="meta">霜冻、高温、大风按阈值提示；实际以当地气象预警为准。播种和用药前仍建议核对当地预报。</p></section>
+<aside><section class="panel"><h2>天气数据</h2><p>天气来自 Open-Meteo 模型预报（7 天温度/降水/风速）；历史参考为 2020–2024 年月平均（5 年参考）。断网时显示“天气暂不可用”，不影响记录。</p><p class="meta">霜冻、高温、大风按阈值提示；实际以当地气象预警为准。播种和用药前仍建议核对当地预报。</p></section>
 {% include "_weather.html" %}</aside></div></section>
 {% if site.kind == "farm" %}
 <section class="panel" id="soil">

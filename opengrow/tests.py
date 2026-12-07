@@ -579,14 +579,18 @@ class BalconyNationwideTests(TestCase):
         call_command("seed_balcony", stdout=StringIO())
 
     def test_all_provinces_selectable_with_sourced_windows_only(self):
-        self.assertEqual(BalconyCrop.objects.count(), 52)
+        self.assertEqual(BalconyCrop.objects.count(), 63)
         provinces = set(CITY_PROVINCE.values())
         self.assertGreaterEqual(len(provinces), 31)
         # 34 省可选；每省都能拿到完整作物列表（无本省来源时回退通用窗口）
+        source_only = {"daikon", "stem-lettuce", "celery", "potato", "yardlong-bean", "cabbage",
+                       "welsh-onion", "garlic", "napa-cabbage", "broccoli", "cauliflower"}
         for province in provinces:
             rows = balcony_index(province)
-            self.assertEqual(len(rows), 52, province)
-            self.assertTrue(all(row["months"] for row in rows), province)
+            self.assertEqual(len(rows), 63, province)
+            # 11 new crops only have a verified window in their source province;
+            # elsewhere they remain visible but must not invent a generic window.
+            self.assertTrue(all(row["months"] for row in rows if row["key"] not in source_only), province)
         # 只有有出处的省份才建覆盖窗口；不再生成按气候带推算的窗口
         self.assertFalse(BalconyWindow.objects.filter(source="climate-zone").exists())
         checked = BalconyWindow.objects.filter(source="checked")
@@ -645,7 +649,7 @@ class BalconyMapUiTests(TestCase):
         self.assertContains(page, '<svg class="map-svg"')
         self.assertContains(page, 'class="city-node"', count=11)
         self.assertContains(page, "相对位置示意，不是行政边界")
-        self.assertContains(page, "浙江省：52 种阳台作物 — 有本省出处")
+        self.assertContains(page, "浙江省：63 种阳台作物 — 有本省出处")
         self.assertContains(page, "function pickCity")
         # 不含境外瓦片地图或定位 API，避免合规风险
         self.assertNotContains(page, "maps.googleapis")
@@ -655,7 +659,7 @@ class BalconyMapUiTests(TestCase):
     def test_out_of_province_city_hides_zhejiang_map(self):
         page = self.client.get(reverse("balcony"), {"city": "广州", "month": 11, "sun": 2})
         self.assertContains(page, '<svg class="map-svg"')
-        self.assertContains(page, "广东省：52 种阳台作物 — 有本省出处 0 条")
+        self.assertContains(page, "广东省：63 种阳台作物 — 有本省出处 0 条")
         self.assertContains(page, "当前城市不在浙江")
         self.assertContains(page, 'id="balcony-map" open hidden')
         self.assertNotContains(page, 'aria-pressed="true" data-city="广州"')
@@ -672,7 +676,7 @@ class BalconyLiveUpdateTests(TestCase):
                                    {"city": "广州", "month": 11, "sun": 2, "partial": "1"})
         self.assertEqual(response.status_code, 200)
         html = response.content.decode()
-        self.assertIn("广东省：52 种阳台作物 — 有本省出处 0 条", html)
+        self.assertIn("广东省：63 种阳台作物 — 有本省出处 0 条", html)
         self.assertNotIn('<svg class="map-svg"', html)  # 片段不含地图
         self.assertNotIn("balcony-form", html)
         self.assertNotIn("partial=1", html)  # 链接不带冗余参数

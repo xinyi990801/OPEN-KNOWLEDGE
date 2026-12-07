@@ -1,0 +1,4 @@
+{% extends 'base.html' %}{% block title %}我的记录 · 知耕{% endblock %}{% block content %}
+<div class="wrap page"><p class="crumb"><a href="{% url 'mine' %}">我的</a> / 农事记录</p><div class="heading"><div><h1>我的记录</h1><p>{{ diaries|length }} 条农事记录</p></div><a class="outline" href="{% url 'map_explore' %}">去种一茬</a></div>
+{% for diary in diaries %}<a class="protocol-card" href="{% url 'diary_detail' diary.pk %}"><div><strong>{{ diary.crop.name }}</strong><span class="sub">{{ diary.planted_on|date:"Y-m-d" }} 种下{% if diary.city %} · {{ diary.city }}{% endif %} · {% if diary.visibility == 'public' %}公开{% else %}仅自己可见{% endif %}</span></div></a>{% empty %}<p class="empty">还没有记录。去种植地图选一块地，生成方案后点「记录这一茬」。</p>{% endfor %}
+</div>{% endblock %}
