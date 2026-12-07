@@ -291,7 +291,7 @@ def quick_plan(request):
     if step == "result" and crop:
         plan_snapshot = {
             "variant": (variant or {}).get("name") or method_label or "",
-            "variant_steps": list((variant or {}).get("steps") or [])[:8],
+            "variant_steps": [str(step)[:500] for step in ((variant or {}).get("steps") or [])[:12]],
             "container": container_text,
             "setup": setup,
             "scale": scale,

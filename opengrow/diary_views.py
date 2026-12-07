@@ -126,6 +126,8 @@ def diary_new(request):
     crop = get_object_or_404(Crop, pk=(request.GET.get("crop") or request.POST.get("crop") or ""))
     plan_token = (request.GET.get("plan") or request.POST.get("plan") or "").strip()[:80]
     plan_snapshot = _stored_plan(request, plan_token)
+    if plan_token and not plan_snapshot:
+        messages.warning(request, "方案快照已过期或已被新方案替换；这一条日记仍可保存，但不会带当时的方案。")
     planted_on = request.GET.get("planted_on") or timezone.localdate().isoformat()
     initial = {"planted_on": planted_on}
     form = GardenDiaryForm(request.POST or None, request.FILES or None, initial=initial)
