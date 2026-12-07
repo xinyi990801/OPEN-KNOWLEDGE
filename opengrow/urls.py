@@ -59,6 +59,7 @@ urlpatterns = [
     path("growing/guides/", guides.guide_list, name="guide_list"),
     path("growing/guides/<slug:key>/", guides.guide_detail, name="guide_detail"),
     path("mine/diaries/", v.my_diaries, name="my_diaries"),
+    path("keep-account/", v.keep_account, name="keep_account"),
     path("mine/sites/", growing.sites, name="growing_sites"),
     path("mine/sites/new/", growing.site_edit, name="growing_site_new"),
     path("mine/sites/<int:pk>/", growing.site_detail, name="growing_site"),

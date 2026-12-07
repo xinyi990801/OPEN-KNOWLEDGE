@@ -1,0 +1,16 @@
+{% extends 'base.html' %}{% block title %}保留我的记录 · 知耕{% endblock %}{% block content %}
+<div class="wrap page narrow">
+  <p class="crumb"><a href="{% url 'mine' %}">我的</a> / 保留记录</p>
+  <p class="home-kicker">KEEP YOUR GARDEN / 保留记录</p>
+  <h1>给这一茬，<br>留一个正式账号。</h1>
+  <p class="lead">你现在的体验记录会留在原处。设置一个用户名和密码后，换设备或下次打开也能继续。</p>
+  <form class="panel editor auth-form" method="post">{% csrf_token %}
+    {% if form.non_field_errors %}<div class="message">{{ form.non_field_errors }}</div>{% endif %}
+    <div class="auth-field"><label for="{{ form.username.id_for_label }}">{{ form.username.label }}</label>{{ form.username }}{{ form.username.errors }}</div>
+    <div class="auth-field"><label for="{{ form.password1.id_for_label }}">{{ form.password1.label }}</label>{{ form.password1 }}{{ form.password1.errors }}<small>至少 8 位，不要和别的网站共用。</small></div>
+    <div class="auth-field"><label for="{{ form.password2.id_for_label }}">{{ form.password2.label }}</label>{{ form.password2 }}{{ form.password2.errors }}</div>
+    <button class="button">保留记录，创建账号</button>
+  </form>
+  <p class="meta">这一步只把当前体验账号变成正式账号，不会复制或上传你的记录。当前浏览器里的记录会继续属于这个账号。</p>
+</div>
+{% endblock %}

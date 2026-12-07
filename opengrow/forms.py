@@ -331,3 +331,42 @@ class FeedbackForm(forms.ModelForm):
         if len(value) < 5:
             raise forms.ValidationError("请至少写 5 个字，方便我们定位问题。")
         return value
+
+
+class KeepAccountForm(forms.Form):
+    """Turn the current guest session into a normal login without losing records."""
+    username = forms.CharField(
+        label="用户名", max_length=150,
+        widget=forms.TextInput(attrs={"autocomplete": "username", "placeholder": "以后用来登录"}))
+    password1 = forms.CharField(
+        label="设置密码", min_length=8,
+        widget=forms.PasswordInput(attrs={"autocomplete": "new-password"}))
+    password2 = forms.CharField(
+        label="再输一次", min_length=8,
+        widget=forms.PasswordInput(attrs={"autocomplete": "new-password"}))
+
+    def __init__(self, *args, user=None, **kwargs):
+        self.user = user
+        super().__init__(*args, **kwargs)
+
+    def clean_username(self):
+        value = (self.cleaned_data.get("username") or "").strip()
+        if len(value) < 3:
+            raise forms.ValidationError("用户名至少 3 个字符。")
+        from django.contrib.auth import get_user_model
+        if get_user_model().objects.exclude(pk=getattr(self.user, "pk", None)).filter(username=value).exists():
+            raise forms.ValidationError("这个用户名已经被占用，换一个。")
+        return value
+
+    def clean(self):
+        cleaned = super().clean()
+        one, two = cleaned.get("password1"), cleaned.get("password2")
+        if one and two and one != two:
+            self.add_error("password2", "两次密码不一致。")
+        if one:
+            from django.contrib.auth.password_validation import validate_password
+            try:
+                validate_password(one, self.user)
+            except forms.ValidationError as error:
+                self.add_error("password1", error)
+        return cleaned

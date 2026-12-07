@@ -788,6 +788,25 @@ def mine(request):
 
 
 @login_required
+def keep_account(request):
+    from django.contrib.auth import update_session_auth_hash
+    if not getattr(request.user, "guest_profile", None):
+        messages.info(request, "你已经在使用正式账号。")
+        return redirect("mine")
+    form = forms.KeepAccountForm(request.POST or None, user=request.user)
+    if request.method == "POST" and form.is_valid():
+        user = request.user
+        user.username = form.cleaned_data["username"]
+        user.set_password(form.cleaned_data["password1"])
+        user.save(update_fields=["username", "password"])
+        GuestProfile.objects.filter(user=user).delete()
+        update_session_auth_hash(request, user)
+        messages.success(request, "体验记录已保留，之后可以用新账号登录。")
+        return redirect("mine")
+    return render(request, "keep_account.html", {"form": form})
+
+
+@login_required
 def my_diaries(request):
     from .models import GardenDiary
     rows = GardenDiary.objects.filter(owner=request.user).select_related("crop").order_by("-planted_on", "-pk")

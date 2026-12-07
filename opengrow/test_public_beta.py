@@ -168,3 +168,33 @@ class LocationTests(TestCase):
         self.assertTrue(saved)
         self.client.post(reverse("try_now"))
         self.assertEqual(self.client.session.get("quick_location"), saved)
+
+
+class KeepGuestAccountTests(TestCase):
+    @classmethod
+    def setUpTestData(cls):
+        call_command("seed_opengrow", stdout=StringIO())
+
+    def test_guest_can_keep_records_with_a_real_login(self):
+        from .models import GuestProfile, GrowingSite
+        client = Client()
+        client.post(reverse("try_now"))
+        user = get_user_model().objects.get(pk=client.session["_auth_user_id"])
+        site = GrowingSite.objects.create(owner=user, kind=GrowingSite.Kind.BALCONY,
+                                          name="保留测试地块", province="云南省", city="大理市")
+        response = client.post(reverse("keep_account"), {
+            "username": "my-real-garden",
+            "password1": "a-strong-test-password-2026",
+            "password2": "a-strong-test-password-2026",
+        })
+        self.assertRedirects(response, reverse("mine"), fetch_redirect_response=False)
+        user.refresh_from_db()
+        self.assertEqual(user.username, "my-real-garden")
+        self.assertTrue(user.check_password("a-strong-test-password-2026"))
+        self.assertFalse(GuestProfile.objects.filter(user=user).exists())
+        self.assertTrue(GrowingSite.objects.filter(pk=site.pk, owner=user).exists())
+
+    def test_regular_user_cannot_open_keep_account(self):
+        user = get_user_model().objects.create_user("regular", password="secret123")
+        self.client.force_login(user)
+        self.assertRedirects(self.client.get(reverse("keep_account")), reverse("mine"))
