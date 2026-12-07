@@ -27,6 +27,7 @@ urlpatterns = [
     path("try/", v.try_now, name="try_now"),
     path("feedback/", v.feedback, name="feedback"),
     path("beta/", v.public_beta, name="public_beta"),
+    path("how-to/", v.how_to, name="how_to"),
     path("ops/stats/", v.ops_stats, name="ops_stats"),
     path("map/", map_views.explore, name="map_explore"),
     path("map/api/children/<str:code>/", map_views.api_children, name="map_children"),

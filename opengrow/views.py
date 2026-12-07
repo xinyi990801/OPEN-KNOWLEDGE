@@ -713,6 +713,10 @@ def public_beta(request):
     return render(request, "public_beta.html")
 
 
+def how_to(request):
+    return render(request, "how_to.html")
+
+
 @ensure_csrf_cookie
 def feedback(request):
     initial = {"kind": request.GET.get("kind", Feedback.Kind.FEEDBACK)}

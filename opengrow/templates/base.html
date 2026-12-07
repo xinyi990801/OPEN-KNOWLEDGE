@@ -11,5 +11,5 @@
 {% if user.is_authenticated and user.guest_profile %}<div class="wrap guest-banner" role="status">当前是独立体验空间：这里的地块、方案和记录只属于这个浏览器，不会和其他体验者共用。<a href="{% url 'public_beta' %}">了解公测说明</a></div>{% endif %}
 {% for message in messages %}<div class="wrap message" role="status">{{ message }}</div>{% endfor %}
 <main>{% block content %}{% endblock %}</main>
-<footer><div class="wrap foot"><div><a class="brand" href="{% url 'home' %}">知耕 <small>OpenGrow</small></a><p>身土不二，因地适种。开放公测中，农业内容仅供家庭园艺参考。</p></div><div class="foot-links"><a href="{% url 'public_beta' %}">公测与隐私</a><a href="{% url 'feedback' %}">反馈 / 纠错</a><a href="{% url 'sources' %}">资料来源</a>{% if user.is_staff %}<a href="{% url 'ops_stats' %}">运营统计</a>{% endif %}</div></div></footer>
+<footer><div class="wrap foot"><div><a class="brand" href="{% url 'home' %}">知耕 <small>OpenGrow</small></a><p>身土不二，因地适种。开放公测中，农业内容仅供家庭园艺参考。</p></div><div class="foot-links"><a href="{% url 'how_to' %}">新手指南</a><a href="{% url 'public_beta' %}">公测与隐私</a><a href="{% url 'feedback' %}">反馈 / 纠错</a><a href="{% url 'sources' %}">资料来源</a>{% if user.is_staff %}<a href="{% url 'ops_stats' %}">运营统计</a>{% endif %}</div></div></footer>
 </body></html>

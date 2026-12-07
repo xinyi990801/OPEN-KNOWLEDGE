@@ -170,3 +170,13 @@
   .field-journal .fj-map .atlas-intro .atlas-kicker{font-size:.68rem;margin-bottom:3px}
   .field-journal .fj-map .atlas-intro .atlas-lead{font-size:.8rem;line-height:1.62;margin:0}
 }
+
+/* Start-here guide */
+.howto-page{max-width:920px}.howto-page h1{font-size:clamp(2.2rem,6vw,3.7rem)}
+.howto-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:30px 0}
+.howto-step{padding:18px;border:1px solid var(--line);border-radius:12px;background:var(--fj-paper) repeat,var(--surface)}
+.howto-step>span{font-family:var(--fj-serif);font-size:2rem;color:#a85c3e;line-height:1}.howto-step h2{font-size:1.3rem;margin:8px 0 6px}.howto-step p{font-size:.86rem;line-height:1.78;color:#62765e;margin:0 0 10px}.howto-step a{font-size:.82rem}
+.howto-section{margin:28px 0;padding:22px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}.howto-section h2{font-size:1.45rem;margin-bottom:12px}.howto-methods{display:grid;gap:12px;margin:0}.howto-methods div{padding-top:10px;border-top:1px solid var(--line)}.howto-methods dt{font-family:var(--fj-serif);font-size:1.08rem;color:var(--forest);font-weight:700}.howto-methods dd{margin:4px 0 0;font-size:.86rem;line-height:1.75;color:#62765e}
+.howto-section details{border-top:1px solid var(--line);padding:11px 0}.howto-section details:first-of-type{border-top:0}.howto-section summary{cursor:pointer;font-weight:650;color:var(--forest);min-height:32px}.howto-section details p{font-size:.86rem;line-height:1.8;color:#62765e;margin:7px 0 0}
+.howto-cta{display:flex;gap:10px;flex-wrap:wrap;margin:24px 0}.howto-cta form{margin:0}
+@media(max-width:760px){.howto-steps{grid-template-columns:1fr;gap:8px}.howto-step{display:grid;grid-template-columns:36px 1fr;column-gap:10px;padding:13px}.howto-step>span{grid-row:1/4;font-size:1.65rem}.howto-step h2{grid-column:2;margin:0}.howto-step p{grid-column:2}.howto-step a{grid-column:2}.howto-section{padding:15px;margin:18px 0}.howto-cta{display:grid;grid-template-columns:1fr}.howto-cta .button{width:100%}}

@@ -1,0 +1,31 @@
+{% extends 'base.html' %}{% block title %}第一次来 · 知耕 OpenGrow{% endblock %}{% block content %}
+<div class="wrap page narrow howto-page">
+  <p class="crumb"><a href="{% url 'home' %}">首页</a> / 第一次来</p>
+  <p class="home-kicker">START HERE / 3 分钟上手</p>
+  <h1>不用先学种菜，<br>先走完一次。</h1>
+  <p class="lead">知耕不是让你一次读完所有农业知识，而是把“这块地、这一季、这一种作物”的下一步找出来。第一次来，按这三步走就够了。</p>
+
+  <section class="howto-steps">
+    <article class="howto-step"><span>01</span><h2>先看你在哪里</h2><p>在地图上选省、市、区县，或直接搜索家乡。系统会把行政区、气候参考和当季作物接起来；没有本地资料时会明确说明。</p><a href="{% url 'map_explore' %}">打开种植地图 →</a></article>
+    <article class="howto-step"><span>02</span><h2>再选一个作物</h2><p>看当季推荐，也可以直接搜作物名。每个作物页会先回答：什么时候种、种在哪、怎么种、怎么养护、来源是什么。</p><a href="{% url 'crops' %}">打开作物图鉴 →</a></article>
+    <article class="howto-step"><span>03</span><h2>最后记录一茬</h2><p>从选地、选种法、堆肥到种植记录，走完一次真实流程。记录可以只留给自己，也可以选择公开到知识共创。</p><a href="{% url 'home' %}">回首页一键体验 →</a></article>
+  </section>
+
+  <section class="howto-section"><h2>三种种法，不用混着做</h2>
+    <dl class="howto-methods">
+      <div><dt>科证法</dt><dd>按公开技术指导、标准、论文或地方规范整理的种植协议，保留原文依据和版本。</dd></div>
+      <div><dt>自种法</dt><dd>你自己或社区成员实际使用、修改过的做法。可以复制、补充，也可以只留给自己。</dd></div>
+      <div><dt>补充法</dt><dd>针对某个作物补上的可查来源做法；没找到可靠来源时，我们宁可空着，不用通用模板冒充。</dd></div>
+    </dl>
+  </section>
+
+  <section class="howto-section"><h2>第一次用，常见问题</h2>
+    <details><summary>需要注册吗？</summary><p>不需要。首页「一键体验」会创建一个只属于当前浏览器的独立体验空间；想长期保存再创建账号。</p></details>
+    <details><summary>我的种植记录别人能看到吗？</summary><p>地块、方案和可编辑记录只属于你的账号。日记可以选择公开到知识共创；公开的是内容，不是编辑权限。</p></details>
+    <details><summary>为什么有些作物没有种法？</summary><p>知耕先核对来源，再写方法。没有可靠来源的作物会明确显示空状态，不会用通用模板硬凑。</p></details>
+    <details><summary>发现内容有误怎么办？</summary><p>到 <a href="{% url 'feedback' %}">反馈与纠错</a> 写清作物名、页面位置和问题。手机问题也可以一起反馈。</p></details>
+  </section>
+
+  <div class="howto-cta"><form method="post" action="{% url 'try_now' %}">{% csrf_token %}<button class="button" type="submit">一键体验，不用注册</button></form><a class="outline" href="{% url 'public_beta' %}">先看公测与隐私说明</a></div>
+</div>
+{% endblock %}
