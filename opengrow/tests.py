@@ -793,6 +793,10 @@ class XjdaoIntegrationTests(TestCase):
         user = get_user_model().objects.create_user("dao-demo", password="pass12345")
         self.client.force_login(user)
         version = Version.objects.first()
+        document = dict(version.document)
+        document["licensing"] = {**document.get("licensing", {}), "redistribution_allowed": True}
+        version.document = document
+        version.save(update_fields=["document"])
         with mock.patch.dict(os.environ, {"XJDAO_CLIENT_ID": "", "XJDAO_CLIENT_SECRET": "",
                                           "XJDAO_REDIRECT_URI": ""}, clear=False):
             response = self.client.get(reverse("xjdao_share", args=[version.protocol_id, version.number]))

@@ -7,7 +7,7 @@ services:
     startCommand: gunicorn opengrow.wsgi:application --bind 0.0.0.0:$PORT
     envVars:
       - key: OPENGROW_DEBUG
-        value: "1"
+        value: "0"
       - key: OPENGROW_SECRET_KEY
         generateValue: true
       - key: OPENGROW_HOSTS

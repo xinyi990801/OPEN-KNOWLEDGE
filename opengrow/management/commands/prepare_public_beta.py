@@ -26,6 +26,7 @@ class Command(BaseCommand):
         user.is_active = True
         if password:
             user.set_password(password)
+        user.groups.clear()
         user.save()
         permission = Permission.objects.get(codename="view_ops_stats")
         user.user_permissions.set([permission])
