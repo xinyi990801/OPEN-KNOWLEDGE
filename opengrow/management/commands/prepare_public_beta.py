@@ -22,4 +22,10 @@ class Command(BaseCommand):
         user.is_active = True
         user.set_password(options["password"])
         user.save()
+        # The old shared review account must not remain a usable public login.
+        demo = User.objects.filter(username="demo").first()
+        if demo and not demo.is_staff:
+            demo.is_active = False
+            demo.set_unusable_password()
+            demo.save(update_fields=["is_active", "password"])
         self.stdout.write(("创建" if created else "更新") + "内部运营账号：beta-ops")
