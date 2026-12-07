@@ -105,3 +105,60 @@
   .quick-page .zg-atlas .zg-rec-grid .zg-crop-details{padding:0 2px!important}
   .quick-page .zg-atlas .zg-rec-grid .zg-select-arrow{top:10px!important;right:8px!important}
 }
+
+/* Mobile-first refinements: most public-beta visitors arrive on a phone. */
+.top .account{display:flex;align-items:center;gap:7px;flex-wrap:nowrap}
+.top .account form{margin:0}
+@media(max-width:760px){
+  .top .nav{padding:9px 0 6px;gap:6px}
+  .top .account{margin-left:auto;gap:5px}
+  .top .account .outline,.top .account button{min-height:34px;padding:5px 9px;font-size:.74rem;line-height:1.2}
+  .top .account .guest-chip{display:none}
+  .nav nav{scrollbar-width:none}
+  .nav nav::-webkit-scrollbar{display:none}
+  .field-journal .page{padding-top:22px;padding-bottom:30px}
+  .field-journal .page > h1,.field-journal h1{font-size:clamp(1.95rem,8.8vw,2.7rem)}
+  .field-journal .lead{font-size:.9rem;line-height:1.78}
+  .field-journal input,.field-journal select,.field-journal textarea{font-size:16px}
+  .mine-grid{gap:8px;margin-top:12px}
+  .mine-card{display:grid;grid-template-columns:32px minmax(0,1fr) auto;grid-template-rows:auto;align-items:center;gap:2px 9px;min-height:0;padding:11px 12px}
+  .mine-card>span{grid-column:1;grid-row:1;font-size:.65rem}
+  .mine-card h2{grid-column:2;grid-row:1;font-size:1.18rem;margin:0}
+  .mine-card p{display:none}
+  .mine-card strong{grid-column:3;grid-row:1;margin:0;align-self:center;font-size:.72rem;white-space:nowrap}
+  .mine-page .section{margin-top:24px}
+  .mine-more{margin-top:12px}
+  .fj-crop .crop-info-tabs{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;padding-bottom:3px;scrollbar-width:none}
+  .fj-crop .crop-info-tabs::-webkit-scrollbar{display:none}
+  .fj-crop .crop-info-tabs a{flex:0 0 auto}
+  .fj-crop .crop-info-tabs::-webkit-overflow-scrolling:touch
+  .crop-hero{padding:14px}
+  .crop-hero h1{font-size:clamp(2.2rem,9vw,3rem)}
+  .field-journal .fj-home .home-manifesto{padding-top:14px;padding-bottom:8px}
+  .field-journal .fj-home .home-manifesto h1{font-size:clamp(2.55rem,10.8vw,3.35rem);margin-bottom:14px}
+  .beta-topline{margin-bottom:12px}
+  .beta-actions{margin-top:14px}
+  .beta-note{font-size:.74rem}
+  .field-journal .fj-map .atlas-intro{padding:14px 12px 84px}
+  .field-journal .fj-map .atlas-intro h1{font-size:2.25rem}
+  .field-journal .fj-map .atlas-detail{padding:14px}
+  .field-journal .fj-map .atlas-map{height:390px}
+  .field-journal > footer{padding-bottom:env(safe-area-inset-bottom)}
+  .field-journal > footer .foot{padding:18px 0;border-radius:0}
+  .field-journal > footer .foot-links{gap:8px 12px}
+  .field-journal > footer .foot-links a{font-size:.76rem}
+  .field-journal .panel{padding:14px}
+  .field-journal .section{margin:24px 0}
+  .field-journal .heading{margin-bottom:12px}
+  .field-journal .heading :is(h1,h2){font-size:1.45rem}
+  .community-page .panel{padding:14px}
+  .feedback-grid{gap:12px}
+  .feedback-form textarea{min-height:120px}
+  .ops-cards{gap:8px}.ops-cards b{font-size:1.55rem}
+  .fj-community>.heading:first-child{padding:12px 0 68px;background-size:auto 66px}
+}
+@media(max-width:390px){
+  .top .account .outline,.top .account button{padding:5px 7px;font-size:.7rem}
+  .top .brand{font-size:1.05rem}
+  .top .nav nav a{font-size:.82rem}
+}

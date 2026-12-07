@@ -706,7 +706,6 @@ def try_now(request):
     request.session["quick_location"] = {
         "city": "大理", "province": "云南省", "county": "大理市", "region_code": "532901"}
     analytics.record(request, AnalyticsEvent.Kind.GUEST_START)
-    messages.info(request, "已进入独立体验空间。这里的记录只属于当前浏览器，不会和别人的记录混在一起。")
     return redirect("quick_plan")
 
 

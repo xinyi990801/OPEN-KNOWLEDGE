@@ -1,18 +1,8 @@
-{% extends 'base.html' %}{% block title %}乡建 DAO 未配置 · 知耕{% endblock %}{% block content %}
-<div class="wrap page">
-  <h1>乡建 DAO（xjdao）尚未配置</h1>
-  <p class="lead">接入代码已就绪，部署时需要向 xjdao 管理员登记客户端并注入服务端凭证。</p>
-  <section class="panel">
-    <h2>需要配置的服务端变量</h2>
-    <ul>
-      <li><code>XJDAO_FRONTEND_ORIGIN</code>（默认 https://xjdao.net）</li>
-      <li><code>XJDAO_API_ORIGIN</code>（默认 https://xjdao.net）</li>
-      <li><code>XJDAO_CLIENT_ID</code> / <code>XJDAO_CLIENT_SECRET</code>（向管理员登记后获得）</li>
-      <li><code>XJDAO_REDIRECT_URI</code>：当前应用回调，登记时使用 <code>{{ redirect_uri|default:"https://你的域名/auth/xjdao/callback" }}</code></li>
-      <li><code>OPENGROW_PUBLIC_BASE_URL</code>：可选，HTTPS 公网地址；用于生成可分享的文章链接</li>
-    </ul>
-    <p>登记时申请的 scope：<code>identity profile posts:write</code>。登记完成后重启应用即可使用。</p>
-  </section>
-  <p><a class="button" href="/">返回首页</a></p>
+{% extends 'base.html' %}{% block title %}乡建社区暂未开放 · 知耕{% endblock %}{% block content %}
+<div class="wrap page narrow">
+  <p class="crumb"><a href="{% url 'home' %}">首页</a> / 乡建社区</p>
+  <h1>乡建社区发布暂未开放</h1>
+  <p class="lead">这部分还在配置中。你仍然可以在知耕里记录自己的种植，并把有用的经验留到知识共创。</p>
+  <div class="actions"><a class="button" href="{% url 'community' %}">回知识共创</a><a class="outline" href="{% url 'feedback' %}">反馈问题</a></div>
 </div>
 {% endblock %}

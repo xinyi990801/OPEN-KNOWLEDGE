@@ -772,9 +772,8 @@ class XjdaoIntegrationTests(TestCase):
                                           "XJDAO_REDIRECT_URI": ""}, clear=False):
             response = self.client.get(reverse("xjdao_start"))
             self.assertEqual(response.status_code, 503)
-            self.assertContains(response, "尚未配置", status_code=503)
-            self.assertContains(response, "XJDAO_CLIENT_ID", status_code=503)
-
+            self.assertContains(response, "暂未开放", status_code=503)
+    
     def test_share_requires_login(self):
         from .models import Version
         version = Version.objects.first()
