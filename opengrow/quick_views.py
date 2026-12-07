@@ -172,8 +172,9 @@ def quick_plan(request):
     yard_note = ""
     if step == "crop" and scene == "yard":
         yard_data = yard.summary(city, month)
-        recommendation_groups = [{"label": "小院/社区推荐（室外）", "items": yard_data["items"]}]
-        recommendations = yard_data["items"]
+        visible_items = [item for item in yard_data["items"] if is_visible(item.get("key", ""))]
+        recommendation_groups = [{"label": "小院/社区推荐（室外）", "items": visible_items}]
+        recommendations = visible_items
         yard_note = yard_data["note"]
     elif step == "crop":
         ranked, _, _ = rank_crops(city, month, int(sun), True, mode="easy", goals=set())
@@ -187,6 +188,8 @@ def quick_plan(request):
         }
         for item in ranked:
             obj = Crop.objects.filter(pk=item["key"]).first()
+            if obj and not is_visible(obj.pk):
+                continue
             if not obj:
                 continue
             if obj.pk in COMMON_VEGETABLES:
