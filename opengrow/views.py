@@ -1,6 +1,7 @@
 import csv
 import io
 import json
+import uuid
 from functools import lru_cache
 
 import yaml
@@ -18,6 +19,8 @@ from django.http import Http404, HttpResponse
 from django.shortcuts import get_object_or_404, redirect, render
 from django.urls import reverse
 from django.views.decorators.http import require_POST, require_safe
+from django.views.decorators.csrf import ensure_csrf_cookie
+from django.contrib.auth import get_user_model
 
 from django.utils import timezone
 from . import weather
@@ -25,9 +28,13 @@ from . import forms
 from .crop_catalogs import (CATALOGS, CATEGORY_GROUP_MEMBERS, CATEGORY_GROUPS, FLOWER_GROUPS,
                             catalog_keys, flower_group_key, gardening_scope)
 from .crop_visibility import visible_qs, is_visible
+from . import analytics
 from .intake import MAX_BYTES, parse_document, register_document
 from .closure import record as ledger_record
-from .models import CommunityHelpReply, CommunityHelpRequest, Contribution, Crop, Evidence, Favorite, Intake, Method, Protocol, ProtocolSourceScan, Source, Version, LearningActivity, LearningObservation, GrowingSite, GrowingCycle, Trial, TrialPhoto, TrialWorseningDetail
+from .models import (CommunityHelpReply, CommunityHelpRequest, Contribution, Crop, Evidence, Favorite, Feedback,
+                     GuestProfile, Intake, Method, Protocol, ProtocolSourceScan, Source, Version, LearningActivity,
+                     LearningObservation, GrowingSite, GrowingCycle, Trial, TrialPhoto, TrialWorseningDetail,
+                     AnalyticsEvent)
 from .protocols import (
     EDITABLE, FIELD_LABELS, SECTION_LABELS, STATUS, can_copy, can_view, empty_document,
     review_supplement, save_version, submit_supplement,
@@ -194,10 +201,19 @@ def crop_detail(request, key):
         raise Http404
     from .method_variants import for_crop as planting_variants
     crop = get_object_or_404(Crop, pk=key)
+    analytics.record(request, AnalyticsEvent.Kind.CROP_VIEW, crop_key=crop.pk)
     methods = Method.objects.all()
-    method = get_object_or_404(Method, pk=request.GET["method"]) if request.GET.get("method") else methods.filter(pk="scientific").first()
     # 科证法协议不分阳台/大田：作物页展示该作物全部公开/预览协议。
     all_versions, region = filter_region(public_latest().filter(protocol__crop=crop), request)
+    available_methods = set(all_versions.values_list("protocol__method_id", flat=True))
+    requested_method = request.GET.get("method")
+    if requested_method:
+        method = get_object_or_404(Method, pk=requested_method)
+    else:
+        # 默认落到三类方法里第一个有内容的；三类都有时默认科证法。
+        selected_key = next((key for key in ("scientific", "personal", "supplement")
+                             if key in available_methods), "scientific")
+        method = methods.get(pk=selected_key)
     research = ProtocolSourceScan.objects.filter(crop=crop).first()
     registry_candidates, guides = [], []
     if research:
@@ -660,12 +676,79 @@ def sources(request):
     return render(request, "sources.html", {"sources": rows, "q": q})
 
 
+def _safe_next(value):
+    value = (value or "").strip()
+    return value if value.startswith("/") and not value.startswith("//") else ""
+
+
+def _guest_site_for(user):
+    return GrowingSite.objects.filter(owner=user).order_by("pk").first()
+
+
+@require_POST
+def try_now(request):
+    """一键体验：创建一次性账号并建立独立的浏览器会话。
+
+    Every click creates a fresh user. Guests never share records with each
+    other or with the internal demo account.
+    """
+    if request.user.is_authenticated:
+        if getattr(request.user, "guest_profile", None):
+            return redirect("quick_plan")
+        return redirect("mine")
+    User = get_user_model()
+    username = f"guest-{uuid.uuid4().hex[:14]}"
+    user = User.objects.create_user(username=username, password=None)
+    user.set_unusable_password()
+    user.save(update_fields=["password"])
+    GuestProfile.objects.create(user=user)
+    login(request, user, backend="django.contrib.auth.backends.ModelBackend")
+    request.session["quick_location"] = {
+        "city": "大理", "province": "云南省", "county": "大理市", "region_code": "532901"}
+    analytics.record(request, AnalyticsEvent.Kind.GUEST_START)
+    messages.info(request, "已进入独立体验空间。这里的记录只属于当前浏览器，不会和别人的记录混在一起。")
+    return redirect("quick_plan")
+
+
+def public_beta(request):
+    return render(request, "public_beta.html")
+
+
+@ensure_csrf_cookie
+def feedback(request):
+    initial = {"kind": request.GET.get("kind", Feedback.Kind.FEEDBACK)}
+    if initial["kind"] not in Feedback.Kind.values:
+        initial["kind"] = Feedback.Kind.FEEDBACK
+    form = forms.FeedbackForm(request.POST or None, initial=initial)
+    if request.method == "POST" and form.is_valid():
+        item = form.save(commit=False)
+        if request.user.is_authenticated:
+            item.user = request.user
+        item.page_url = (request.POST.get("page_url") or request.GET.get("page") or "")[:300]
+        item.save()
+        analytics.record(request, AnalyticsEvent.Kind.FEEDBACK, path=item.page_url)
+        messages.success(request, "已收到。谢谢你把问题写具体，我们会按类型处理。")
+        return redirect("feedback")
+    return render(request, "feedback.html", {"form": form})
+
+
+@staff_member_required
+def ops_stats(request):
+    stats = analytics.summary(14)
+    names = dict(Crop.objects.filter(pk__in=[row["crop_key"] for row in stats["top_crops"]]).values_list("pk", "name"))
+    for row in stats["top_crops"]:
+        row["name"] = names.get(row["crop_key"], row["crop_key"])
+    return render(request, "ops_stats.html", {"stats": stats,
+                                               "feedback_recent": Feedback.objects.all()[:12]})
+
+
 def signup(request):
     if request.user.is_authenticated:
         return redirect("mine")
     form = UserCreationForm(request.POST or None)
     if request.method == "POST" and form.is_valid():
         login(request, form.save())
+        analytics.record(request, AnalyticsEvent.Kind.REGISTRATION)
         return redirect("mine")
     return render(request, "form.html", {"form": form, "title": "创建知耕账户", "submit": "创建账户"})
 
@@ -859,6 +942,7 @@ def knowledge_references(request):
     return render(request, "knowledge_references.html")
 
 
+@staff_member_required
 def dao_points(request):
     from django.contrib.auth import get_user_model
     from .models import ContributorLedger

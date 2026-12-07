@@ -1,0 +1,18 @@
+{% extends 'base.html' %}{% block title %}运营统计 · 知耕 OpenGrow{% endblock %}{% block content %}
+<div class="wrap page ops-page">
+  <p class="crumb"><a href="{% url 'home' %}">首页</a> / 运营统计</p>
+  <h1>公测统计</h1>
+  <p class="lead">仅统计匿名事件，不展示 IP、设备信息或账号密码。数据保留 14 天窗口。</p>
+  <div class="ops-cards">
+    <div><b>{{ stats.visitors }}</b><span>匿名访客</span></div><div><b>{{ stats.pageviews }}</b><span>页面访问</span></div>
+    <div><b>{{ stats.crop_views }}</b><span>作物浏览</span></div><div><b>{{ stats.map_views }}</b><span>地图使用</span></div>
+    <div><b>{{ stats.registrations }}</b><span>注册</span></div><div><b>{{ stats.guest_starts }}</b><span>一键体验</span></div>
+    <div><b>{{ stats.plans }}</b><span>方案生成</span></div><div><b>{{ stats.feedback }}</b><span>反馈</span></div>
+  </div>
+  <div class="detail-grid">
+    <section class="panel"><h2>最近 14 天</h2><div class="table-scroll"><table><thead><tr><th>日期</th><th>访客</th><th>访问</th><th>作物</th><th>地图</th><th>方案</th></tr></thead><tbody>{% for row in stats.days %}<tr><td>{{ row.day|date:"m-d" }}</td><td>{{ row.visitors }}</td><td>{{ row.pageviews }}</td><td>{{ row.crops }}</td><td>{{ row.maps }}</td><td>{{ row.plans }}</td></tr>{% endfor %}</tbody></table></div></section>
+    <aside class="panel"><h2>热门作物</h2>{% for row in stats.top_crops %}<p><a href="{% url 'crop' row.crop_key %}">{{ row.name|default:row.crop_key }}</a><span class="sub"> · {{ row.count }} 次</span></p>{% empty %}<p class="empty">还没有作物浏览数据。</p>{% endfor %}</aside>
+  </div>
+  <section class="panel"><h2>最近反馈</h2>{% for item in feedback_recent %}<article class="ops-feedback"><strong>{{ item.get_kind_display }}</strong><span class="sub"> · {{ item.created_at|date:"m-d H:i" }}{% if item.page_url %} · {{ item.page_url }}{% endif %}</span><p>{{ item.message|linebreaksbr }}</p>{% if item.contact %}<p class="sub">联系：{{ item.contact }}</p>{% endif %}</article>{% empty %}<p class="empty">还没有反馈。</p>{% endfor %}</section>
+</div>
+{% endblock %}

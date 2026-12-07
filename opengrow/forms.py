@@ -5,7 +5,8 @@ from django import forms
 from PIL import Image, ImageOps, UnidentifiedImageError
 from django.utils import timezone
 
-from .models import CommunityMethod, CompostApplication, CompostBatch, Crop, GrowingCycle, GrowingSite, Method, Source, Trial
+from .models import (CommunityMethod, CompostApplication, CompostBatch, Crop, Feedback, GrowingCycle, GrowingSite,
+                     Method, Source, Trial)
 from .protocols import EDITABLE, FIELD_LABELS
 
 
@@ -305,3 +306,21 @@ class DiaryEntryForm(forms.Form):
         if not (cleaned.get("notes") or cleaned.get("photo")):
             raise forms.ValidationError("写一点记录或上传一张照片再保存。")
         return cleaned
+
+
+class FeedbackForm(forms.ModelForm):
+    class Meta:
+        model = Feedback
+        fields = ["kind", "message", "contact"]
+        widgets = {
+            "message": forms.Textarea(attrs={"rows": 5, "maxlength": 4000,
+                                             "placeholder": "哪里不好用、哪条知识有误、你希望增加什么？"}),
+            "contact": forms.TextInput(attrs={"placeholder": "选填，方便回访；不会公开"}),
+        }
+        labels = {"kind": "反馈类型", "message": "具体内容", "contact": "联系方式（选填）"}
+
+    def clean_message(self):
+        value = (self.cleaned_data.get("message") or "").strip()
+        if len(value) < 5:
+            raise forms.ValidationError("请至少写 5 个字，方便我们定位问题。")
+        return value

@@ -14,7 +14,7 @@
       <div class="diary-field check-field">{{ entry_form.publish }} {{ entry_form.publish.label_tag }}</div>
       <button class="button">保存到这一天</button>
     </form>
-    {% for entry in selected_entries %}<div class="diary-entry"><p><strong>{{ entry.created|date:"m-d H:i" }}</strong> · {% if entry.publish %}已同步知识共创{% else %}仅自己可见{% endif %}</p>{% if entry.notes %}<p>{{ entry.notes|linebreaksbr }}</p>{% endif %}{% if entry.has_photo %}<img class="diary-photo" src="{% url 'diary_entry_photo' entry.pk %}" alt="农事照片">{% endif %}</div>{% endfor %}
+    {% for entry in selected_entries %}<div class="diary-entry"><p><strong>{{ entry.created|date:"m-d H:i" }}</strong> · {% if entry.publish %}已同步知识共创{% else %}仅自己可见{% endif %}</p>{% if entry.notes %}<p>{{ entry.notes|linebreaksbr }}</p>{% endif %}{% if entry.has_photo %}<img class="diary-photo" src="{% url 'diary_entry_photo' entry.pk %}" alt="农事照片" loading="lazy" decoding="async">{% endif %}</div>{% endfor %}
     {% else %}
     <h2>点日历上的「种 / 肥 / 查 / 收」，在这里记录</h2>
     <p class="lead">每一天的记录会留在这张日历上，也可以选择同步到知识共创。</p>
@@ -27,7 +27,7 @@
       <h3>这一茬的起点</h3>
       <p><strong>种植日期：</strong>{{ diary.planted_on|date:"Y-m-d" }}</p>
       {% if diary.notes %}<p><strong>记录：</strong>{{ diary.notes|linebreaksbr }}</p>{% endif %}
-      {% if diary.has_photo %}<img class="diary-photo" src="{% url 'diary_photo' diary.pk %}" alt="{{ diary.crop.name }}的种植照片">{% endif %}
+      {% if diary.has_photo %}<img class="diary-photo" src="{% url 'diary_photo' diary.pk %}" alt="{{ diary.crop.name }}的种植照片" loading="lazy" decoding="async">{% endif %}
       {% if diary.visibility == 'public' %}<p><a class="outline" href="{% url 'community' %}">已在知识共创公开</a></p>{% endif %}
     </div>
   </section>

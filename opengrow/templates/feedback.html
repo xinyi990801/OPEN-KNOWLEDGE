@@ -1,0 +1,22 @@
+{% extends 'base.html' %}{% block title %}反馈与纠错 · 知耕 OpenGrow{% endblock %}{% block content %}
+<div class="wrap page feedback-page">
+  <p class="crumb"><a href="{% url 'home' %}">首页</a> / 反馈与纠错</p>
+  <div class="heading"><div><h1>把问题写具体。</h1><p class="lead">页面卡住、某条种植方法有误、手机上按钮点不到，或者你希望增加什么——都可以写在这里。不需要注册。</p></div></div>
+  <div class="feedback-grid">
+    <form class="panel editor feedback-form" method="post" novalidate>{% csrf_token %}
+      {% if form.non_field_errors %}<div class="message">{{ form.non_field_errors }}</div>{% endif %}
+      <div class="field"><label for="{{ form.kind.id_for_label }}">{{ form.kind.label }}</label>{{ form.kind }}{{ form.kind.errors }}</div>
+      <div class="field"><label for="{{ form.message.id_for_label }}">{{ form.message.label }}</label>{{ form.message }}{{ form.message.errors }}</div>
+      <div class="field"><label for="{{ form.contact.id_for_label }}">{{ form.contact.label }}</label>{{ form.contact }}<small>选填。只用于回访，不公开；不填也能提交。</small></div>
+      <input type="hidden" name="page_url" value="{{ request.GET.page|default:request.path }}">
+      <button class="button" type="submit">提交反馈</button>
+      <p class="meta">提交后会记录反馈类型、内容和当前页面路径；不会记录 IP、设备指纹或账号密码。</p>
+    </form>
+    <aside class="panel feedback-aside">
+      <h2>三种常见反馈</h2>
+      <dl><dt>知识纠错</dt><dd>某条方法、用量、来源或适用地区不对。请附作物名和页面位置。</dd><dt>手机问题</dt><dd>按钮点不到、文字溢出、地图加载失败。请写手机型号和浏览器。</dd><dt>功能建议</dt><dd>你希望下一步增加什么，为什么。</dd></dl>
+      <p><a href="{% url 'public_beta' %}">阅读公测与隐私说明 →</a></p>
+    </aside>
+  </div>
+</div>
+{% endblock %}

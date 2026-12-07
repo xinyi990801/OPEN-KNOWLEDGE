@@ -1,0 +1,572 @@
+[
+  {
+    "crop": "blueberry",
+    "name": "蓝莓",
+    "latin": "Vaccinium corymbosum",
+    "url": "https://plants.ces.ncsu.edu/plants/vaccinium-corymbosum/"
+  },
+  {
+    "crop": "raspberry",
+    "name": "覆盆子",
+    "latin": "Rubus idaeus",
+    "url": "https://plants.ces.ncsu.edu/plants/rubus-idaeus/"
+  },
+  {
+    "crop": "fig",
+    "name": "无花果",
+    "latin": "Ficus carica",
+    "url": "https://plants.ces.ncsu.edu/plants/ficus-carica/"
+  },
+  {
+    "crop": "grape",
+    "name": "葡萄",
+    "latin": "Vitis vinifera",
+    "url": "https://plants.ces.ncsu.edu/plants/vitis-vinifera/"
+  },
+  {
+    "crop": "pomegranate",
+    "name": "石榴",
+    "latin": "Punica granatum",
+    "url": "https://plants.ces.ncsu.edu/plants/punica-granatum/"
+  },
+  {
+    "crop": "calamondin",
+    "name": "四季橘",
+    "latin": "Citrus × microcarpa",
+    "url": "https://plants.ces.ncsu.edu/plants/citrus-x-microcarpa/"
+  },
+  {
+    "crop": "apple",
+    "name": "苹果",
+    "latin": "Malus domestica",
+    "url": "https://plants.ces.ncsu.edu/plants/malus-domestica/"
+  },
+  {
+    "crop": "peach",
+    "name": "桃",
+    "latin": "Prunus persica",
+    "url": "https://plants.ces.ncsu.edu/plants/prunus-persica/"
+  },
+  {
+    "crop": "plum",
+    "name": "李",
+    "latin": "Prunus salicina",
+    "url": "https://plants.ces.ncsu.edu/plants/prunus-salicina/"
+  },
+  {
+    "crop": "apricot",
+    "name": "杏",
+    "latin": "Prunus armeniaca",
+    "url": "https://plants.ces.ncsu.edu/plants/prunus-armeniaca/"
+  },
+  {
+    "crop": "persimmon",
+    "name": "柿",
+    "latin": "Diospyros kaki",
+    "url": "https://plants.ces.ncsu.edu/plants/diospyros-kaki/"
+  },
+  {
+    "crop": "sweet-cherry",
+    "name": "甜樱桃",
+    "latin": "Prunus avium",
+    "url": "https://plants.ces.ncsu.edu/plants/prunus-avium/"
+  },
+  {
+    "crop": "jujube",
+    "name": "枣",
+    "latin": "Ziziphus jujuba",
+    "url": "https://plants.ces.ncsu.edu/plants/ziziphus-jujuba/"
+  },
+  {
+    "crop": "kiwifruit",
+    "name": "猕猴桃",
+    "latin": "Actinidia deliciosa",
+    "url": "https://plants.ces.ncsu.edu/plants/actinidia-deliciosa/"
+  },
+  {
+    "crop": "loquat",
+    "name": "枇杷",
+    "latin": "Eriobotrya japonica",
+    "url": "https://plants.ces.ncsu.edu/plants/eriobotrya-japonica/"
+  },
+  {
+    "crop": "mulberry",
+    "name": "桑葚",
+    "latin": "Morus alba",
+    "url": "https://plants.ces.ncsu.edu/plants/morus-alba/"
+  },
+  {
+    "crop": "pineapple",
+    "name": "菠萝",
+    "latin": "Ananas comosus",
+    "url": "https://plants.ces.ncsu.edu/plants/ananas-comosus/"
+  },
+  {
+    "crop": "pitaya",
+    "name": "火龙果",
+    "latin": "Selenicereus undatus",
+    "url": "https://plants.ces.ncsu.edu/plants/selenicereus-undatus/"
+  },
+  {
+    "crop": "avocado",
+    "name": "牛油果",
+    "latin": "Persea americana",
+    "url": "https://plants.ces.ncsu.edu/plants/persea-americana/"
+  },
+  {
+    "crop": "olive",
+    "name": "油橄榄",
+    "latin": "Olea europaea",
+    "url": "https://plants.ces.ncsu.edu/plants/olea-europaea/"
+  },
+  {
+    "crop": "sage-herb",
+    "name": "药用鼠尾草",
+    "latin": "Salvia officinalis",
+    "url": "https://plants.ces.ncsu.edu/plants/salvia-officinalis/"
+  },
+  {
+    "crop": "turmeric",
+    "name": "姜黄",
+    "latin": "Curcuma longa",
+    "url": "https://plants.ces.ncsu.edu/plants/curcuma-longa/"
+  },
+  {
+    "crop": "lemon-balm",
+    "name": "香蜂草",
+    "latin": "Melissa officinalis",
+    "url": "https://plants.ces.ncsu.edu/plants/melissa-officinalis/"
+  },
+  {
+    "crop": "stevia",
+    "name": "甜叶菊",
+    "latin": "Stevia rebaudiana",
+    "url": "https://plants.ces.ncsu.edu/plants/stevia-rebaudiana/"
+  },
+  {
+    "crop": "chervil",
+    "name": "细叶芹",
+    "latin": "Anthriscus cerefolium",
+    "url": "https://plants.ces.ncsu.edu/plants/anthriscus-cerefolium/"
+  },
+  {
+    "crop": "cassava",
+    "name": "木薯",
+    "latin": "Manihot esculenta",
+    "url": "https://plants.ces.ncsu.edu/plants/manihot-esculenta/"
+  },
+  {
+    "crop": "konjac",
+    "name": "魔芋",
+    "latin": "Amorphophallus konjac",
+    "url": "https://plants.ces.ncsu.edu/plants/amorphophallus-konjac/"
+  },
+  {
+    "crop": "jerusalem-artichoke",
+    "name": "菊芋",
+    "latin": "Helianthus tuberosus",
+    "url": "https://plants.ces.ncsu.edu/plants/helianthus-tuberosus/"
+  },
+  {
+    "crop": "viola",
+    "name": "角堇",
+    "latin": "Viola",
+    "url": "https://plants.ces.ncsu.edu/plants/viola/"
+  },
+  {
+    "crop": "nasturtium",
+    "name": "旱金莲",
+    "latin": "Tropaeolum majus",
+    "url": "https://plants.ces.ncsu.edu/plants/tropaeolum-majus/"
+  },
+  {
+    "crop": "balsam",
+    "name": "凤仙花",
+    "latin": "Impatiens balsamina",
+    "url": "https://plants.ces.ncsu.edu/plants/impatiens-balsamina/"
+  },
+  {
+    "crop": "impatiens",
+    "name": "非洲凤仙",
+    "latin": "Impatiens walleriana",
+    "url": "https://plants.ces.ncsu.edu/plants/impatiens-walleriana/"
+  },
+  {
+    "crop": "begonia",
+    "name": "四季秋海棠",
+    "latin": "Begonia",
+    "url": "https://plants.ces.ncsu.edu/plants/begonia/"
+  },
+  {
+    "crop": "vinca",
+    "name": "长春花",
+    "latin": "Catharanthus roseus",
+    "url": "https://plants.ces.ncsu.edu/plants/catharanthus-roseus/"
+  },
+  {
+    "crop": "salvia",
+    "name": "一串红",
+    "latin": "Salvia splendens",
+    "url": "https://plants.ces.ncsu.edu/plants/salvia-splendens/"
+  },
+  {
+    "crop": "torenia",
+    "name": "夏堇",
+    "latin": "Torenia fournieri",
+    "url": "https://plants.ces.ncsu.edu/plants/torenia-fournieri/"
+  },
+  {
+    "crop": "lobelia",
+    "name": "六倍利",
+    "latin": "Lobelia erinus",
+    "url": "https://plants.ces.ncsu.edu/plants/lobelia-erinus/"
+  },
+  {
+    "crop": "gazania",
+    "name": "勋章菊",
+    "latin": "Gazania rigens",
+    "url": "https://plants.ces.ncsu.edu/plants/gazania-rigens/"
+  },
+  {
+    "crop": "dianthus",
+    "name": "石竹",
+    "latin": "Dianthus chinensis",
+    "url": "https://plants.ces.ncsu.edu/plants/dianthus-chinensis/"
+  },
+  {
+    "crop": "carnation",
+    "name": "香石竹",
+    "latin": "Dianthus caryophyllus",
+    "url": "https://plants.ces.ncsu.edu/plants/dianthus-caryophyllus/"
+  },
+  {
+    "crop": "chrysanthemum",
+    "name": "菊花",
+    "latin": "Chrysanthemum × morifolium",
+    "url": "https://plants.ces.ncsu.edu/plants/chrysanthemum-x-morifolium/"
+  },
+  {
+    "crop": "strawflower",
+    "name": "蜡菊",
+    "latin": "Xerochrysum bracteatum",
+    "url": "https://plants.ces.ncsu.edu/plants/xerochrysum-bracteatum/"
+  },
+  {
+    "crop": "gomphrena",
+    "name": "千日红",
+    "latin": "Gomphrena globosa",
+    "url": "https://plants.ces.ncsu.edu/plants/gomphrena-globosa/"
+  },
+  {
+    "crop": "celosia",
+    "name": "鸡冠花",
+    "latin": "Celosia argentea",
+    "url": "https://plants.ces.ncsu.edu/plants/celosia-argentea/"
+  },
+  {
+    "crop": "portulaca",
+    "name": "大花马齿苋",
+    "latin": "Portulaca grandiflora",
+    "url": "https://plants.ces.ncsu.edu/plants/portulaca-grandiflora/"
+  },
+  {
+    "crop": "gaillardia",
+    "name": "天人菊",
+    "latin": "Gaillardia pulchella",
+    "url": "https://plants.ces.ncsu.edu/plants/gaillardia-pulchella/"
+  },
+  {
+    "crop": "chinese-aster",
+    "name": "翠菊",
+    "latin": "Callistephus chinensis",
+    "url": "https://plants.ces.ncsu.edu/plants/callistephus-chinensis/"
+  },
+  {
+    "crop": "delphinium",
+    "name": "飞燕草",
+    "latin": "Delphinium",
+    "url": "https://plants.ces.ncsu.edu/plants/delphinium/"
+  },
+  {
+    "crop": "lupin",
+    "name": "羽扇豆",
+    "latin": "Lupinus",
+    "url": "https://plants.ces.ncsu.edu/plants/lupinus/"
+  },
+  {
+    "crop": "dutch-iris",
+    "name": "荷兰鸢尾",
+    "latin": "Iris × hollandica",
+    "url": "https://plants.ces.ncsu.edu/plants/iris-x-hollandica/"
+  },
+  {
+    "crop": "freesia",
+    "name": "小苍兰",
+    "latin": "Freesia",
+    "url": "https://plants.ces.ncsu.edu/plants/freesia/"
+  },
+  {
+    "crop": "amaryllis",
+    "name": "朱顶红",
+    "latin": "Hippeastrum",
+    "url": "https://plants.ces.ncsu.edu/plants/hippeastrum/"
+  },
+  {
+    "crop": "crocus",
+    "name": "番红花",
+    "latin": "Crocus sativus",
+    "url": "https://plants.ces.ncsu.edu/plants/crocus-sativus/"
+  },
+  {
+    "crop": "gladiolus",
+    "name": "唐菖蒲",
+    "latin": "Gladiolus",
+    "url": "https://plants.ces.ncsu.edu/plants/gladiolus/"
+  },
+  {
+    "crop": "ranunculus",
+    "name": "花毛茛",
+    "latin": "Ranunculus asiaticus",
+    "url": "https://plants.ces.ncsu.edu/plants/ranunculus-asiaticus/"
+  },
+  {
+    "crop": "anemone",
+    "name": "冠状银莲花",
+    "latin": "Anemone coronaria",
+    "url": "https://plants.ces.ncsu.edu/plants/anemone-coronaria/"
+  },
+  {
+    "crop": "rain-lily",
+    "name": "韭莲",
+    "latin": "Zephyranthes",
+    "url": "https://plants.ces.ncsu.edu/plants/zephyranthes/"
+  },
+  {
+    "crop": "oxalis",
+    "name": "花酢浆草",
+    "latin": "Oxalis triangularis",
+    "url": "https://plants.ces.ncsu.edu/plants/oxalis-triangularis/"
+  },
+  {
+    "crop": "azalea",
+    "name": "杜鹃",
+    "latin": "Rhododendron",
+    "url": "https://plants.ces.ncsu.edu/plants/rhododendron/"
+  },
+  {
+    "crop": "sweet-osmanthus",
+    "name": "桂花",
+    "latin": "Osmanthus fragrans",
+    "url": "https://plants.ces.ncsu.edu/plants/osmanthus-fragrans/"
+  },
+  {
+    "crop": "chinese-hibiscus",
+    "name": "木槿",
+    "latin": "Hibiscus syriacus",
+    "url": "https://plants.ces.ncsu.edu/plants/hibiscus-syriacus/"
+  },
+  {
+    "crop": "oleander",
+    "name": "夹竹桃",
+    "latin": "Nerium oleander",
+    "url": "https://plants.ces.ncsu.edu/plants/nerium-oleander/"
+  },
+  {
+    "crop": "loropetalum",
+    "name": "红花檵木",
+    "latin": "Loropetalum chinense",
+    "url": "https://plants.ces.ncsu.edu/plants/loropetalum-chinense/"
+  },
+  {
+    "crop": "ixora",
+    "name": "龙船花",
+    "latin": "Ixora coccinea",
+    "url": "https://plants.ces.ncsu.edu/plants/ixora-coccinea/"
+  },
+  {
+    "crop": "wintersweet",
+    "name": "蜡梅",
+    "latin": "Chimonanthus praecox",
+    "url": "https://plants.ces.ncsu.edu/plants/chimonanthus-praecox/"
+  },
+  {
+    "crop": "plum-blossom",
+    "name": "梅花",
+    "latin": "Prunus mume",
+    "url": "https://plants.ces.ncsu.edu/plants/prunus-mume/"
+  },
+  {
+    "crop": "cherry-blossom",
+    "name": "观赏樱花",
+    "latin": "Prunus serrulata",
+    "url": "https://plants.ces.ncsu.edu/plants/prunus-serrulata/"
+  },
+  {
+    "crop": "magnolia",
+    "name": "玉兰",
+    "latin": "Magnolia denudata",
+    "url": "https://plants.ces.ncsu.edu/plants/magnolia-denudata/"
+  },
+  {
+    "crop": "sunflower-tree",
+    "name": "木芙蓉",
+    "latin": "Hibiscus mutabilis",
+    "url": "https://plants.ces.ncsu.edu/plants/hibiscus-mutabilis/"
+  },
+  {
+    "crop": "forsythia",
+    "name": "连翘",
+    "latin": "Forsythia suspensa",
+    "url": "https://plants.ces.ncsu.edu/plants/forsythia-suspensa/"
+  },
+  {
+    "crop": "lagerstroemia",
+    "name": "紫薇",
+    "latin": "Lagerstroemia indica",
+    "url": "https://plants.ces.ncsu.edu/plants/lagerstroemia-indica/"
+  },
+  {
+    "crop": "clematis",
+    "name": "铁线莲",
+    "latin": "Clematis",
+    "url": "https://plants.ces.ncsu.edu/plants/clematis/"
+  },
+  {
+    "crop": "black-eyed-susan-vine",
+    "name": "翼叶山牵牛",
+    "latin": "Thunbergia alata",
+    "url": "https://plants.ces.ncsu.edu/plants/thunbergia-alata/"
+  },
+  {
+    "crop": "wisteria",
+    "name": "紫藤",
+    "latin": "Wisteria sinensis",
+    "url": "https://plants.ces.ncsu.edu/plants/wisteria-sinensis/"
+  },
+  {
+    "crop": "trumpet-vine",
+    "name": "凌霄",
+    "latin": "Campsis radicans",
+    "url": "https://plants.ces.ncsu.edu/plants/campsis-radicans/"
+  },
+  {
+    "crop": "honeysuckle",
+    "name": "忍冬",
+    "latin": "Lonicera japonica",
+    "url": "https://plants.ces.ncsu.edu/plants/lonicera-japonica/"
+  },
+  {
+    "crop": "cymbidium",
+    "name": "大花蕙兰",
+    "latin": "Cymbidium",
+    "url": "https://plants.ces.ncsu.edu/plants/cymbidium/"
+  },
+  {
+    "crop": "oncidium",
+    "name": "文心兰",
+    "latin": "Oncidium",
+    "url": "https://plants.ces.ncsu.edu/plants/oncidium/"
+  },
+  {
+    "crop": "dendrobium",
+    "name": "观赏石斛",
+    "latin": "Dendrobium",
+    "url": "https://plants.ces.ncsu.edu/plants/dendrobium/"
+  },
+  {
+    "crop": "orchid-cattleya",
+    "name": "卡特兰",
+    "latin": "Cattleya",
+    "url": "https://plants.ces.ncsu.edu/plants/cattleya/"
+  },
+  {
+    "crop": "paphiopedilum",
+    "name": "兜兰",
+    "latin": "Paphiopedilum",
+    "url": "https://plants.ces.ncsu.edu/plants/paphiopedilum/"
+  },
+  {
+    "crop": "rubber-plant",
+    "name": "橡皮树",
+    "latin": "Ficus elastica",
+    "url": "https://plants.ces.ncsu.edu/plants/ficus-elastica/"
+  },
+  {
+    "crop": "zz-plant",
+    "name": "雪铁芋",
+    "latin": "Zamioculcas zamiifolia",
+    "url": "https://plants.ces.ncsu.edu/plants/zamioculcas-zamiifolia/"
+  },
+  {
+    "crop": "peace-lily",
+    "name": "白鹤芋",
+    "latin": "Spathiphyllum",
+    "url": "https://plants.ces.ncsu.edu/plants/spathiphyllum/"
+  },
+  {
+    "crop": "echeveria",
+    "name": "拟石莲花类",
+    "latin": "Echeveria",
+    "url": "https://plants.ces.ncsu.edu/plants/echeveria/"
+  },
+  {
+    "crop": "haworthia",
+    "name": "十二卷类",
+    "latin": "Haworthia",
+    "url": "https://plants.ces.ncsu.edu/plants/haworthia/"
+  },
+  {
+    "crop": "lithops",
+    "name": "生石花",
+    "latin": "Lithops",
+    "url": "https://plants.ces.ncsu.edu/plants/lithops/"
+  },
+  {
+    "crop": "holiday-cactus",
+    "name": "蟹爪兰",
+    "latin": "Schlumbergera",
+    "url": "https://plants.ces.ncsu.edu/plants/schlumbergera/"
+  },
+  {
+    "crop": "ornamental-lotus",
+    "name": "观赏荷花",
+    "latin": "Nelumbo nucifera",
+    "url": "https://plants.ces.ncsu.edu/plants/nelumbo-nucifera/"
+  },
+  {
+    "crop": "water-lily",
+    "name": "睡莲",
+    "latin": "Nymphaea",
+    "url": "https://plants.ces.ncsu.edu/plants/nymphaea/"
+  },
+  {
+    "crop": "pickerelweed",
+    "name": "梭鱼草",
+    "latin": "Pontederia cordata",
+    "url": "https://plants.ces.ncsu.edu/plants/pontederia-cordata/"
+  },
+  {
+    "crop": "tea",
+    "name": "茶树",
+    "latin": "Camellia sinensis",
+    "url": "https://plants.ces.ncsu.edu/plants/camellia-sinensis/"
+  },
+  {
+    "crop": "walnut",
+    "name": "核桃",
+    "latin": "Juglans regia",
+    "url": "https://plants.ces.ncsu.edu/plants/juglans-regia/"
+  },
+  {
+    "crop": "chestnut",
+    "name": "板栗",
+    "latin": "Castanea mollissima",
+    "url": "https://plants.ces.ncsu.edu/plants/castanea-mollissima/"
+  },
+  {
+    "crop": "hazelnut",
+    "name": "榛",
+    "latin": "Corylus avellana",
+    "url": "https://plants.ces.ncsu.edu/plants/corylus-avellana/"
+  }
+]

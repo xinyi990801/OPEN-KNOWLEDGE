@@ -1,25 +1,18 @@
 {% extends 'base.html' %}{% load static %}{% block title %}身土不二，因地适种 · 知耕 OpenGrow{% endblock %}{% block content %}
 <div class="wrap home-simple fj-home">
   <section class="home-manifesto">
+    <div class="beta-topline"><span class="beta-pill">开放公测</span><span>第二届乡建黑客松 · 三等奖</span><a href="{% url 'public_beta' %}">公测说明 →</a></div>
     <div class="fj-home-hero"><div class="fj-home-copy"><p class="home-kicker">身土不二 · 因地适种 · OPEN KNOWLEDGE</p>
     <h1>身土不二，<br><em>因地适种。</em></h1>
     <p class="home-manifesto-lead">「身土不二」：身体和土地不是两件事。你吃下的东西，来自某一片具体的土地——它的土、水、气候和季节。土地被怎样对待，最终会回到身体里。</p>
     <p class="home-manifesto-lead">因地适种，就是承认没有一套方法适合所有地方：先看你在哪里，再决定种什么、怎么种。</p>
+    <div class="home-actions beta-actions">
+      <form method="post" action="{% url 'try_now' %}">{% csrf_token %}<button class="button" type="submit">一键体验，不用注册</button></form>
+      <a class="outline" href="{% url 'map_explore' %}">先看种植地图</a>
+      <a class="outline" href="{% url 'knowledge' %}">先看知识库</a>
+    </div>
+    <p class="beta-note">首次进入会创建一个只属于当前浏览器的体验空间；不用填手机号，也不会和别人的种植记录混在一起。</p>
     </div><div class="fj-home-landscape" aria-hidden="true"></div></div>
-    <nav class="home-grow-links" aria-label="开始园艺">
-      <a class="home-grow-primary" href="{% url 'map_explore' %}">
-        <strong>我的阳台／小院能种什么？</strong>
-        <span>在地图上选地点，看看当地当季可以种什么。</span>
-      </a>
-      <a href="{% url 'quick_plan' %}">
-        <strong>我已经想好种什么</strong>
-        <span>选城市，搜索作物，再按日照和种植空间看方案。</span>
-      </a>
-      <a href="{% url 'knowledge' %}">
-        <strong>浏览知识图鉴</strong>
-        <span>查作物、种植协议和资料来源。</span>
-      </a>
-    </nav>
     <blockquote class="home-quote">「先富裕土壤，再富裕作物。」</blockquote>
 
     <div class="home-reasons">

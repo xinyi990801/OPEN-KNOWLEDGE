@@ -4,10 +4,12 @@ from __future__ import annotations
 from django.http import JsonResponse
 from django.shortcuts import render
 
-from . import geoatlas, weather
+from . import analytics, geoatlas, weather
+from .models import AnalyticsEvent
 
 
 def explore(request):
+    analytics.record(request, AnalyticsEvent.Kind.MAP_VIEW)
     stats = geoatlas.GEO_STATS()
     return render(request, "map.html", {
         "stats": stats,
@@ -47,6 +49,7 @@ def api_region(request, code):
 
 
 def region_crops(request, code):
+    analytics.record(request, AnalyticsEvent.Kind.MAP_VIEW, path=request.path)
     payload = geoatlas.region_crops(str(code))
     if not payload:
         return render(request, "map_crops.html", {"region": None, "items": [], "all_months": []}, status=404)

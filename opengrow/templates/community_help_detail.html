@@ -48,7 +48,7 @@
     <article class="panel">
       <p class="meta">{{ reply.author.first_name|default:reply.author.username }} · {{ reply.created|date:"Y-m-d" }}{% if reply.is_helpful %} · 求助者标记有用{% endif %}</p>
       <p>{{ reply.message|linebreaksbr }}</p>
-      {% if reply.is_helpful %}<p class="community-points">互动积分 +{{ reply.points }} <small>可映射到 DAO 的稻米 / SEMI</small> <a href="{% url 'dao_points' %}">怎么结算 →</a></p>{% endif %}
+      {% if reply.is_helpful %}<p class="community-points">互动积分 +{{ reply.points }}{% if user.is_staff %} <small>可映射到 DAO 的稻米 / SEMI</small> <a href="{% url 'dao_points' %}">怎么结算 →</a>{% endif %}</p>{% endif %}
       {% if can_manage %}
       <form method="post" action="{% url 'community_help_reply_helpful' reply.pk %}">
         {% csrf_token %}

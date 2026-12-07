@@ -7,6 +7,4 @@ staticfiles/
 *.pyc
 .DS_Store
 
-.venv/
-.env
-*.sqlite3
+backups/*.sqlite3

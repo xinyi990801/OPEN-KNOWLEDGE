@@ -137,19 +137,17 @@ class OperationForm(forms.ModelForm):
 
 
 def directory(request):
-    demo_site = GrowingSite.objects.filter(owner__username="demo").first()
-    return render(request, "growing_directory.html", {"demo_site": demo_site})
+    return render(request, "growing_directory.html")
 
 
 def _site_viewable(site, user):
-    return bool(site.owner_id == user.pk or user.is_staff or site.owner.username == "demo")
+    return bool(site.owner_id == user.pk or user.is_staff)
 
 
 @login_required
 def sites(request):
     rows = (GrowingSite.objects.all() if request.user.is_staff else GrowingSite.objects.filter(owner=request.user)).order_by("kind", "name")
-    demo_sites = GrowingSite.objects.filter(owner__username="demo").exclude(owner=request.user).order_by("kind", "name")
-    return render(request, "growing_sites.html", {"sites": rows, "demo_sites": demo_sites})
+    return render(request, "growing_sites.html", {"sites": rows})
 
 
 @login_required

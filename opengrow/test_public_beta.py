@@ -1,0 +1,104 @@
+from io import StringIO
+
+from django.contrib.auth import get_user_model
+from django.core.management import call_command
+from django.test import Client, TestCase
+from django.urls import reverse
+
+from .models import AnalyticsEvent, Crop, Feedback, GrowingSite, GuestProfile
+
+
+class PublicBetaHomeTests(TestCase):
+    @classmethod
+    def setUpTestData(cls):
+        call_command("seed_opengrow", stdout=StringIO())
+
+    def test_home_shows_beta_badge_and_one_click(self):
+        page = self.client.get(reverse("home"))
+        self.assertContains(page, "开放公测")
+        self.assertContains(page, "第二届乡建黑客松")
+        self.assertContains(page, "一键体验")
+        self.assertNotContains(page, "评审体验账号")
+
+    def test_login_has_no_shared_demo_credentials(self):
+        page = self.client.get(reverse("login"))
+        self.assertNotContains(page, "OpenGrow2026")
+        self.assertNotContains(page, "demo")
+
+    def test_public_beta_and_feedback_pages(self):
+        self.assertEqual(self.client.get(reverse("public_beta")).status_code, 200)
+        self.assertEqual(self.client.get(reverse("feedback")).status_code, 200)
+        self.assertEqual(self.client.get(reverse("dao_points")).status_code, 302)
+
+
+class GuestIsolationTests(TestCase):
+    @classmethod
+    def setUpTestData(cls):
+        call_command("seed_opengrow", stdout=StringIO())
+
+    def _guest(self):
+        client = Client()
+        response = client.post(reverse("try_now"))
+        self.assertRedirects(response, reverse("quick_plan"), fetch_redirect_response=False)
+        user = get_user_model().objects.get(pk=client.session["_auth_user_id"])
+        return client, user
+
+    def test_one_click_makes_unique_guest_accounts(self):
+        client_a, user_a = self._guest()
+        client_b, user_b = self._guest()
+        self.assertNotEqual(user_a.pk, user_b.pk)
+        self.assertTrue(user_a.username.startswith("guest-"))
+        self.assertFalse(user_a.has_usable_password())
+        self.assertTrue(GuestProfile.objects.filter(user=user_a).exists())
+        self.assertTrue(GuestProfile.objects.filter(user=user_b).exists())
+
+    def test_guest_cannot_open_another_guests_site(self):
+        client_a, user_a = self._guest()
+        client_b, user_b = self._guest()
+        site = GrowingSite.objects.create(owner=user_b, kind=GrowingSite.Kind.BALCONY,
+                                          name="B 的阳台", province="云南省", city="大理市")
+        self.assertEqual(client_a.get(reverse("growing_site", args=[site.pk])).status_code, 404)
+        self.assertEqual(client_b.get(reverse("growing_site", args=[site.pk])).status_code, 200)
+
+    def test_demo_sample_sites_are_not_public(self):
+        User = get_user_model()
+        demo = User.objects.create_user("demo", password="secret123")
+        site = GrowingSite.objects.create(owner=demo, kind=GrowingSite.Kind.BALCONY,
+                                          name="演示阳台", province="云南省", city="大理市")
+        other = get_user_model().objects.create_user("other", password="secret123")
+        self.client.force_login(other)
+        self.assertEqual(self.client.get(reverse("growing_site", args=[site.pk])).status_code, 404)
+        self.assertNotContains(self.client.get(reverse("growing_sites")), "演示阳台")
+        self.assertNotContains(self.client.get(reverse("growing_directory")), "示例地块")
+
+
+class FeedbackAndAnalyticsTests(TestCase):
+    @classmethod
+    def setUpTestData(cls):
+        call_command("seed_opengrow", stdout=StringIO())
+
+    def test_anonymous_feedback_requires_no_personal_data(self):
+        response = self.client.post(reverse("feedback"), {
+            "kind": "correction", "message": "生菜页面的一条水肥说明似乎不适用于夏季。",
+            "contact": "", "page_url": "/crops/lettuce/",
+        })
+        self.assertRedirects(response, reverse("feedback"))
+        item = Feedback.objects.get()
+        self.assertEqual(item.kind, Feedback.Kind.CORRECTION)
+        self.assertEqual(item.contact, "")
+        self.assertTrue(AnalyticsEvent.objects.filter(kind=AnalyticsEvent.Kind.FEEDBACK).exists())
+
+    def test_stats_are_staff_only(self):
+        url = reverse("ops_stats")
+        self.assertEqual(self.client.get(url).status_code, 302)
+        staff = get_user_model().objects.create_user("ops", password="secret123", is_staff=True)
+        self.client.force_login(staff)
+        self.assertEqual(self.client.get(url).status_code, 200)
+
+    def test_anonymous_page_and_crop_views_are_counted(self):
+        self.client.get(reverse("home"))
+        crop = Crop.objects.first()
+        self.client.get(reverse("crop", args=[crop.pk]))
+        self.assertTrue(AnalyticsEvent.objects.filter(kind=AnalyticsEvent.Kind.PAGE_VIEW).exists())
+        self.assertTrue(AnalyticsEvent.objects.filter(kind=AnalyticsEvent.Kind.CROP_VIEW, crop_key=crop.pk).exists())
+        self.assertTrue(all(not event.visitor_hash == "" for event in AnalyticsEvent.objects.all()))

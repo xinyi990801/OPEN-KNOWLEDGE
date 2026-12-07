@@ -1104,8 +1104,6 @@ class HomeTutorialEntryTests(TestCase):
         response = self.client.get(reverse("home"))
         self.assertNotContains(response, "一步一步开始种")
         self.assertContains(response, reverse("map_explore"))
-        self.assertContains(response, "我的阳台／小院能种什么？")
-        self.assertContains(response, reverse("quick_plan"))
         self.assertEqual(self.client.get(reverse("map_explore")).status_code, 200)
 
 

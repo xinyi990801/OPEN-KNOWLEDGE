@@ -1,13 +1,33 @@
 from django.contrib import admin
 
-from .models import (Contribution, Crop, Evidence, Intake, KnowledgeBlock, Method, Protocol, Source,
-                     Trial, Version)
+from .models import (AnalyticsEvent, Contribution, Crop, Evidence, Feedback, GuestProfile, Intake,
+                     KnowledgeBlock, Method, Protocol, Source, Trial, Version)
 
 admin.site.site_header = "知耕资料管理"
 admin.site.site_title = "知耕 OpenGrow"
 
 admin.site.register(Crop)
 admin.site.register(Method)
+
+
+@admin.register(Feedback)
+class FeedbackAdmin(admin.ModelAdmin):
+    list_display = ("kind", "status", "created_at", "page_url")
+    list_filter = ("kind", "status")
+    search_fields = ("message", "contact", "page_url")
+
+
+@admin.register(GuestProfile)
+class GuestProfileAdmin(admin.ModelAdmin):
+    list_display = ("user", "created_at", "last_seen_at")
+    search_fields = ("user__username",)
+
+
+@admin.register(AnalyticsEvent)
+class AnalyticsEventAdmin(admin.ModelAdmin):
+    list_display = ("kind", "path", "crop_key", "created_at")
+    list_filter = ("kind",)
+    date_hierarchy = "created_at"
 
 
 @admin.register(Source)

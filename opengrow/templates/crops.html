@@ -1,6 +1,6 @@
 {% extends 'base.html' %}{% load static %}{% block title %}作物图鉴 · 知识库 · 知耕{% endblock %}{% block content %}
 <div class="wrap page fj-catalog"><p class="crumb"><a href="{% url 'knowledge' %}">知识库</a> / 作物图鉴</p><header class="fj-chapter fj-catalog-head"><h1>作物图鉴</h1><p class="lead">按类别、名称、别名、科属或学名查找作物；这是知识库里的作物入口。</p></header>
-<figure class="crop-anatomy-banner"><img src="{% static 'knowledge/plant-anatomy.svg' %}" alt="植物根、茎、叶、花、果结构示意"><figcaption>先认识植株结构，再判断黄叶、徒长、落花和根系问题。</figcaption></figure>
+<figure class="crop-anatomy-banner"><img src="{% static 'knowledge/plant-anatomy.svg' %}" alt="植物根、茎、叶、花、果结构示意" loading="lazy" decoding="async"><figcaption>先认识植株结构，再判断黄叶、徒长、落花和根系问题。</figcaption></figure>
 
 {% if show_directory %}
 <div class="catalog-directory">

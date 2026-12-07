@@ -7,9 +7,15 @@ from __future__ import annotations
 
 from .crop_art import registry
 
+# Crops kept in the database/manifests but hidden from public browsing because
+# no reliable crop-level growing source has been verified yet.
+SUPPRESSED_KEYS = {
+    "pomelo", "osteospermum", "mandevilla", "cactus",
+}
+
 
 def hidden_keys():
-    return {
+    return SUPPRESSED_KEYS | {
         key for key, row in registry().items()
         if row.get("status") in ("pending", "review_required")
     }

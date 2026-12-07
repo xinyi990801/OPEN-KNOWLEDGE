@@ -885,3 +885,71 @@ class KnowledgeBlock(models.Model):
 
     def __str__(self):
         return f"{self.get_kind_display()} · {self.title}"
+
+
+class GuestProfile(models.Model):
+    """一次性体验账号：每个浏览器会话独立，不能复用或串改别人的记录。"""
+    user = models.OneToOneField(settings.AUTH_USER_MODEL, on_delete=models.CASCADE, related_name="guest_profile")
+    created_at = models.DateTimeField(auto_now_add=True, db_index=True)
+    last_seen_at = models.DateTimeField(auto_now=True)
+
+    class Meta:
+        verbose_name = "公测体验账号"
+        verbose_name_plural = "公测体验账号"
+
+    def __str__(self):
+        return self.user.username
+
+
+class Feedback(models.Model):
+    """公测反馈、知识纠错和功能建议；不要求填写真实姓名。"""
+    class Kind(models.TextChoices):
+        FEEDBACK = "feedback", "使用反馈"
+        CORRECTION = "correction", "知识纠错"
+        SUGGESTION = "suggestion", "功能建议"
+        ACCESSIBILITY = "accessibility", "手机/无障碍问题"
+
+    class Status(models.TextChoices):
+        NEW = "new", "待处理"
+        TRIAGED = "triaged", "已分类"
+        RESOLVED = "resolved", "已处理"
+
+    user = models.ForeignKey(settings.AUTH_USER_MODEL, null=True, blank=True, on_delete=models.SET_NULL,
+                             related_name="feedback_entries")
+    kind = models.CharField(max_length=20, choices=Kind.choices, default=Kind.FEEDBACK, db_index=True)
+    message = models.TextField(max_length=4000)
+    page_url = models.CharField(max_length=300, blank=True)
+    contact = models.CharField(max_length=160, blank=True, help_text="选填，方便回访；不会公开展示。")
+    status = models.CharField(max_length=12, choices=Status.choices, default=Status.NEW, db_index=True)
+    created_at = models.DateTimeField(auto_now_add=True, db_index=True)
+
+    class Meta:
+        ordering = ["-created_at", "-pk"]
+        verbose_name = "公测反馈"
+        verbose_name_plural = "公测反馈"
+
+    def __str__(self):
+        return f"{self.get_kind_display()} · {self.created_at:%Y-%m-%d}"
+
+
+class AnalyticsEvent(models.Model):
+    """匿名计数：只记录事件、页面路径、作物 key 和随机访客哈希，不存 IP/UA/账号。"""
+    class Kind(models.TextChoices):
+        PAGE_VIEW = "page_view", "页面访问"
+        CROP_VIEW = "crop_view", "作物浏览"
+        MAP_VIEW = "map_view", "地图使用"
+        REGISTRATION = "registration", "注册"
+        GUEST_START = "guest_start", "一键体验"
+        PLAN_GENERATED = "plan_generated", "种植方案生成"
+        FEEDBACK = "feedback", "反馈提交"
+
+    kind = models.CharField(max_length=24, choices=Kind.choices, db_index=True)
+    path = models.CharField(max_length=300, blank=True)
+    crop_key = models.CharField(max_length=80, blank=True, db_index=True)
+    visitor_hash = models.CharField(max_length=64, blank=True, db_index=True)
+    created_at = models.DateTimeField(auto_now_add=True, db_index=True)
+
+    class Meta:
+        indexes = [models.Index(fields=["kind", "created_at"], name="analytics_kind_created")]
+        verbose_name = "匿名统计事件"
+        verbose_name_plural = "匿名统计事件"

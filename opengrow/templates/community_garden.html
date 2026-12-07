@@ -11,7 +11,7 @@
     <section class="case-card"><span>01</span><h2>先看这块地</h2>{% if site %}<p><strong>{{ site.name }}</strong><br>{{ site.province }}{{ site.city }}{{ site.county }} · 约 {{ site.area_m2 }}㎡ · {% if site.kind == 'farm' %}社区/农场{% else %}阳台{% endif %}</p><p class="meta">{{ site.notes }}</p>{% else %}<p>示例地块：大理社区菜园，约 120㎡。</p>{% endif %}<a class="outline" href="{% url 'map_explore' %}">在地图上选一块地 →</a></section>
     <section class="case-card"><span>02</span><h2>再选一茬作物</h2>{% if cycle %}<p>示例正在种：<strong>{{ cycle.version.protocol.crop }}</strong></p><p>播栽日期：{{ cycle.started_on|date:"Y-m-d" }}；土壤预处理：{{ cycle.soil_pretreatment_notes }}</p>{% else %}<p>示例作物：番茄；先看地方和季节，再决定种什么。</p>{% endif %}<a class="outline" href="{% url 'quick_plan' %}?crop=tomato">走一遍种法 →</a></section>
     <section class="case-card"><span>03</span><h2>把这一茬记下来</h2><p>出苗、浇水、堆肥、病虫害和采收都记在同一个时间表里；照片可以公开，也可以只留给自己。</p><a class="outline" href="{% url 'diary_new' %}?crop=tomato">记录番茄这一茬 →</a></section>
-    <section class="case-card"><span>04</span><h2>把经验留在社区</h2><p>有用的回答会被标记；一条真实的种植记录，可以分享到知识共创，也可以经过确认发布到乡建社区广场。</p><div class="actions"><a class="outline" href="{% url 'community' %}">去知识共创 →</a><a class="outline" href="{% url 'dao_points' %}">看稻米积分演示 →</a></div></section>
+    <section class="case-card"><span>04</span><h2>把经验留在社区</h2><p>有用的回答会被标记；一条真实的种植记录，可以分享到知识共创，也可以经过确认发布到乡建社区广场。</p><div class="actions"><a class="outline" href="{% url 'community' %}">去知识共创 →</a>{% if user.is_staff %}<a class="outline" href="{% url 'dao_points' %}">看稻米积分演示 →</a>{% endif %}</div></section>
   </div>
   <div class="case-note"><strong>演示说明</strong><p>这块地是比赛演示数据，不是真实农户隐私；作物、土壤和记录来自项目示例，正式使用请换成你自己的地和记录。</p><a class="button" href="{% url 'map_explore' %}">从我的地方开始</a></div>
 </div>

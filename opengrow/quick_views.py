@@ -20,6 +20,8 @@ from .models import Crop
 from .plan_guides import guide_for, tasks_for_stage
 from . import yard
 from .crop_visibility import is_visible, visible_qs
+from . import analytics
+from .models import AnalyticsEvent
 
 
 def _valid_city(value):
@@ -117,7 +119,6 @@ def quick_plan(request):
     crop = _find_crop(request.GET.get("crop") or "")
     variant_key = (request.GET.get("variant") or "").strip()
     setup = request.GET.get("setup") or ""
-    setup = setup if setup in SETUP_LABELS else ""
     scale = request.GET.get("scale") or ""
     scale = scale if scale in POT_COUNT else ""
     sun = request.GET.get("sun") or "2"
@@ -127,6 +128,8 @@ def quick_plan(request):
     compost_ok = request.GET.get("compost_ok") == "1"
     scene = request.GET.get("scene") or "balcony"
     scene = scene if scene in ("balcony", "yard") else "balcony"
+    setup_choices = {"balcony": ("pot", "planter"), "yard": ("row1", "row2", "row3")}
+    setup = setup if setup in setup_choices[scene] else ""
     chosen_key = request.GET.get("method") or ""
     chosen = COMPOST_METHODS.get(chosen_key) if chosen_key in COMPOST_METHODS else None
 
@@ -212,7 +215,7 @@ def quick_plan(request):
     compost_method_choices = []
     if step == "compost" and crop:
         from .compost_match import match
-        space = {"pot": "balcony", "planter": "small_yard", "ground": "yard"}[setup]
+        space = "balcony" if setup == "pot" else ("small_yard" if setup == "planter" else "yard")
         compost_match = match(materials, space=space, time="1month", smell="low")
         if compost_match.get("best"):
             chosen = COMPOST_METHODS.get(compost_match["best"]["key"])
@@ -247,10 +250,15 @@ def quick_plan(request):
         container_text = guide.get("potText", "标准盆")
     elif setup == "planter":
         container_text = "种植槽：深 20–30cm，长度按 60–120cm 选；底部排水，确认阳台/小院承重。"
+    elif setup in ("row1", "row2", "row3"):
+        rows = {"row1": "一行", "row2": "两行", "row3": "三行"}[setup]
+        container_text = f"{rows}地栽：先确认排水、前茬、板结和污染历史；行距按作物冠幅留 30–60cm，成熟堆肥翻入 10–20cm。"
     elif setup == "ground":
         container_text = "直接种地上/小院：先确认排水、前茬、板结和污染历史；成熟堆肥翻入 10–20cm。"
     if guide and not container_text:
         container_text = guide.get("potText", "标准盆")
+    if step == "result":
+        analytics.record(request, AnalyticsEvent.Kind.PLAN_GENERATED, crop_key=crop.pk if crop else "")
     from urllib.parse import urlencode
     site_query = urlencode({k: v for k, v in (("kind", "balcony"), ("province", province), ("city", city),
                                              ("county", county), ("region_code", region_code)) if v})
@@ -278,9 +286,12 @@ def quick_plan(request):
         "variant": variant,
         "variant_options": sorted(variants, key=lambda item: (0 if item["scene"] == setup else 1, item["months"][0])),
         "crop_choices": visible_qs(Crop.objects.order_by("name")), "guide": guide,
-        "setup_labels": SETUP_LABELS, "scale_options": [("1-2", "1–2 棵"), ("3", "3 棵"),
-                                                        ("3-5", "3–5 棵"), ("6-10", "6–10 棵"),
-                                                        ("10+", "10 棵以上")],
+        "setup_labels": {key: SETUP_LABELS[key] for key in setup_choices[scene]},
+        "scale_options": ([("1-2", "1–2 棵"), ("3", "3 棵"), ("3-5", "3–5 棵"),
+                           ("6-10", "6–10 棵"), ("10+", "10 棵以上")]
+                          if scene == "balcony" else
+                          [("1-2", "少量（约 6 棵）"), ("3", "约 12 棵"), ("3-5", "约 20 棵"),
+                           ("6-10", "约 30 棵"), ("10+", "更多")]),
         "scale": scale, "climate": climate, "rec": rec, "pot": pot,
         "method_label": method_label, "materials": materials, "material_groups": MATERIAL_GROUPS,
         "compost_match": compost_match, "compost_method_choices": compost_method_choices,

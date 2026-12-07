@@ -15,14 +15,15 @@ INSTALLED_APPS = [
     "django.contrib.admin", "django.contrib.auth", "django.contrib.contenttypes",
     "django.contrib.sessions", "django.contrib.messages", "django.contrib.staticfiles", "opengrow",
 ]
-GUEST_MODE = os.getenv("OPENGROW_GUEST_MODE", "1") != "0" and "test" not in sys.argv
+GUEST_MODE = False  # 兼容旧配置；公测体验改为显式 /try/ 一次性账号
 
 MIDDLEWARE = [
     "django.middleware.security.SecurityMiddleware", "django.middleware.gzip.GZipMiddleware",
     "whitenoise.middleware.WhiteNoiseMiddleware",
     "django.contrib.sessions.middleware.SessionMiddleware", "django.middleware.common.CommonMiddleware",
     "django.middleware.csrf.CsrfViewMiddleware", "django.contrib.auth.middleware.AuthenticationMiddleware",
-    "opengrow.middleware.GuestModeMiddleware",
+    "opengrow.middleware.VisitorMiddleware",
+    "opengrow.middleware.AnalyticsMiddleware",
     "django.contrib.messages.middleware.MessageMiddleware", "django.middleware.clickjacking.XFrameOptionsMiddleware",
 ]
 TEMPLATES = [{"BACKEND": "django.template.backends.django.DjangoTemplates", "APP_DIRS": True,
@@ -40,9 +41,10 @@ if db:
                              "OPTIONS": {"sslmode": os.getenv("PGSSLMODE", "prefer")}}}
 else:
     DATABASES = {"default": {"ENGINE": "django.db.backends.sqlite3",
-                             "NAME": os.getenv("OPENGROW_SQLITE", BASE_DIR / "opengrow.sqlite3")}}
-    if not DEBUG:
-        raise RuntimeError("Set DATABASE_URL in production")
+                             "NAME": os.getenv("OPENGROW_SQLITE", BASE_DIR / "opengrow.sqlite3"),
+                             "OPTIONS": {"timeout": 30, "transaction_mode": "IMMEDIATE"}}}
+    if not DEBUG and os.getenv("OPENGROW_ALLOW_SQLITE") != "1":
+        raise RuntimeError("Set DATABASE_URL, or OPENGROW_ALLOW_SQLITE=1 for a single-host SQLite deployment")
 DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
 AUTH_PASSWORD_VALIDATORS = [{"NAME": f"django.contrib.auth.password_validation.{name}"} for name in (
     "UserAttributeSimilarityValidator", "MinimumLengthValidator", "CommonPasswordValidator", "NumericPasswordValidator")]
@@ -52,6 +54,14 @@ LOGOUT_REDIRECT_URL = "/"
 LANGUAGE_CODE = "zh-hans"
 TIME_ZONE = "Asia/Shanghai"
 USE_TZ = True
+# 正式账号保持登录 30 天；关闭浏览器后仍然有效。
+SESSION_COOKIE_AGE = 60 * 60 * 24 * 30
+SESSION_SAVE_EVERY_REQUEST = True
+SESSION_EXPIRE_AT_BROWSER_CLOSE = False
+SESSION_COOKIE_SAMESITE = "Lax"
+SESSION_COOKIE_HTTPONLY = True
+CSRF_COOKIE_HTTPONLY = False
+X_FRAME_OPTIONS = "DENY"
 STATIC_URL = "/static/"
 STATIC_ROOT = BASE_DIR / "staticfiles"
 FILE_UPLOAD_MAX_MEMORY_SIZE = 2 * 1024 * 1024
@@ -60,7 +70,10 @@ CSRF_TRUSTED_ORIGINS = [value for value in os.getenv("OPENGROW_TRUSTED_ORIGINS",
 if not DEBUG:
     SESSION_COOKIE_SECURE = CSRF_COOKIE_SECURE = SECURE_SSL_REDIRECT = True
     SECURE_HSTS_SECONDS = 3600
-    if os.getenv("OPENGROW_TRUST_PROXY") == "1":
+    SECURE_HSTS_INCLUDE_SUBDOMAINS = True
+    SECURE_REFERRER_POLICY = "same-origin"
+    SECURE_CROSS_ORIGIN_OPENER_POLICY = "same-origin"
+    if os.getenv("OPENGROW_TRUST_PROXY", "1") == "1":
         SECURE_PROXY_SSL_HEADER = ("HTTP_X_FORWARDED_PROTO", "https")
 
 WEATHER_ENABLED = os.environ.get("OPENGROW_WEATHER", "1") != "0" and "test" not in sys.argv
