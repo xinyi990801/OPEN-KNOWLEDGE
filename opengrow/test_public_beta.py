@@ -28,6 +28,7 @@ class PublicBetaHomeTests(TestCase):
     def test_public_beta_and_feedback_pages(self):
         self.assertEqual(self.client.get(reverse("public_beta")).status_code, 200)
         self.assertEqual(self.client.get(reverse("feedback")).status_code, 200)
+        self.assertEqual(self.client.get(reverse("how_to")).status_code, 200)
         self.assertEqual(self.client.get(reverse("dao_points")).status_code, 302)
 
 

@@ -1676,5 +1676,325 @@
     8
    ]
   }
+ },
+ {
+  "crop": "daikon",
+  "name": "白萝卜",
+  "traits": [
+   "taste"
+  ],
+  "sun_hours_min": 4,
+  "needs_support": false,
+  "reason": "根茎类，适合较深容器；按当地春秋窗口试种。",
+  "recommendation": {
+   "easy": {
+    "priority": 3,
+    "reason": "根茎类，适合较深容器；按当地春秋窗口试种。"
+   },
+   "experience": {
+    "priority": 2,
+    "reason": "根茎类，能看到从出苗到肉质根膨大。"
+   }
+  },
+  "windows": {
+   "吉林省": [
+    5,
+    6
+   ]
+  }
+ },
+ {
+  "crop": "stem-lettuce",
+  "name": "莴笋",
+  "traits": [
+   "taste"
+  ],
+  "sun_hours_min": 4,
+  "needs_support": false,
+  "reason": "叶茎兼用，适合秋冬或冷凉季；抽薹前采收。",
+  "recommendation": {
+   "easy": {
+    "priority": 3,
+    "reason": "叶茎兼用，适合秋冬或冷凉季；抽薹前采收。"
+   },
+   "experience": {
+    "priority": 2,
+    "reason": "可以观察茎部伸长与叶片变化。"
+   }
+  },
+  "windows": {
+   "西藏自治区": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  }
+ },
+ {
+  "crop": "celery",
+  "name": "芹菜",
+  "traits": [
+   "taste"
+  ],
+  "sun_hours_min": 2,
+  "needs_support": false,
+  "reason": "叶柄类，喜湿但不耐积水；苗期要稳定水分。",
+  "recommendation": {
+   "easy": {
+    "priority": 3,
+    "reason": "叶柄类，喜湿但不耐积水；苗期要稳定水分。"
+   },
+   "experience": {
+    "priority": 2,
+    "reason": "叶柄生长变化明显，适合记录。"
+   }
+  },
+  "windows": {
+   "北京市": [
+    1,
+    2,
+    6,
+    7,
+    8,
+    10,
+    11,
+    12
+   ]
+  }
+ },
+ {
+  "crop": "potato",
+  "name": "马铃薯",
+  "traits": [
+   "taste"
+  ],
+  "sun_hours_min": 6,
+  "needs_support": false,
+  "reason": "需要较大容器和健康种薯；块茎膨大期要培土。",
+  "recommendation": {
+   "easy": {
+    "priority": 3,
+    "reason": "需要较大容器和健康种薯；块茎膨大期要培土。"
+   },
+   "experience": {
+    "priority": 2,
+    "reason": "能看到出苗、开花和块茎形成。"
+   }
+  },
+  "windows": {
+   "西藏自治区": [
+    3,
+    4,
+    5
+   ]
+  }
+ },
+ {
+  "crop": "yardlong-bean",
+  "name": "豇豆",
+  "traits": [
+   "taste",
+   "fun"
+  ],
+  "sun_hours_min": 6,
+  "needs_support": true,
+  "reason": "蔓生豆类，需要支架；暖季直播，花荚期注意水分。",
+  "recommendation": {
+   "easy": {
+    "priority": 3,
+    "reason": "蔓生豆类，需要支架；暖季直播，花荚期注意水分。"
+   },
+   "experience": {
+    "priority": 2,
+    "reason": "从开花到长荚，变化很快。"
+   }
+  },
+  "windows": {
+   "河南省": [
+    4,
+    5,
+    6,
+    7
+   ]
+  }
+ },
+ {
+  "crop": "cabbage",
+  "name": "结球甘蓝",
+  "traits": [
+   "taste"
+  ],
+  "sun_hours_min": 6,
+  "needs_support": false,
+  "reason": "结球叶菜，冷凉季更稳；结球期稳定供水。",
+  "recommendation": {
+   "easy": {
+    "priority": 3,
+    "reason": "结球叶菜，冷凉季更稳；结球期稳定供水。"
+   },
+   "experience": {
+    "priority": 2,
+    "reason": "能看到莲座叶到结球的过程。"
+   }
+  },
+  "windows": {
+   "西藏自治区": [
+    4,
+    6,
+    12
+   ]
+  }
+ },
+ {
+  "crop": "welsh-onion",
+  "name": "大葱",
+  "traits": [
+   "taste"
+  ],
+  "sun_hours_min": 4,
+  "needs_support": false,
+  "reason": "葱白类，适合深盆或种植槽；可分批培土。",
+  "recommendation": {
+   "easy": {
+    "priority": 3,
+    "reason": "葱白类，适合深盆或种植槽；可分批培土。"
+   },
+   "experience": {
+    "priority": 2,
+    "reason": "观察葱白伸长，适合阳台小空间。"
+   }
+  },
+  "windows": {
+   "辽宁省": [
+    1,
+    3,
+    4,
+    9,
+    12
+   ]
+  }
+ },
+ {
+  "crop": "garlic",
+  "name": "大蒜",
+  "traits": [
+   "taste"
+  ],
+  "sun_hours_min": 4,
+  "needs_support": false,
+  "reason": "用健康蒜瓣种植；盆栽要疏松排水，避免积水。",
+  "recommendation": {
+   "easy": {
+    "priority": 3,
+    "reason": "用健康蒜瓣种植；盆栽要疏松排水，避免积水。"
+   },
+   "experience": {
+    "priority": 2,
+    "reason": "从蒜瓣出苗到蒜头形成，过程清楚。"
+   }
+  },
+  "windows": {
+   "新疆维吾尔自治区": [
+    3,
+    4,
+    9
+   ]
+  }
+ },
+ {
+  "crop": "napa-cabbage",
+  "name": "大白菜",
+  "traits": [
+   "taste"
+  ],
+  "sun_hours_min": 6,
+  "needs_support": false,
+  "reason": "结球叶菜，冷凉季种植；盆栽需较深容器。",
+  "recommendation": {
+   "easy": {
+    "priority": 3,
+    "reason": "结球叶菜，冷凉季种植；盆栽需较深容器。"
+   },
+   "experience": {
+    "priority": 2,
+    "reason": "能看到莲座叶和结球变化。"
+   }
+  },
+  "windows": {
+   "河北省": [
+    3
+   ]
+  }
+ },
+ {
+  "crop": "broccoli",
+  "name": "西兰花",
+  "traits": [
+   "taste"
+  ],
+  "sun_hours_min": 6,
+  "needs_support": false,
+  "reason": "冷凉季花球类；花球形成期稳定水肥。",
+  "recommendation": {
+   "easy": {
+    "priority": 3,
+    "reason": "冷凉季花球类；花球形成期稳定水肥。"
+   },
+   "experience": {
+    "priority": 2,
+    "reason": "花球形成过程很有观察价值。"
+   }
+  },
+  "windows": {
+   "安徽省": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  }
+ },
+ {
+  "crop": "cauliflower",
+  "name": "花椰菜",
+  "traits": [
+   "taste"
+  ],
+  "sun_hours_min": 6,
+  "needs_support": false,
+  "reason": "冷凉季花球类；花球期注意遮护和水分。",
+  "recommendation": {
+   "easy": {
+    "priority": 3,
+    "reason": "冷凉季花球类；花球期注意遮护和水分。"
+   },
+   "experience": {
+    "priority": 2,
+    "reason": "从叶片生长到花球形成，适合记录。"
+   }
+  },
+  "windows": {
+   "河北省": [
+    2,
+    3,
+    4,
+    7,
+    8
+   ]
+  }
  }
 ]
