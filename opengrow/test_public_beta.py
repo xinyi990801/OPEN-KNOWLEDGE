@@ -89,11 +89,14 @@ class FeedbackAndAnalyticsTests(TestCase):
         self.assertEqual(item.contact, "")
         self.assertTrue(AnalyticsEvent.objects.filter(kind=AnalyticsEvent.Kind.FEEDBACK).exists())
 
-    def test_stats_are_staff_only(self):
+    def test_stats_are_staff_or_explicit_permission_only(self):
+        from django.contrib.auth.models import Permission
         url = reverse("ops_stats")
         self.assertEqual(self.client.get(url).status_code, 302)
-        staff = get_user_model().objects.create_user("ops", password="secret123", is_staff=True)
-        self.client.force_login(staff)
+        ordinary = get_user_model().objects.create_user("ordinary", password="secret123")
+        self.client.force_login(ordinary)
+        self.assertNotEqual(self.client.get(url).status_code, 200)
+        ordinary.user_permissions.add(Permission.objects.get(codename="view_ops_stats"))
         self.assertEqual(self.client.get(url).status_code, 200)
 
     def test_anonymous_page_and_crop_views_are_counted(self):

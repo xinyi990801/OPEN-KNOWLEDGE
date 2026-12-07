@@ -52,7 +52,7 @@ def _variant_session_key(crop_key, variant_key):
 
 def _back_to_method(request, crop, variant):
     fields = {key: request.GET.get(key, "") for key in (
-        "city", "province", "county", "region_code", "setup", "scale", "sun")}
+        "city", "province", "county", "region_code", "setup", "scale", "sun", "scene")}
     fields.update({"crop": crop.pk if crop else "", "variant": ""})
     query = urlencode({key: value for key, value in fields.items() if value})
     return reverse("quick_plan") + ("?" + query if query else "")
@@ -140,6 +140,9 @@ def quick_plan(request):
         if custom:
             row.update(custom)
             row["custom"] = True
+            row["source_type"] = "用户修改"
+            row["source_title"] = "基于原始种法修改"
+            row["source_note"] = "月份、步骤或容器已被你改写，不再等同于原始来源。"
         variants.append(row)
     variant = next((item for item in variants if item["key"] == variant_key), None) if variant_key else None
     if not city:
@@ -220,7 +223,7 @@ def quick_plan(request):
         from .compost_match import match
         space = "balcony" if setup == "pot" else ("small_yard" if setup == "planter" else "yard")
         compost_match = match(materials, space=space, time="1month", smell="low")
-        if compost_match.get("best"):
+        if not chosen and compost_match.get("best"):
             chosen = COMPOST_METHODS.get(compost_match["best"]["key"])
             chosen_key = compost_match["best"]["key"]
         compost_method_choices = [c for c in method_choices(materials, setup, chosen_key)

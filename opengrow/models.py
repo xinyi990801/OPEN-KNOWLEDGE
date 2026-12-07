@@ -951,5 +951,6 @@ class AnalyticsEvent(models.Model):
 
     class Meta:
         indexes = [models.Index(fields=["kind", "created_at"], name="analytics_kind_created")]
+        permissions = [("view_ops_stats", "Can view public beta operations statistics")]
         verbose_name = "匿名统计事件"
         verbose_name_plural = "匿名统计事件"

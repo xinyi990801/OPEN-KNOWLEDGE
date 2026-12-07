@@ -11,7 +11,7 @@ from django.conf import settings
 from django.contrib import messages
 from django.contrib.admin.views.decorators import staff_member_required
 from django.contrib.auth import login
-from django.contrib.auth.decorators import login_required
+from django.contrib.auth.decorators import login_required, user_passes_test
 from django.contrib.auth.forms import UserCreationForm
 from django.core.exceptions import ValidationError
 from django.db import transaction
@@ -741,7 +741,11 @@ def feedback(request):
     return render(request, "feedback.html", {"form": form})
 
 
-@staff_member_required
+def _ops_allowed(user):
+    return user.is_authenticated and (user.is_staff or user.has_perm("opengrow.view_ops_stats"))
+
+
+@user_passes_test(_ops_allowed)
 def ops_stats(request):
     stats = analytics.summary(14)
     names = dict(Crop.objects.filter(pk__in=[row["crop_key"] for row in stats["top_crops"]]).values_list("pk", "name"))

@@ -6,7 +6,7 @@ from django.urls import reverse
 from io import StringIO
 
 from .closure import VerifyError, diff_documents, verify_version
-from .models import ContributorLedger, Fork, Issue, Protocol, Version
+from .models import ContributorLedger, Evidence, Fork, Issue, Protocol, Version
 from .management.commands.seed_opengrow import DEMO_IDS
 
 
@@ -34,6 +34,8 @@ class ClosureTests(TestCase):
         }
         doc["planting"] = planting
         version = Version.objects.create(protocol=child, number=1, document=doc, author=self.user)
+        for item in base.evidence.all():
+            Evidence.objects.create(version=version, source=item.source, field=item.field, locator=item.locator)
         Fork.objects.create(child=child, parent_version=base, diff_summary={"fields": 1})
         return child, version
 
@@ -66,7 +68,8 @@ class ClosureTests(TestCase):
         child, version = self.make_personal()
         with self.assertRaises(VerifyError):
             verify_version(version, self.staff, [])
-        verify_version(version, self.staff, [{"url": "https://example.com/trial", "label": "田间记录"}])
+        url = version.evidence.first().source.url
+        verify_version(version, self.staff, [{"url": url, "label": "原文证据"}])
         version.refresh_from_db()
         self.assertIsNotNone(version.verified_at)
         self.assertEqual(version.verified_by_id, self.staff.pk)

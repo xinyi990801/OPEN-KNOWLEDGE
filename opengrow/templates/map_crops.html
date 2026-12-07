@@ -11,7 +11,7 @@
   </header>
   {% if items %}
   <div class="crop-season-legend"><span><i class="season-dot"></i>参考月份</span><span>灰色为未列入参考窗口</span></div>
-  <div class="region-crop-grid">{% for item in items %}<a class="region-crop-card" href="{% url 'crop' item.key %}"><span class="region-crop-art" data-crop="{{ item.key }}" aria-hidden="true"></span><span class="region-crop-cat">{{ item.category }}</span><strong>{{ item.name }}</strong><span class="region-crop-months">{% for month in item.months %}<i>{{ month }}</i>{% endfor %}</span><span>容器：{{ item.pot }}</span><span>方法：{{ item.method }}</span><small>{{ item.how }}</small></a>{% endfor %}</div>
+  <div class="region-crop-grid">{% for item in items %}<a class="region-crop-card" href="{% url 'crop' item.key %}{% if province %}?region={{ province.name|urlencode }}{% endif %}"><span class="region-crop-art" data-crop="{{ item.key }}" aria-hidden="true"></span><span class="region-crop-cat">{{ item.category }}</span><strong>{{ item.name }}</strong><span class="region-crop-months">{% for month in item.months %}<i>{{ month }}</i>{% endfor %}</span><span>容器：{{ item.pot }}</span><span>方法：{{ item.method }}</span><small>{{ item.how }}</small></a>{% endfor %}</div>
   {% else %}<p class="empty">这里暂时没有匹配到内置气候城市，因此无法生成全年作物窗口。你仍然可以在种植地图保存地点，或直接搜作物看怎么种。</p>{% endif %}
   <p class="meta">说明：这是把 12 个月推荐汇总后的“可能可种”清单，不代表每个月都适合。每个作物的具体窗口、来源和协议，以作物页为准。</p>
 </div>

@@ -99,6 +99,9 @@ def _version_for(request, key, number):
     protocol = version.protocol
     if protocol.visibility == "private" and request.user.pk != protocol.owner_id and not request.user.is_staff:
         return None
+    licensing = version.document.get("licensing") or {}
+    if licensing.get("visibility") == "private" and request.user.pk != protocol.owner_id and not request.user.is_staff:
+        return None
     return version
 
 
@@ -127,6 +130,10 @@ def share(request, key, number):
         return render(request, "xjdao_share.html", {**cfg, "version": version, "text": text,
                                                     "article_url": article_url, "posts": []}, status=503)
     identity = getattr(request.user, "xjdao_identity", None)
+    licensing = version.document.get("licensing") or {}
+    if not licensing.get("redistribution_allowed"):
+        messages.error(request, "这个版本没有允许站外再分发，不能发布到乡建 DAO。")
+        return redirect("version", key=version.protocol_id, number=version.number)
     if request.method == "POST":
         if not identity or not identity.access_token or (identity.token_expires_at and identity.token_expires_at <= timezone.now()):
             messages.info(request, "需要重新授权乡建 DAO（登录有效期约 15 分钟）。")

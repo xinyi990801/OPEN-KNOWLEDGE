@@ -174,7 +174,10 @@ def diary_detail(request, pk):
     can_manage = request.user.is_authenticated and (request.user == diary.owner or request.user.is_staff)
     schedule = _schedule(diary.crop, diary.planted_on)
     today = timezone.localdate()
-    selected_date = parse_date(request.GET.get("date", ""))
+    try:
+        selected_date = parse_date(request.GET.get("date", ""))
+    except (TypeError, ValueError):
+        selected_date = None
     selected_task = (request.GET.get("task") or "").strip()[:80]
     selected_entries = []
     if selected_date:
@@ -204,8 +207,10 @@ def diary_entry_new(request, pk):
         occurred_on = parse_date(request.POST.get("occurred_on", ""))
     except (TypeError, ValueError):
         occurred_on = None
-    occurred_on = occurred_on or timezone.localdate()
     today = timezone.localdate()
+    if not occurred_on:
+        messages.error(request, "记录日期无效，请重新选择日历上的一天。")
+        return redirect("diary_detail", pk=pk)
     if occurred_on > today:
         messages.error(request, "未来日期只是计划，不能当作已经发生的记录；请等实际做过再记。")
         return redirect(f"{reverse('diary_detail', args=[pk])}?date={occurred_on.isoformat()}")

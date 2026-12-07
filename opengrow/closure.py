@@ -94,11 +94,21 @@ def verify_version(version, user, evidence):
     evidence = [item for item in (evidence or []) if isinstance(item, dict) and item.get("url")]
     if not evidence:
         raise VerifyError("已验证必须附至少一条证据链接，不能只改状态字段。")
+    allowed = {row.source.url for row in version.evidence.select_related("source") if row.source.url}
+    if not allowed:
+        raise VerifyError("这个版本还没有关联可核对的原文证据，不能直接标记已验证。")
+    if any(item["url"] not in allowed for item in evidence):
+        raise VerifyError("验证证据必须来自该版本已关联的原文链接，不能填任意链接。")
     if version.verified_at:
         raise VerifyError("该版本已经标记为已验证。")
     version.verified_at = timezone.now()
     version.verified_by = user
     version.verify_evidence = evidence
-    version.save(update_fields=["verified_at", "verified_by", "verify_evidence"])
+    document = dict(version.document)
+    document["verification"] = {**document.get("verification", {}),
+                                 "verification_status": "verified", "review_status": "reviewed",
+                                 "verified_at": version.verified_at.isoformat()}
+    version.document = document
+    version.save(update_fields=["verified_at", "verified_by", "verify_evidence", "document"])
     record(user, "review", "version", version.pk, note="升级已验证")
     return version
