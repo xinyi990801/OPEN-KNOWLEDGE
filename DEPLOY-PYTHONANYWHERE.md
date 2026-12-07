@@ -9,23 +9,38 @@
 https://xinyi990801.pythonanywhere.com/
 ```
 
+## 生产环境文件
+
+WSGI 和更新脚本必须读同一份 `/home/xinyi990801/opengrow/.env.production`。从仓库模板创建后填入真实密钥：
+
+```bash
+cp /home/xinyi990801/opengrow/.env.production.example /home/xinyi990801/opengrow/.env.production
+chmod 600 /home/xinyi990801/opengrow/.env.production
+```
+
+模板在 `.env.production.example`。不要把真实文件提交到 Git。
+
 ## 生产 WSGI 必须包含
 
 ```python
 import os
 import sys
+from pathlib import Path
 
 path = "/home/xinyi990801/opengrow"
 if path not in sys.path:
     sys.path.insert(0, path)
 
+env_file = Path(path) / ".env.production"
+if not env_file.is_file():
+    raise RuntimeError("Missing .env.production")
+for line in env_file.read_text(encoding="utf-8").splitlines():
+    line = line.strip()
+    if line and not line.startswith("#") and "=" in line:
+        key, value = line.split("=", 1)
+        os.environ[key.strip()] = value.strip().strip('"').strip("'")
+
 os.environ["DJANGO_SETTINGS_MODULE"] = "opengrow.settings"
-os.environ["OPENGROW_DEBUG"] = "0"
-os.environ["OPENGROW_SECRET_KEY"] = "从密码管理器读取，不写进仓库"
-os.environ["OPENGROW_ALLOW_SQLITE"] = "1"
-os.environ["OPENGROW_HOSTS"] = "xinyi990801.pythonanywhere.com"
-os.environ["OPENGROW_TRUSTED_ORIGINS"] = "https://xinyi990801.pythonanywhere.com"
-os.environ["OPENGROW_TRUST_PROXY"] = "1"
 
 from django.core.wsgi import get_wsgi_application
 application = get_wsgi_application()
@@ -41,7 +56,16 @@ application = get_wsgi_application()
 ## 更新顺序
 
 ```bash
+# 更新脚本会自动读取 .env.production，并在迁移前校验 SQLite 目标库
+bash "$HOME/opengrow/scripts/pa_update.sh"
+```
+
+手工等价命令：
+
+```bash
+set -a; . "$HOME/opengrow/.env.production"; set +a
 cd "$HOME/opengrow"
+python3.12 manage.py check_db_target --require-sqlite "$HOME/opengrow/opengrow.sqlite3"
 git pull --ff-only
 python3.12 manage.py migrate --noinput
 python3.12 manage.py seed_balcony

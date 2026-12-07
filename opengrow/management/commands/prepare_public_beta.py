@@ -12,7 +12,7 @@ class Command(BaseCommand):
     help = "创建用于公测运营统计的内部账号（不在公开页面出现）。"
 
     def add_arguments(self, parser):
-        parser.add_argument("--password", default=os.getenv("OPENGROW_OPS_PASSWORD", ""))
+        parser.add_argument("--password", default=None)
 
     def handle(self, *args, **options):
         User = get_user_model()
@@ -20,10 +20,9 @@ class Command(BaseCommand):
         user, created = User.objects.get_or_create(
             username="beta-ops", defaults={"email": "ops@opengrow.local"})
         if created and not password:
-            raise CommandError("首次创建运营账号必须提供 --password 或 OPENGROW_OPS_PASSWORD")
+            raise CommandError("首次创建运营账号必须显式提供 --password")
         user.is_staff = False
         user.is_superuser = False
-        user.is_active = True
         if password:
             user.set_password(password)
         user.groups.clear()
