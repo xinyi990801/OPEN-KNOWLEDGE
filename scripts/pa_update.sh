@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 set -euo pipefail
-ENV_FILE="${OPENGROW_PROD_ENV:-$HOME/opengrow/.env.production}"
+ENV_FILE="$HOME/opengrow/.env.production"
 if [ ! -f "$ENV_FILE" ]; then
   echo "Missing production environment file: $ENV_FILE" >&2
   echo "Refusing to migrate against an unknown database." >&2

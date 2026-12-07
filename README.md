@@ -15,7 +15,7 @@ uv run python manage.py runserver 127.0.0.1:8766
 
 访问 [本地应用](http://127.0.0.1:8766/)；使用页面注册功能进入个人工作区。运行 `uv run python manage.py createsuperuser` 后可进入 [资料工作台](http://127.0.0.1:8766/manage/intake/) 及 [管理后台](http://127.0.0.1:8766/admin/)。
 
-首次部署时，复制 `.env.example` 为 `.env` 并填写连接配置、强随机密钥与 HTTPS 域名；本地开发如需热加载，显式设置 `OPENGROW_DEBUG=1`，生产必须保持 `0`。先用 `uv run --env-file .env python manage.py migrate` 建库，再按需运行 `seed_opengrow` 及 `collectstatic --noinput`。生产进程可通过 `uv run --env-file .env gunicorn opengrow.wsgi:application` 启动，并接入 HTTPS 反向代理。种子导入可重复执行，保留已有记录。本站尚未部署到公网。
+首次部署时，生产复制 `.env.production.example` 为 `.env.production` 并填写连接配置、强随机密钥与 HTTPS 域名；本地开发可复制 `.env.example` 为 `.env` 并显式设置 `OPENGROW_DEBUG=1`，生产必须保持 `0`。生产 Gunicorn 示例使用 `--env-file .env.production`。先用 `uv run --env-file .env python manage.py migrate` 建库，再按需运行 `seed_opengrow` 及 `collectstatic --noinput`。生产进程可通过 `uv run --env-file .env gunicorn opengrow.wsgi:application` 启动，并接入 HTTPS 反向代理。种子导入可重复执行，保留已有记录。本站尚未部署到公网。
 
 ## 可用功能
 

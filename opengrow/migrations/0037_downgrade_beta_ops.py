@@ -17,6 +17,10 @@ def downgrade_beta_ops(apps, schema_editor):
                 name="Can view public beta operations statistics",
                 content_type=content_type,
             )
+        else:
+            # The permission/content type will be created by post_migrate.
+            # Never clear the account's access without being able to grant it.
+            return
     user.is_staff = False
     user.is_superuser = False
     user.save(update_fields=["is_staff", "is_superuser"])
