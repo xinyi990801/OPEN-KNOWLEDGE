@@ -218,8 +218,14 @@ class CompostApplicationForm(forms.ModelForm):
 
     def clean(self):
         values = super().clean()
-        if not values.get("site") and not values.get("cycle"):
+        site = values.get("site")
+        cycle = values.get("cycle")
+        if not site and not cycle:
             raise forms.ValidationError("请选择施用的地块，或关联一个种植周期。")
+        if site and cycle and cycle.site_id != site.pk:
+            raise forms.ValidationError("关联种植周期属于另一个地块，请统一地块或周期。")
+        if cycle and not site:
+            values["site"] = cycle.site
         return values
 
 

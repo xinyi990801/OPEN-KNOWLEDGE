@@ -169,8 +169,11 @@ def verify(request, key, number):
     })
 
 
+@login_required
 @require_GET
 def contributor(request, pk):
     from django.contrib.auth import get_user_model
     user = get_object_or_404(get_user_model(), pk=pk)
+    if user.pk != request.user.pk and not request.user.is_staff and not request.user.has_perm("opengrow.view_ops_stats"):
+        return JsonResponse({"error": "只能查看自己的贡献账本。"}, status=403)
     return JsonResponse(ledger_summary(user))

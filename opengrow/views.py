@@ -693,7 +693,10 @@ def try_now(request):
     Every click creates a fresh user. Guests never share records with each
     other or with the internal demo account.
     """
+    next_url = _safe_next(request.POST.get("next"))
     if request.user.is_authenticated:
+        if next_url:
+            return redirect(next_url)
         if getattr(request.user, "guest_profile", None):
             return redirect("quick_plan")
         return redirect("mine")
@@ -708,7 +711,7 @@ def try_now(request):
         request.session["quick_location"] = {
             "city": "大理", "province": "云南省", "county": "大理市", "region_code": "532901"}
     analytics.record(request, AnalyticsEvent.Kind.GUEST_START)
-    return redirect("quick_plan")
+    return redirect(next_url or "quick_plan")
 
 
 def public_beta(request):

@@ -13,7 +13,7 @@
   <div class="panel beta-cta">
     <strong>第一次来？</strong>
     <p>不用注册，先进入一个独立的体验空间走一遍：地点 → 作物 → 种法 → 堆肥 → 方案。</p>
-    <form method="post" action="{% url 'try_now' %}">{% csrf_token %}<button class="button" type="submit">一键体验</button></form>
+    <form method="post" action="{% url 'try_now' %}">{% csrf_token %}{% if next %}<input type="hidden" name="next" value="{{ next }}">{% endif %}<button class="button" type="submit">一键体验</button></form>
   </div>
   <p>想长期保存？ <a href="{% url 'signup' %}">创建自己的账户</a> · <a href="{% url 'public_beta' %}">公测与隐私说明</a></p>
 </div>

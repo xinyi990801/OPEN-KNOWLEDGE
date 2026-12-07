@@ -39,7 +39,8 @@ def issues(request, key, number):
                 treatment=(request.POST.get("treatment") or ""),
                 conclusion=(request.POST.get("conclusion") or ""),
             )
-            record(request.user, "issue", "issue", issue.pk, note=f"v{version.number}")
+            if not issue.is_anonymous:
+                record(request.user, "issue", "issue", issue.pk, note=f"v{version.number}")
             messages.success(request, "问题已记录，感谢反馈。")
             return redirect("issues", key=protocol.pk, number=version.number)
     rows = version.issues.select_related("reporter")[:50]

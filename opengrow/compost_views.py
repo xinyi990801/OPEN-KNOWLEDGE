@@ -37,7 +37,7 @@ def batch_detail(request, pk):
     if request.method == "POST" and form.is_valid():
         application = form.save(commit=False)
         application.batch = batch
-        if application.cycle and not application.site:
+        if application.cycle:
             application.site = application.cycle.site
         application.save()
         if application.cycle:

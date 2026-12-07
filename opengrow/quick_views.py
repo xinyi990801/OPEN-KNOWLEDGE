@@ -2,8 +2,7 @@
 from __future__ import annotations
 
 import re
-import base64
-import json
+import uuid
 from urllib.parse import urlencode
 
 from django.contrib import messages
@@ -12,8 +11,8 @@ from django.shortcuts import redirect, render
 from django.urls import reverse
 from django.utils import timezone
 
-from .balcony import (CITY_CLIMATE, COMMON_FLOWERS, COMMON_VEGETABLES, GOALS, NATIONAL_CITIES,
-                      city_climate, rank_crops)
+from .balcony import (CITY_CLIMATE, CITY_PROVINCE, COMMON_FLOWERS, COMMON_VEGETABLES, GOALS,
+                      NATIONAL_CITIES, city_climate, rank_crops)
 from .compost_advice import POT_COUNT, SETUP_LABELS, recommend_setup, scale_options
 from .compost_guides import METHODS as COMPOST_METHODS
 from .compost_match import MATERIAL_GROUPS, method_choices
@@ -109,15 +108,30 @@ def quick_plan(request):
     county = (request.GET.get("county") or "").strip()[:80]
     region_code = (request.GET.get("region_code") or "").strip()[:16]
     if city:
+        # Keep the province bound to the accepted climate city; never pair a
+        # new map region with a city from another province.
+        province = CITY_PROVINCE.get(city, province)
         request.session["quick_location"] = {
             "city": city, "province": province, "county": county, "region_code": region_code}
+    elif province:
+        # A map selection may resolve to a county without an internal climate
+        # city. Use a city from the selected province, or ask for one; never
+        # fall back to a stale city from a previous region.
+        candidates = [item for item, item_province in CITY_PROVINCE.items()
+                      if item_province == province and item in CITY_CLIMATE]
+        if candidates:
+            city = candidates[0]
+            request.session["quick_location"] = {
+                "city": city, "province": province, "county": county, "region_code": region_code}
+        else:
+            messages.info(request, "这个区县暂时没有内置气候参考城市，请选择附近城市。")
     else:
         saved = request.session.get("quick_location") or {}
         if _valid_city(str(saved.get("city") or "")):
             city = saved["city"]
-            province = province or str(saved.get("province") or "")
-            county = county or str(saved.get("county") or "")
-            region_code = region_code or str(saved.get("region_code") or "")
+            province = str(saved.get("province") or "")
+            county = str(saved.get("county") or "")
+            region_code = str(saved.get("region_code") or "")
     crop = _find_crop(request.GET.get("crop") or "")
     variant_key = (request.GET.get("variant") or "").strip()
     setup = request.GET.get("setup") or ""
@@ -272,20 +286,24 @@ def quick_plan(request):
                                              ("county", county), ("region_code", region_code)) if v})
     save_url = reverse("growing_site_new") + "?" + site_query if site_query else reverse("growing_site_new")
     method_label = next((label for key, label, _ in guide["methods"] if key == guide["recommend"]), "") if guide else ""
-    plan_snapshot = {
-        "variant": (variant or {}).get("name") or method_label or "",
-        "variant_steps": list((variant or {}).get("steps") or [])[:8],
-        "container": container_text,
-        "setup": setup,
-        "scale": scale,
-        "month": month,
-        "compost": {
-            "title": (rec or {}).get("method_title") or "",
-            "ratio": (rec or {}).get("ratio") or "",
-            "amount": (rec or {}).get("amount") or "",
-        },
-    }
-    plan_token = base64.urlsafe_b64encode(json.dumps(plan_snapshot, ensure_ascii=False).encode("utf-8")).decode("ascii")
+    plan_token = ""
+    plan_snapshot = {}
+    if step == "result" and crop:
+        plan_snapshot = {
+            "variant": (variant or {}).get("name") or method_label or "",
+            "variant_steps": list((variant or {}).get("steps") or [])[:8],
+            "container": container_text,
+            "setup": setup,
+            "scale": scale,
+            "month": month,
+            "compost": {
+                "title": (rec or {}).get("method_title") or "",
+                "ratio": (rec or {}).get("ratio") or "",
+                "amount": (rec or {}).get("amount") or "",
+            },
+        }
+        plan_token = uuid.uuid4().hex
+        request.session["diary_plan_snapshot"] = {"token": plan_token, "data": plan_snapshot}
     diary_query = urlencode({k: v for k, v in (("crop", crop.pk if crop else ""), ("province", province),
                                               ("city", city), ("county", county), ("region_code", region_code),
                                               ("setup", setup), ("scale", scale), ("plan", plan_token)) if v})
