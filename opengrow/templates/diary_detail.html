@@ -20,6 +20,7 @@
     <p class="lead">每一天的记录会留在这张日历上，也可以选择同步到知识共创。</p>
     {% endif %}
   </section>
+  {% if diary.plan_snapshot %}<section class="panel plan-snapshot-panel"><p class="home-kicker">PLAN SNAPSHOT / 方案快照</p><h2>这一茬采用的方案</h2><p><strong>种法：</strong>{{ diary.plan_snapshot.variant|default:"按通用作物指南" }}</p>{% if diary.plan_snapshot.container %}<p><strong>容器：</strong>{{ diary.plan_snapshot.container }}</p>{% endif %}{% if diary.plan_snapshot.compost.title %}<p><strong>堆肥：</strong>{{ diary.plan_snapshot.compost.title }}{% if diary.plan_snapshot.compost.ratio %} · {{ diary.plan_snapshot.compost.ratio }}{% endif %}</p>{% endif %}<p class="meta">生成方案时的快照，不会随后续改方案而变化。</p></section>{% endif %}
   <section class="panel diary-calendar-panel">
     <h2>这茬的日历</h2>
     {% include '_diary_calendar.html' %}

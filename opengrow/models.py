@@ -499,6 +499,7 @@ class GardenDiary(models.Model):
     setup = models.CharField(max_length=12, blank=True)
     scale = models.CharField(max_length=12, blank=True)
     notes = models.TextField(blank=True)
+    plan_snapshot = models.JSONField(default=dict, blank=True)  # 从快速方案进入日记时保存的当时方案
     photo = models.BinaryField(blank=True, default=bytes)
     has_photo = models.BooleanField(default=False)
     visibility = models.CharField(max_length=12, choices=Visibility.choices, default=Visibility.PUBLIC)

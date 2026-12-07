@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import re
+import uuid
 from urllib.parse import urlencode
 
 from django.contrib import messages
@@ -269,11 +270,26 @@ def quick_plan(request):
     site_query = urlencode({k: v for k, v in (("kind", "balcony"), ("province", province), ("city", city),
                                              ("county", county), ("region_code", region_code)) if v})
     save_url = reverse("growing_site_new") + "?" + site_query if site_query else reverse("growing_site_new")
+    method_label = next((label for key, label, _ in guide["methods"] if key == guide["recommend"]), "") if guide else ""
+    plan_token = uuid.uuid4().hex[:14]
+    plan_snapshot = {
+        "variant": (variant or {}).get("name") or method_label or "",
+        "variant_steps": list((variant or {}).get("steps") or [])[:8],
+        "container": container_text,
+        "setup": setup,
+        "scale": scale,
+        "month": month,
+        "compost": {
+            "title": (rec or {}).get("method_title") or "",
+            "ratio": (rec or {}).get("ratio") or "",
+            "amount": (rec or {}).get("amount") or "",
+        },
+    }
+    request.session[f"diary_plan_{plan_token}"] = plan_snapshot
     diary_query = urlencode({k: v for k, v in (("crop", crop.pk if crop else ""), ("province", province),
                                               ("city", city), ("county", county), ("region_code", region_code),
-                                              ("setup", setup), ("scale", scale)) if v})
+                                              ("setup", setup), ("scale", scale), ("plan", plan_token)) if v})
     diary_url = reverse("diary_new") + "?" + diary_query if diary_query else reverse("diary_new")
-    method_label = next((label for key, label, _ in guide["methods"] if key == guide["recommend"]), "") if guide else ""
     tasks = tasks_for_stage(guide, "planning") if guide else []
     scene_params = request.GET.copy()
     scene_params.pop("scene", None)

@@ -114,6 +114,8 @@ def _next_task(schedule, today):
 @login_required
 def diary_new(request):
     crop = get_object_or_404(Crop, pk=(request.GET.get("crop") or request.POST.get("crop") or ""))
+    plan_token = (request.GET.get("plan") or request.POST.get("plan") or "").strip()[:40]
+    plan_snapshot = request.session.get(f"diary_plan_{plan_token}", {}) if plan_token else {}
     planted_on = request.GET.get("planted_on") or timezone.localdate().isoformat()
     initial = {"planted_on": planted_on}
     form = GardenDiaryForm(request.POST or None, request.FILES or None, initial=initial)
@@ -127,10 +129,13 @@ def diary_new(request):
         diary.region_code = (request.POST.get("region_code") or "").strip()[:16]
         diary.setup = (request.POST.get("setup") or "").strip()[:12]
         diary.scale = (request.POST.get("scale") or "").strip()[:12]
+        diary.plan_snapshot = plan_snapshot
         photo = form.cleaned_data.get("photo")
         diary.photo = photo or b""
         diary.has_photo = bool(photo)
         diary.save()
+        if plan_token:
+            request.session.pop(f"diary_plan_{plan_token}", None)
         return redirect("diary_detail", pk=diary.pk)
     from .models import DiaryEntry
     last_note = (DiaryEntry.objects.filter(diary__owner=request.user, diary__crop=crop)
@@ -156,6 +161,7 @@ def diary_new(request):
         "county": request.GET.get("county", ""), "region_code": request.GET.get("region_code", ""),
         "setup": request.GET.get("setup", ""), "scale": request.GET.get("scale", ""),
         "note_presets": presets, "last_note": last_note,
+        "plan_token": plan_token, "plan_snapshot": plan_snapshot,
     })
 
 
