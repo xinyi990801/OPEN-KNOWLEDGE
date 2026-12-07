@@ -2,6 +2,8 @@
 from __future__ import annotations
 
 from calendar import monthrange
+import base64
+import json
 from datetime import date, timedelta
 
 from django.contrib import messages
@@ -111,11 +113,35 @@ def _next_task(schedule, today):
     return schedule[-1] if schedule else None
 
 
+def _decode_plan_token(token):
+    if not token or len(token) > 5000:
+        return {}
+    try:
+        padded = token + "=" * (-len(token) % 4)
+        value = json.loads(base64.urlsafe_b64decode(padded).decode("utf-8"))
+    except (ValueError, UnicodeError, json.JSONDecodeError):
+        return {}
+    if not isinstance(value, dict):
+        return {}
+    # Only keep short display fields; never trust arbitrary keys into templates.
+    return {
+        "variant": str(value.get("variant") or "")[:120],
+        "container": str(value.get("container") or "")[:300],
+        "setup": str(value.get("setup") or "")[:20],
+        "scale": str(value.get("scale") or "")[:20],
+        "month": value.get("month") if isinstance(value.get("month"), int) else None,
+        "compost": {
+            "title": str((value.get("compost") or {}).get("title") or "")[:120],
+            "ratio": str((value.get("compost") or {}).get("ratio") or "")[:120],
+        },
+    }
+
+
 @login_required
 def diary_new(request):
     crop = get_object_or_404(Crop, pk=(request.GET.get("crop") or request.POST.get("crop") or ""))
-    plan_token = (request.GET.get("plan") or request.POST.get("plan") or "").strip()[:40]
-    plan_snapshot = request.session.get(f"diary_plan_{plan_token}", {}) if plan_token else {}
+    plan_token = (request.GET.get("plan") or request.POST.get("plan") or "").strip()[:5000]
+    plan_snapshot = _decode_plan_token(plan_token)
     planted_on = request.GET.get("planted_on") or timezone.localdate().isoformat()
     initial = {"planted_on": planted_on}
     form = GardenDiaryForm(request.POST or None, request.FILES or None, initial=initial)
@@ -134,8 +160,6 @@ def diary_new(request):
         diary.photo = photo or b""
         diary.has_photo = bool(photo)
         diary.save()
-        if plan_token:
-            request.session.pop(f"diary_plan_{plan_token}", None)
         return redirect("diary_detail", pk=diary.pk)
     from .models import DiaryEntry
     last_note = (DiaryEntry.objects.filter(diary__owner=request.user, diary__crop=crop)
@@ -198,6 +222,7 @@ def diary_detail(request, pk):
         "prev_cal": prev_cal, "next_cal": next_cal,
         "next_task": _next_task(schedule, today), "today": today,
         "prev_cal_query": _calendar_query(request, prev_cal), "next_cal_query": _calendar_query(request, next_cal),
+        "can_manage": can_manage,
         "entry_form": DiaryEntryForm(initial={"publish": bool(can_manage and diary.visibility == GardenDiary.Visibility.PUBLIC)}),
         "selected_date": selected_date, "selected_task": selected_task,
         "selected_entries": selected_entries,

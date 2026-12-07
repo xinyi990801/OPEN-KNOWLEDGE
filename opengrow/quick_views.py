@@ -2,7 +2,8 @@
 from __future__ import annotations
 
 import re
-import uuid
+import base64
+import json
 from urllib.parse import urlencode
 
 from django.contrib import messages
@@ -271,7 +272,6 @@ def quick_plan(request):
                                              ("county", county), ("region_code", region_code)) if v})
     save_url = reverse("growing_site_new") + "?" + site_query if site_query else reverse("growing_site_new")
     method_label = next((label for key, label, _ in guide["methods"] if key == guide["recommend"]), "") if guide else ""
-    plan_token = uuid.uuid4().hex[:14]
     plan_snapshot = {
         "variant": (variant or {}).get("name") or method_label or "",
         "variant_steps": list((variant or {}).get("steps") or [])[:8],
@@ -285,7 +285,7 @@ def quick_plan(request):
             "amount": (rec or {}).get("amount") or "",
         },
     }
-    request.session[f"diary_plan_{plan_token}"] = plan_snapshot
+    plan_token = base64.urlsafe_b64encode(json.dumps(plan_snapshot, ensure_ascii=False).encode("utf-8")).decode("ascii")
     diary_query = urlencode({k: v for k, v in (("crop", crop.pk if crop else ""), ("province", province),
                                               ("city", city), ("county", county), ("region_code", region_code),
                                               ("setup", setup), ("scale", scale), ("plan", plan_token)) if v})

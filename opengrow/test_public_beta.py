@@ -131,6 +131,19 @@ class DiaryPrivacyTests(TestCase):
         page = self.client.get(reverse("diary_detail", args=[diary.pk]), {"date": "2026-11-02", "task": "浇水"})
         self.assertContains(page, "私密笔记")
 
+    def test_plan_snapshot_is_private_to_owner(self):
+        from .models import GardenDiary
+        owner = self._user("snapshot-owner")
+        viewer = self._user("snapshot-viewer")
+        diary = GardenDiary.objects.create(owner=owner, crop_id="lettuce", planted_on="2026-11-01",
+                                           visibility="public",
+                                           plan_snapshot={"variant": "我的私房种法", "container": "私房容器",
+                                                          "compost": {"title": "私房堆肥"}})
+        self.client.force_login(viewer)
+        self.assertNotContains(self.client.get(reverse("diary_detail", args=[diary.pk])), "我的私房种法")
+        self.client.force_login(owner)
+        self.assertContains(self.client.get(reverse("diary_detail", args=[diary.pk])), "我的私房种法")
+
     def test_private_diary_cannot_publish_entry(self):
         from .models import DiaryEntry, GardenDiary
         owner = self._user("private-owner")
