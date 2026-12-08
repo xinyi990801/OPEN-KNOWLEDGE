@@ -32,7 +32,7 @@
       <fieldset class="start-options"><legend>种在哪</legend>{% for key,label in setup_labels.items %}<label class="start-option"><input type="radio" name="setup" value="{{ key }}"{% if key == setup %} checked{% endif %} required><span><strong>{{ label }}</strong><small>{% if key == 'pot' %}阳台/窗台，好移动{% elif key == 'planter' %}阳台，长条种植槽{% elif key == 'row1' %}小院地栽第一行，约 3–5㎡{% elif key == 'row2' %}小院地栽两行，约 6–10㎡{% elif key == 'row3' %}小院地栽三行，约 10–15㎡{% else %}院子/菜地{% endif %}</small></span></label>{% endfor %}</fieldset>
       <fieldset class="start-options"><legend>大概多少棵</legend>{% for key,label in scale_options %}<label class="start-option"><input type="radio" name="scale" value="{{ key }}"{% if key == scale %} checked{% endif %} required><span><strong>{{ label }}</strong></span></label>{% endfor %}</fieldset>
       <fieldset class="start-options"><legend>每天直射光</legend><label class="start-option"><input type="radio" name="sun" value="0"{% if sun == '0' %} checked{% endif %}><span><strong>少于 2 小时</strong><small>北向/被遮挡</small></span></label><label class="start-option"><input type="radio" name="sun" value="2"{% if sun == '2' %} checked{% endif %}><span><strong>2–5 小时</strong><small>{% if scene == 'yard' %}院内半日照{% else %}大多数阳台{% endif %}</small></span></label><label class="start-option"><input type="radio" name="sun" value="6"{% if sun == '6' %} checked{% endif %}><span><strong>6 小时以上</strong><small>{% if scene == 'yard' %}院内全日照/开阔{% else %}南向/露台{% endif %}</small></span></label></fieldset>
-      <button class="button">下一步：看堆肥</button>
+      <button class="button">下一步</button>
     </form>
   </section>
 

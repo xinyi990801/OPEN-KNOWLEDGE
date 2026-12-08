@@ -6,6 +6,7 @@
   {% if plan_snapshot %}<section class="panel plan-snapshot-panel"><p class="home-kicker">FROM YOUR PLAN / 方案快照</p><h2>这一茬采用的方案</h2><p><strong>种法：</strong>{{ plan_snapshot.variant|default:"按通用作物指南" }}</p>{% if plan_snapshot.container %}<p><strong>容器：</strong>{{ plan_snapshot.container }}</p>{% endif %}{% if plan_snapshot.compost.title %}<p><strong>堆肥：</strong>{{ plan_snapshot.compost.title }}{% if plan_snapshot.compost.ratio %} · {{ plan_snapshot.compost.ratio }}{% endif %}</p>{% endif %}<p class="meta">这是生成方案时的快照，不会随后续改方案而变化。</p></section>{% endif %}
   <section class="panel diary-calendar-panel">
     <h2>这茬的时间表</h2>
+    {% if plan_snapshot %}<p class="message">下面的日历是按通用作物阶段排的观察提醒，不是所选种法的确定施肥日；具体步骤以“方案快照”和所选种法为准。</p>{% endif %}
     <p class="meta">先看日历；今天的记录直接填在下面这一步里。</p>
     {% include '_diary_calendar.html' %}
     <div class="diary-inline-record">

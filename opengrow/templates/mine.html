@@ -1,11 +1,11 @@
 {% extends 'base.html' %}{% block content %}
 <div class="wrap page mine-page">
   <h1>我的</h1>
-  <p class="lead">我的地块、我的记录、我的方案，三个入口就够了。</p>
+  <p class="lead">我的地块、我的记录、我的种植法，三个入口就够了。</p>
   <div class="mine-grid">
     <a class="mine-card" href="{% url 'growing_sites' %}"><span>01</span><h2>我的地块</h2><p>保存过的阳台、小院和农场。</p><strong>{{ sites_count }} 个地块 →</strong></a>
     <a class="mine-card" href="#my-diaries"><span>02</span><h2>我的记录</h2><p>什么时候种、什么时候追肥、照片。</p><strong>{{ diaries_count }} 条记录 →</strong></a>
-    <a class="mine-card" href="#my-plans"><span>03</span><h2>我的方案</h2><p>自己保存和复制过的种植法。</p><strong>{{ versions|length }} 份方案 →</strong></a>
+    <a class="mine-card" href="#my-plans"><span>03</span><h2>我的种植法</h2><p>自己保存和复制过的种植法。</p><strong>{{ versions|length }} 份方案 →</strong></a>
   </div>
 
   <section class="section" id="my-diaries">
@@ -14,8 +14,8 @@
   </section>
 
   <section class="section" id="my-plans">
-    <div class="heading"><div><h2>我的方案</h2><p>自己的种植法。</p></div><a class="button" href="{% url 'new' %}">新建种植法</a></div>
-    {% for v in versions %}{% if v %}{% include 'protocol_card.html' %}{% endif %}{% empty %}<p class="empty">还没有自己的方案。可以从<a href="{% url 'catalog' %}">种植协议</a>复制一份。</p>{% endfor %}
+    <div class="heading"><div><h2>我的种植法</h2><p>自己的种植法。</p></div><a class="button" href="{% url 'new' %}">新建种植法</a></div>
+    {% for v in versions %}{% if v %}{% include 'protocol_card.html' %}{% endif %}{% empty %}<p class="empty">还没有自己的种植法。可以从<a href="{% url 'catalog' %}">种植协议</a>复制一份。</p>{% endfor %}
     <details class="mine-more"><summary>我的收藏</summary>{% for v in favorites %}{% if v %}{% include 'protocol_card.html' %}{% endif %}{% empty %}<p class="empty">还没有收藏。</p>{% endfor %}</details>
   </section>
 
