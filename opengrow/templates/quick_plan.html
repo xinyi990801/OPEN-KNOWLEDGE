@@ -8,7 +8,8 @@
     <span class="rail-step{% if step == 'city' %} is-active{% elif step != 'city' %} is-done{% endif %}"><i>1</i>地方</span><span class="rail-line{% if step != 'city' %} is-done{% endif %}"></span>
     <span class="rail-step{% if step == 'crop' %} is-active{% elif step == 'conditions' or step == 'compost' or step == 'result' %} is-done{% endif %}"><i>2</i>作物</span><span class="rail-line{% if step == 'conditions' or step == 'compost' or step == 'result' %} is-done{% endif %}"></span>
     <span class="rail-step{% if step == 'conditions' %} is-active{% elif step == 'compost' or step == 'result' %} is-done{% endif %}"><i>3</i>条件</span><span class="rail-line{% if step == 'compost' or step == 'result' %} is-done{% endif %}"></span>
-    <span class="rail-step{% if step == 'compost' or step == 'result' %} is-active{% endif %}"><i>4</i>方案</span>
+    <span class="rail-step{% if step == 'method' %} is-active{% elif step == 'result' %} is-done{% endif %}"><i>4</i>种法</span><span class="rail-line{% if step == 'result' %} is-done{% endif %}"></span>
+    <span class="rail-step{% if step == 'compost' or step == 'result' %} is-active{% endif %}"><i>5</i>方案</span>
   </div>
 
   {% if step == "city" %}

@@ -18,6 +18,7 @@
     {% else %}
     <h2>点日历上的「种 / 肥 / 查 / 收」，在这里记录</h2>
     <p class="lead">每一天的记录会留在这张日历上，也可以选择同步到知识共创。</p>
+    {% if can_manage %}<p class="actions"><a class="button" href="?date={{ today|date:'Y-m-d' }}&amp;task=自由观察#record-panel">记今天 · {{ today|date:"n 月 j 日" }}</a></p>{% endif %}
     {% endif %}
   </section>
   {% if diary.plan_snapshot and can_manage %}<section class="panel plan-snapshot-panel"><p class="home-kicker">PLAN SNAPSHOT / 方案快照</p><h2>这一茬采用的方案</h2><p><strong>种法：</strong>{{ diary.plan_snapshot.variant|default:"按通用作物指南" }}</p>{% if diary.plan_snapshot.container %}<p><strong>容器：</strong>{{ diary.plan_snapshot.container }}</p>{% endif %}{% if diary.plan_snapshot.compost.title %}<p><strong>堆肥：</strong>{{ diary.plan_snapshot.compost.title }}{% if diary.plan_snapshot.compost.ratio %} · {{ diary.plan_snapshot.compost.ratio }}{% endif %}</p>{% endif %}<p class="meta">生成方案时的快照，不会随后续改方案而变化。</p></section>{% endif %}
