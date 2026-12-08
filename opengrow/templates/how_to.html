@@ -27,6 +27,7 @@
     <details><summary>发现内容有误怎么办？</summary><p>到 <a href="{% url 'feedback' %}">反馈与纠错</a> 写清作物名、页面位置和问题。手机问题也可以一起反馈。</p></details>
   </section>
 
+  <p class="meta">还没准备好真的种？可以先走一遍 <a href="{% url 'simulation_home' %}">3–5 分钟的一畦体验</a>，再决定。</p>
   <div class="howto-cta"><form method="post" action="{% url 'try_now' %}">{% csrf_token %}<button class="button" type="submit">一键体验，不用注册</button></form><a class="outline" href="{% url 'public_beta' %}">先看公测与隐私说明</a></div>
 </div>
 {% endblock %}

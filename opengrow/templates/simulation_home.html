@@ -1,0 +1,21 @@
+{% extends 'base.html' %}{% load static %}{% block title %}先体验种一茬 · 知耕{% endblock %}{% block content %}
+<div class="wrap page simulation-page">
+  <p class="crumb"><a href="{% url 'home' %}">首页</a> / 体验种植</p>
+  <p class="home-kicker">TRY ONE BED / 一畦体验</p>
+  <h1>还没种过？<br>先走完一茬。</h1>
+  <p class="lead">把真实种植里最容易做错的 7 个动作，压缩成一次 3–5 分钟的体验：播种、堆肥、整地、定植、浇水、观察、收成。</p>
+  <div class="message simulation-note"><strong>这是模拟体验，不是真实收成。</strong>它不会生成真实的地块或农事记录，也不进入知识共创；每一步都建议你回到作物页核对真实来源。</div>
+  <div class="simulation-grid">
+    {% for item in crops %}
+    <a class="simulation-card" href="{% url 'simulation_play' item.key %}">
+      <img src="{% static item.art %}" alt="{{ item.name }}水彩图" loading="lazy">
+      <span class="simulation-card-cat">{{ item.category }}</span>
+      <strong>{{ item.name }}</strong>
+      <p>{{ item.intro }}</p>
+      <span class="simulation-card-cta">开始这一畦 →</span>
+    </a>
+    {% endfor %}
+  </div>
+  <p class="meta">体验依据来自常见家庭种植做法，具体品种、容器和地区仍需看作物的来源与提示。想直接种，随时可以回到 <a href="{% url 'quick_plan' %}">真实种植流程</a>。</p>
+</div>
+{% endblock %}

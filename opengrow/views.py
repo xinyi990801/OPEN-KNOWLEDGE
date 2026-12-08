@@ -719,6 +719,53 @@ def how_to(request):
     return render(request, "how_to.html")
 
 
+def simulation_home(request):
+    from .simulation import public_crops
+    return render(request, "simulation_home.html", {"crops": public_crops()})
+
+
+def simulation_play(request, key):
+    from .simulation import SIM_CROPS, STAGES, stage_options
+    crop = SIM_CROPS.get(key)
+    if not crop:
+        raise Http404
+    if request.method == "POST":
+        if request.POST.get("restart"):
+            request.session.pop("simulation_run", None)
+            return redirect("simulation_play", key=key)
+        run = request.session.get("simulation_run") or {}
+        if run.get("crop") != key:
+            run = {"crop": key, "step": 0, "score": 0, "answers": []}
+        try:
+            choice = int(request.POST.get("choice", ""))
+            stage = STAGES[run["step"]][0]
+            option = stage_options(key, stage)[choice]
+        except (ValueError, IndexError, KeyError):
+            messages.error(request, "请选择一个动作再继续。")
+            return redirect("simulation_play", key=key)
+        run["answers"].append({"stage": stage, "stage_title": STAGES[run["step"]][1],
+                               "choice": option["text"], "ok": option["ok"],
+                               "feedback": option["feedback"]})
+        run["score"] += int(option["ok"])
+        run["step"] += 1
+        run["feedback"] = {"ok": option["ok"], "text": option["feedback"]}
+        request.session["simulation_run"] = run
+        return redirect("simulation_play", key=key)
+    run = request.session.get("simulation_run") or {}
+    if run.get("crop") != key:
+        run = {"crop": key, "step": 0, "score": 0, "answers": []}
+        request.session["simulation_run"] = run
+    step = min(int(run.get("step", 0)), len(STAGES))
+    stage = STAGES[step] if step < len(STAGES) else None
+    options = stage_options(key, stage[0]) if stage else []
+    return render(request, "simulation_play.html", {
+        "crop_key": key, "crop": crop, "stage": stage, "options": options,
+        "step_number": step + 1 if stage else len(STAGES), "total_steps": len(STAGES),
+        "run": run, "feedback": run.get("feedback"),
+        "finished": stage is None,
+    })
+
+
 @ensure_csrf_cookie
 def feedback(request):
     initial = {"kind": request.GET.get("kind", Feedback.Kind.FEEDBACK)}
