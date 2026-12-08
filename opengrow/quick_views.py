@@ -160,16 +160,21 @@ def quick_plan(request):
             row["source_title"] = "基于原始种法修改"
             row["source_note"] = "月份、步骤或容器已被你改写，不再等同于原始来源。"
         variants.append(row)
-    variant = next((item for item in variants if item["key"] == variant_key), None) if variant_key else None
+    def _variant_matches(variant, selected_setup):
+        return variant["scene"] == selected_setup or (
+            selected_setup in ("row1", "row2", "row3") and variant["scene"] == "ground")
+
+    matching_variants = [item for item in variants if setup and _variant_matches(item, setup)]
+    variant = next((item for item in matching_variants if item["key"] == variant_key), None) if variant_key else None
     if not city:
         step = "city"
     elif not crop:
         step = "crop"
     elif not setup or not scale:
         step = "conditions"
-    elif variants and not variant:
+    elif matching_variants and not variant:
         step = "method"
-    elif not compost_ok:
+    elif not compost_ok and request.GET.get("skip") != "compost":
         step = "compost"
     else:
         step = "result"
@@ -191,7 +196,8 @@ def quick_plan(request):
     yard_note = ""
     if step == "crop" and scene == "yard":
         yard_data = yard.summary(city, month)
-        visible_items = [item for item in yard_data["items"] if is_visible(item.get("key", ""))]
+        visible_items = [{**item, "in_season": month in (item.get("months") or [])}
+                         for item in yard_data["items"] if is_visible(item.get("key", ""))]
         recommendation_groups = [{"label": "小院/社区推荐（室外）", "items": visible_items}]
         recommendations = visible_items
         yard_note = yard_data["note"]
@@ -303,12 +309,20 @@ def quick_plan(request):
             },
         }
         plan_token = uuid.uuid4().hex
-        request.session["diary_plan_snapshot"] = {"token": plan_token, "data": plan_snapshot}
+        snapshots = dict(request.session.get("diary_plan_snapshots") or {})
+        snapshots[plan_token] = plan_snapshot
+        # Keep only the three most recent plans; no unbounded session growth.
+        for stale in list(snapshots)[:-3]:
+            snapshots.pop(stale, None)
+        request.session["diary_plan_snapshots"] = snapshots
     diary_query = urlencode({k: v for k, v in (("crop", crop.pk if crop else ""), ("province", province),
                                               ("city", city), ("county", county), ("region_code", region_code),
                                               ("setup", setup), ("scale", scale), ("plan", plan_token)) if v})
     diary_url = reverse("diary_new") + "?" + diary_query if diary_query else reverse("diary_new")
     tasks = tasks_for_stage(guide, "planning") if guide else []
+    skip_params = request.GET.copy()
+    skip_params["skip"] = "compost"
+    skip_compost_url = "?" + skip_params.urlencode()
     scene_params = request.GET.copy()
     scene_params.pop("scene", None)
     balcony_query = scene_params.urlencode()
@@ -324,7 +338,9 @@ def quick_plan(request):
         "scene_yard_url": "?" + yard_query,
         "recommendation_groups": recommendation_groups,
         "variant": variant,
-        "variant_options": sorted(variants, key=lambda item: (0 if item["scene"] == setup else 1, item["months"][0])),
+        "variant_options": sorted(matching_variants, key=lambda item: item["months"][0]),
+        "variant_mismatch_count": max(0, len(variants) - len(matching_variants)),
+        "skip_compost_url": skip_compost_url,
         "crop_choices": visible_qs(Crop.objects.order_by("name")), "guide": guide,
         "setup_labels": {key: SETUP_LABELS[key] for key in setup_choices[scene]},
         "scale_options": ([("1-2", "1–2 棵"), ("3", "3 棵"), ("3-5", "3–5 棵"),

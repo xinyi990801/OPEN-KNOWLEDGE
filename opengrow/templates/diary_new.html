@@ -1,7 +1,7 @@
 {% extends 'base.html' %}{% block title %}记录这一茬 · 知耕{% endblock %}
 {% block content %}
 <div class="wrap page diary-page">
-  <p class="crumb"><a href="{% url 'quick_plan' %}">回到方案</a> / 农事记录</p>
+  <p class="crumb"><a href="{{ back_url }}">回到方案</a> / 农事记录</p>
   <header class="diary-hero"><p class="home-kicker">FARM DIARY · 农事记录</p><h1>记录{{ crop.name }}这一茬</h1><p class="lead">写下什么时候种的、用了什么肥，什么时候该追肥；照片可以一起公开到知识共创。</p></header>
   {% if plan_snapshot %}<section class="panel plan-snapshot-panel"><p class="home-kicker">FROM YOUR PLAN / 方案快照</p><h2>这一茬采用的方案</h2><p><strong>种法：</strong>{{ plan_snapshot.variant|default:"按通用作物指南" }}</p>{% if plan_snapshot.container %}<p><strong>容器：</strong>{{ plan_snapshot.container }}</p>{% endif %}{% if plan_snapshot.compost.title %}<p><strong>堆肥：</strong>{{ plan_snapshot.compost.title }}{% if plan_snapshot.compost.ratio %} · {{ plan_snapshot.compost.ratio }}{% endif %}</p>{% endif %}<p class="meta">这是生成方案时的快照，不会随后续改方案而变化。</p></section>{% endif %}
   <section class="panel diary-calendar-panel">

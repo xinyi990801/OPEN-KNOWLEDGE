@@ -707,9 +707,6 @@ def try_now(request):
     user.save(update_fields=["password"])
     GuestProfile.objects.create(user=user)
     login(request, user, backend="django.contrib.auth.backends.ModelBackend")
-    if not request.session.get("quick_location"):
-        request.session["quick_location"] = {
-            "city": "大理", "province": "云南省", "county": "大理市", "region_code": "532901"}
     analytics.record(request, AnalyticsEvent.Kind.GUEST_START)
     return redirect(next_url or "quick_plan")
 

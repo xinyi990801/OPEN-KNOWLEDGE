@@ -114,10 +114,8 @@ def _next_task(schedule, today):
 def _stored_plan(request, token):
     if not token:
         return {}
-    stored = request.session.get("diary_plan_snapshot") or {}
-    if stored.get("token") != token:
-        return {}
-    value = stored.get("data")
+    snapshots = request.session.get("diary_plan_snapshots") or {}
+    value = snapshots.get(token)
     return value if isinstance(value, dict) else {}
 
 
@@ -147,8 +145,20 @@ def diary_new(request):
         diary.has_photo = bool(photo)
         diary.save()
         if plan_token:
-            request.session.pop("diary_plan_snapshot", None)
+            snapshots = dict(request.session.get("diary_plan_snapshots") or {})
+            snapshots.pop(plan_token, None)
+            request.session["diary_plan_snapshots"] = snapshots
         return redirect("diary_detail", pk=diary.pk)
+    from urllib.parse import urlencode
+    province = request.GET.get("province", "")
+    city = request.GET.get("city", "")
+    county = request.GET.get("county", "")
+    region_code = request.GET.get("region_code", "")
+    setup = request.GET.get("setup", "")
+    scale = request.GET.get("scale", "")
+    back_url = reverse("quick_plan") + "?" + urlencode(
+        {k: v for k, v in {"crop": crop.pk, "province": province, "city": city, "county": county,
+                           "region_code": region_code, "setup": setup, "scale": scale}.items() if v})
     from .models import DiaryEntry
     last_note = (DiaryEntry.objects.filter(diary__owner=request.user, diary__crop=crop)
                  .exclude(notes="").order_by("-created").values_list("notes", flat=True).first() or "")
@@ -174,6 +184,7 @@ def diary_new(request):
         "setup": request.GET.get("setup", ""), "scale": request.GET.get("scale", ""),
         "note_presets": presets, "last_note": last_note,
         "plan_token": plan_token, "plan_snapshot": plan_snapshot,
+        "back_url": back_url,
     })
 
 
