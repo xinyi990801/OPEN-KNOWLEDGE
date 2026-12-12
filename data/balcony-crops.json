@@ -2569,5 +2569,141 @@
         "reason": "可以记录播种与开花。"
       }
     }
+  },
+  {
+    "crop": "taro",
+    "name": "芋头",
+    "traits": [
+      "taste",
+      "fun"
+    ],
+    "sun_hours_min": 4,
+    "needs_support": false,
+    "reason": "根茎类，喜温喜湿；盆栽需要较深土层和排水。",
+    "windows": {
+      "default": [
+        4
+      ]
+    },
+    "checked_regions": [],
+    "recommendation": {
+      "easy": {
+        "priority": 1,
+        "reason": "可以观察叶片和地下球茎。"
+      },
+      "experience": {
+        "priority": 1,
+        "reason": "适合记录水分与温度。"
+      }
+    }
+  },
+  {
+    "crop": "jerusalem-artichoke",
+    "name": "菊芋",
+    "traits": [
+      "taste",
+      "fun"
+    ],
+    "sun_hours_min": 6,
+    "needs_support": false,
+    "reason": "根茎类，适应性强；盆栽要防块茎过密。",
+    "windows": {
+      "default": [
+        3,
+        4
+      ]
+    },
+    "checked_regions": [],
+    "recommendation": {
+      "easy": {
+        "priority": 1,
+        "reason": "从块茎发芽到开花，变化明显。"
+      },
+      "experience": {
+        "priority": 1,
+        "reason": "可以观察块茎繁殖。"
+      }
+    }
+  },
+  {
+    "crop": "celtuce-chicory",
+    "name": "菊苣",
+    "traits": [
+      "taste"
+    ],
+    "sun_hours_min": 4,
+    "needs_support": false,
+    "reason": "叶菜，冷凉季更好；可秋播育苗。",
+    "windows": {
+      "default": [
+        8
+      ]
+    },
+    "checked_regions": [],
+    "recommendation": {
+      "easy": {
+        "priority": 2,
+        "reason": "适合小盆试种，观察叶型变化。"
+      },
+      "experience": {
+        "priority": 1,
+        "reason": "可以比较秋播与春播。"
+      }
+    }
+  },
+  {
+    "crop": "pansy",
+    "name": "三色堇",
+    "traits": [
+      "beauty",
+      "fun"
+    ],
+    "sun_hours_min": 4,
+    "needs_support": false,
+    "reason": "秋播花卉，耐寒，适合阳台和窗台。",
+    "windows": {
+      "default": [
+        8
+      ]
+    },
+    "checked_regions": [],
+    "recommendation": {
+      "easy": {
+        "priority": 2,
+        "reason": "花期长，颜色变化明显。"
+      },
+      "experience": {
+        "priority": 1,
+        "reason": "可以观察秋播到春季开花。"
+      }
+    }
+  },
+  {
+    "crop": "gomphrena",
+    "name": "千日红",
+    "traits": [
+      "beauty",
+      "fun"
+    ],
+    "sun_hours_min": 6,
+    "needs_support": false,
+    "reason": "一年生花卉，春播，喜光耐热。",
+    "windows": {
+      "default": [
+        4,
+        5
+      ]
+    },
+    "checked_regions": [],
+    "recommendation": {
+      "easy": {
+        "priority": 2,
+        "reason": "花头持久，适合阳台观赏。"
+      },
+      "experience": {
+        "priority": 1,
+        "reason": "可以观察摘心与开花。"
+      }
+    }
   }
 ]

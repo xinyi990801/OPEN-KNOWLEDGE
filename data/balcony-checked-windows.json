@@ -563,5 +563,35 @@
       "source": "大丽花种子及种植方法（3月中下旬温床、4月下旬露地）",
       "url": "http://lyj.hunan.gov.cn/lyj/tslm_71206/lykp/syjs/201709/t20170904_4482513.html"
     }
+  },
+  "taro": {
+    "default": {
+      "source": "芋头种植时间和方法（北方4月底、南方4月上中旬）",
+      "url": "https://12316.nynct.nx.gov.cn/scyzjs/10023.jhtml"
+    }
+  },
+  "jerusalem-artichoke": {
+    "default": {
+      "source": "洋姜高产种植管理技术（3月上旬—4月下旬播种）",
+      "url": "https://12316.nynct.nx.gov.cn/zzjs/12228.jhtml"
+    }
+  },
+  "celtuce-chicory": {
+    "default": {
+      "source": "菊苣种子栽培管理（秋季8月上旬播种最佳）",
+      "url": "http://nmt.nmg.gov.cn/yw/pzzy/mcpz/202311/t20231122_2414735.html"
+    }
+  },
+  "pansy": {
+    "default": {
+      "source": "大花三色堇栽培技术（8月下旬秋播）",
+      "url": "http://nmt.nmg.gov.cn/yw/syjs/hh/202504/t20250424_2711064.html"
+    }
+  },
+  "gomphrena": {
+    "default": {
+      "source": "千日红繁殖和管理（4—5月播种）",
+      "url": "https://lyj.hunan.gov.cn/tslm_71206/lykp/syjs/201512/t20151227_2591876.html"
+    }
   }
 }
