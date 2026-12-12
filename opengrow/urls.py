@@ -1,6 +1,7 @@
 from django.contrib import admin
 from django.contrib.auth import views as auth
 from django.urls import path
+from django.views.generic import RedirectView
 
 from . import views as v
 from .balcony import planner
@@ -23,6 +24,7 @@ urlpatterns = [
     path("dao/compose/", dao.compose, name="xjdao_compose"),
     path("dao/share/<uuid:key>/v<int:number>/", dao.share, name="xjdao_share"),
     path("dao/posts/", dao.posts, name="xjdao_posts"),
+    path("favicon.ico", RedirectView.as_view(url="/static/favicon.ico", permanent=True)),
     path("", v.home, name="home"),
     path("try/", v.try_now, name="try_now"),
     path("feedback/", v.feedback, name="feedback"),

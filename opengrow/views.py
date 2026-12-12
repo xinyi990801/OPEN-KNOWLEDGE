@@ -679,7 +679,9 @@ def sources(request):
 
 def _safe_next(value):
     value = (value or "").strip()
-    return value if value.startswith("/") and not value.startswith("//") else ""
+    if not value.startswith("/") or value.startswith("//") or "\\" in value or "\x00" in value:
+        return ""
+    return value
 
 
 def _guest_site_for(user):

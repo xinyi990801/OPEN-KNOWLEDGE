@@ -353,6 +353,11 @@ class KeepAccountForm(forms.Form):
         value = (self.cleaned_data.get("username") or "").strip()
         if len(value) < 3:
             raise forms.ValidationError("用户名至少 3 个字符。")
+        from django.contrib.auth.validators import UnicodeUsernameValidator
+        try:
+            UnicodeUsernameValidator()(value)
+        except forms.ValidationError as error:
+            raise forms.ValidationError(error.messages) from error
         from django.contrib.auth import get_user_model
         if get_user_model().objects.exclude(pk=getattr(self.user, "pk", None)).filter(username=value).exists():
             raise forms.ValidationError("这个用户名已经被占用，换一个。")
