@@ -761,8 +761,8 @@ def manifest(request):
         "start_url": "/", "scope": "/", "display": "standalone",
         "background_color": "#f6f0e2", "theme_color": "#234630",
         "icons": [
-            {"src": "/static/icon-192.png", "sizes": "192x192", "type": "image/png"},
-            {"src": "/static/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"},
+            {"src": "/static/icon-192.png?v=20261212", "sizes": "192x192", "type": "image/png"},
+            {"src": "/static/icon-512.png?v=20261212", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"},
         ],
     }, content_type="application/manifest+json")
 
@@ -771,7 +771,7 @@ def service_worker(request):
     body = """const CACHE = 'opengrow-v1';
 const OFFLINE = '/offline/';
 self.addEventListener('install', event => {
-  event.waitUntil(caches.open(CACHE).then(cache => cache.addAll([OFFLINE, '/static/icon-192.png'])).then(() => self.skipWaiting()));
+  event.waitUntil(caches.open(CACHE).then(cache => cache.addAll([OFFLINE, '/static/icon-192.png?v=20261212'])).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', event => {
   event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim()));
