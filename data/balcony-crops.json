@@ -2113,5 +2113,178 @@
         "reason": "可以记录不同播期的生长差异。"
       }
     }
+  },
+  {
+    "crop": "malabar-spinach",
+    "name": "落葵",
+    "traits": [
+      "taste",
+      "fun"
+    ],
+    "sun_hours_min": 4,
+    "needs_support": true,
+    "reason": "木耳菜类，喜温暖，可搭架采嫩叶。",
+    "windows": {
+      "default": [
+        3,
+        4,
+        8,
+        9
+      ]
+    },
+    "checked_regions": [],
+    "recommendation": {
+      "easy": {
+        "priority": 2,
+        "reason": "生长快、可以反复采嫩叶。"
+      },
+      "experience": {
+        "priority": 2,
+        "reason": "适合观察温度和采收的关系。"
+      }
+    }
+  },
+  {
+    "crop": "arugula",
+    "name": "芝麻菜",
+    "traits": [
+      "taste"
+    ],
+    "sun_hours_min": 4,
+    "needs_support": false,
+    "reason": "速生叶菜，冷凉季口感更好。",
+    "windows": {
+      "default": [
+        5
+      ]
+    },
+    "checked_regions": [],
+    "recommendation": {
+      "easy": {
+        "priority": 2,
+        "reason": "出苗快，适合小盆试种。"
+      },
+      "experience": {
+        "priority": 1,
+        "reason": "可以比较播期和辛辣味。"
+      }
+    }
+  },
+  {
+    "crop": "ginger",
+    "name": "生姜",
+    "traits": [
+      "taste"
+    ],
+    "sun_hours_min": 4,
+    "needs_support": false,
+    "reason": "根茎类，家庭盆栽需要温暖和疏松土。",
+    "windows": {
+      "default": [
+        4,
+        5
+      ]
+    },
+    "checked_regions": [],
+    "recommendation": {
+      "easy": {
+        "priority": 1,
+        "reason": "可以观察姜块发芽和根茎膨大。"
+      },
+      "experience": {
+        "priority": 1,
+        "reason": "适合记录温度与浇水。"
+      }
+    }
+  },
+  {
+    "crop": "edamame",
+    "name": "毛豆",
+    "traits": [
+      "taste",
+      "fun"
+    ],
+    "sun_hours_min": 6,
+    "needs_support": false,
+    "reason": "豆类，家庭种植要按品种和光照分批播。",
+    "windows": {
+      "default": [
+        3,
+        4,
+        5,
+        6,
+        8
+      ]
+    },
+    "checked_regions": [],
+    "recommendation": {
+      "easy": {
+        "priority": 2,
+        "reason": "豆荚饱满时采，适合观察豆科生长。"
+      },
+      "experience": {
+        "priority": 2,
+        "reason": "可以记录不同播期的结荚差异。"
+      }
+    }
+  },
+  {
+    "crop": "sweet-potato",
+    "name": "红薯",
+    "traits": [
+      "taste",
+      "fun"
+    ],
+    "sun_hours_min": 6,
+    "needs_support": false,
+    "reason": "根茎类，用苗栽插；盆栽需要深而松的土。",
+    "windows": {
+      "default": [
+        4,
+        5,
+        6
+      ]
+    },
+    "checked_regions": [],
+    "recommendation": {
+      "easy": {
+        "priority": 1,
+        "reason": "适合观察藤蔓和块根形成。"
+      },
+      "experience": {
+        "priority": 2,
+        "reason": "可以比较盆深和栽插时间。"
+      }
+    }
+  },
+  {
+    "crop": "lily",
+    "name": "百合",
+    "traits": [
+      "beauty",
+      "fun"
+    ],
+    "sun_hours_min": 4,
+    "needs_support": false,
+    "reason": "球根花卉，家庭盆栽要冷凉发根、排水好。",
+    "windows": {
+      "湖南省": [
+        8,
+        9
+      ]
+    },
+    "checked_regions": [
+      "湖南省"
+    ],
+    "recommendation": {
+      "easy": {
+        "priority": 1,
+        "reason": "从种球到开花，变化明显。"
+      },
+      "experience": {
+        "priority": 2,
+        "reason": "可以记录发根、出芽和花期。"
+      }
+    }
   }
 ]

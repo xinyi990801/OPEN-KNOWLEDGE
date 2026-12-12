@@ -467,5 +467,41 @@
       "source": "苦瓜栽培技术（广东春2—3月、夏4—5月、秋7—8月）",
       "url": "https://stb.mae.edu.cn/site/yard/191/resource/31466#3"
     }
+  },
+  "malabar-spinach": {
+    "default": {
+      "source": "大叶木耳菜怎么种植（春季3—4月、秋季8—9月）",
+      "url": "https://12316.nynct.nx.gov.cn/zzjs/14302.jhtml"
+    }
+  },
+  "arugula": {
+    "default": {
+      "source": "芝麻菜的种植管理要点（5月播种）",
+      "url": "https://12316.nynct.nx.gov.cn/zzjs/15321.jhtml"
+    }
+  },
+  "ginger": {
+    "default": {
+      "source": "生姜几月份种合适（4月下旬至5月上旬）",
+      "url": "https://12316.nynct.nx.gov.cn/zzjs/14542.jhtml"
+    }
+  },
+  "edamame": {
+    "default": {
+      "source": "毛豆栽培要点（春3—4月、夏4—6月、秋8月）",
+      "url": "https://12316.nynct.nx.gov.cn/zzjs/17599.jhtml"
+    }
+  },
+  "sweet-potato": {
+    "default": {
+      "source": "红薯种植方法和技术（春薯4—6月）",
+      "url": "https://12316.nynct.nx.gov.cn/zzjs/17354.jhtml"
+    }
+  },
+  "lily": {
+    "湖南省": {
+      "source": "食用百合种植时间（湖南8—9月）",
+      "url": "https://12316.nynct.nx.gov.cn/zzjs/15165.jhtml"
+    }
   }
 }
