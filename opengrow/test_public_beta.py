@@ -229,3 +229,34 @@ class PwaAssetsTests(TestCase):
         response = self.client.get(reverse("offline"))
         self.assertEqual(response.status_code, 200)
         self.assertContains(response, "暂时离线")
+
+
+class AccountDataTests(TestCase):
+    def test_settings_export_and_guest_delete(self):
+        from .models import GardenDiary, GuestProfile
+        from django.contrib.auth import get_user_model
+        self.client.post(reverse("try_now"))
+        user = get_user_model().objects.get(pk=self.client.session["_auth_user_id"])
+        GardenDiary.objects.create(owner=user, crop_id="lettuce", planted_on="2026-01-01")
+        page = self.client.get(reverse("account_settings"))
+        self.assertEqual(page.status_code, 200)
+        self.assertContains(page, "下载我的数据")
+        export = self.client.get(reverse("account_export"))
+        self.assertEqual(export.status_code, 200)
+        self.assertIn("attachment", export["Content-Disposition"])
+        self.assertIn(b'"diaries"', export.content)
+        response = self.client.post(reverse("account_delete"), {"confirm": "1"})
+        self.assertRedirects(response, reverse("home"))
+        user.refresh_from_db()
+        self.assertFalse(user.is_active)
+        self.assertFalse(GardenDiary.objects.filter(owner=user).exists())
+        self.assertFalse(GuestProfile.objects.filter(user=user).exists())
+
+    def test_formal_account_delete_requires_password(self):
+        from django.contrib.auth import get_user_model
+        user = get_user_model().objects.create_user("formal-delete", password="secret12345")
+        self.client.force_login(user)
+        response = self.client.post(reverse("account_delete"), {"confirm": "1", "password": "wrong"})
+        self.assertRedirects(response, reverse("account_settings"))
+        user.refresh_from_db()
+        self.assertTrue(user.is_active)

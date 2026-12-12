@@ -1,0 +1,25 @@
+{% extends 'base.html' %}{% block title %}账号与数据 · 知耕{% endblock %}{% block content %}
+<div class="wrap page narrow">
+  <p class="crumb"><a href="{% url 'mine' %}">我的</a> / 账号与数据</p>
+  <p class="home-kicker">ACCOUNT / 账号与数据</p>
+  <h1>你的记录，<br>归你处理。</h1>
+  <p class="lead">这里可以导出你的全部个人数据。当前账号下的地块、日记、堆肥和实践记录都属于你。</p>
+  <div class="panel">
+    <h2>当前账号</h2>
+    <p>{{ user.username }}{% if user.guest_profile %} · 体验账号{% endif %}</p>
+    <p class="meta">地块 {{ site_count }} · 日记 {{ diary_count }} · 堆肥 {{ compost_count }} · 实践 {{ trial_count }}</p>
+    <div class="actions"><a class="button" href="{% url 'account_export' %}">下载我的数据（JSON）</a><a class="outline" href="{% url 'mine' %}">回我的</a></div>
+  </div>
+  <div class="panel">
+    <h2>注销账号</h2>
+    <p>注销后账号立即停用、个人日记和收藏删除。若某些记录已被公开知识引用，会匿名保留，避免破坏别人引用的来源。</p>
+    {% if user.guest_profile %}<p class="meta">体验账号不需要密码，直接确认即可。</p>{% else %}<p class="meta">正式账号需要输入当前密码。</p>{% endif %}
+    <form method="post" action="{% url 'account_delete' %}">{% csrf_token %}
+      {% if not user.guest_profile %}<label>当前密码<input type="password" name="password" autocomplete="current-password" required></label>{% endif %}
+      <label class="check"><input type="checkbox" name="confirm" value="1" required> 我确认注销并删除个人种植记录</label>
+      <button class="outline" type="submit" onclick="return confirm('确定注销账号？此操作不可撤销。')">注销我的账号</button>
+    </form>
+  </div>
+  <p class="meta">注销遇到问题，可以通过 <a href="{% url 'feedback' %}?kind=feedback">反馈</a> 联系我们。</p>
+</div>
+{% endblock %}

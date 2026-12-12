@@ -10,7 +10,7 @@ from django import forms as django_forms
 from django.conf import settings
 from django.contrib import messages
 from django.contrib.admin.views.decorators import staff_member_required
-from django.contrib.auth import login
+from django.contrib.auth import login, logout
 from django.contrib.auth.decorators import login_required, user_passes_test
 from django.contrib.auth.forms import UserCreationForm
 from django.core.exceptions import ValidationError
@@ -24,6 +24,7 @@ from django.views.decorators.csrf import ensure_csrf_cookie
 from django.contrib.auth import get_user_model
 
 from django.utils import timezone
+from django.core import serializers
 from . import weather
 from . import forms
 from .crop_catalogs import (CATALOGS, CATEGORY_GROUP_MEMBERS, CATEGORY_GROUPS, FLOWER_GROUPS,
@@ -863,6 +864,87 @@ def mine(request):
 
 
 @login_required
+@login_required
+def account_settings(request):
+    from .models import GardenDiary, GrowingSite, CompostBatch, Trial
+    return render(request, "account_settings.html", {
+        "diary_count": GardenDiary.objects.filter(owner=request.user).count(),
+        "site_count": GrowingSite.objects.filter(owner=request.user).count(),
+        "compost_count": CompostBatch.objects.filter(owner=request.user).count(),
+        "trial_count": Trial.objects.filter(author=request.user).count(),
+    })
+
+
+@login_required
+@require_POST
+def account_delete(request):
+    from .models import Favorite, GardenDiary, GuestProfile
+    user = request.user
+    if request.POST.get("confirm") != "1":
+        messages.error(request, "请先确认注销。")
+        return redirect("account_settings")
+    if not getattr(user, "guest_profile", None) and not user.check_password(request.POST.get("password") or ""):
+        messages.error(request, "密码不正确，账号没有变动。")
+        return redirect("account_settings")
+    old_name = user.username
+    with transaction.atomic():
+        GardenDiary.objects.filter(owner=user).delete()
+        Favorite.objects.filter(user=user).delete()
+        GuestProfile.objects.filter(user=user).delete()
+        Feedback.objects.create(kind=Feedback.Kind.FEEDBACK,
+                                message=f"账号注销：{old_name} (user id {user.pk})",
+                                page_url="/account/")
+        user.is_active = False
+        user.username = f"deleted-{uuid.uuid4().hex[:12]}"
+        user.email = ""
+        user.first_name = ""
+        user.last_name = ""
+        user.set_unusable_password()
+        user.save(update_fields=["is_active", "username", "email", "first_name", "last_name", "password"])
+    logout(request)
+    messages.success(request, "账号已注销。个人日记和收藏已删除；被公开知识引用的记录已匿名保留。")
+    return redirect("home")
+
+
+def _dump(queryset):
+    import json as _json
+    return _json.loads(serializers.serialize("json", queryset))
+
+
+@login_required
+def account_export(request):
+    from django.db.models import Q
+    from .models import (CompostApplication, CompostBatch, DiaryEntry, Favorite, Feedback, GardenDiary,
+                         GrowingCycle, GrowingOperation, GrowingSite, Issue, LearningObservation, Protocol,
+                         SoilRecord, Trial, Version)
+    from django.utils import timezone as _tz
+    user = request.user
+    payload = {
+        "exported_at": _tz.now().isoformat(),
+        "account": {"username": user.username, "email": user.email, "date_joined": user.date_joined.isoformat(),
+                    "is_guest": bool(getattr(user, "guest_profile", None))},
+        "sites": _dump(GrowingSite.objects.filter(owner=user)),
+        "soil_records": _dump(SoilRecord.objects.filter(site__owner=user)),
+        "cycles": _dump(GrowingCycle.objects.filter(site__owner=user)),
+        "operations": _dump(GrowingOperation.objects.filter(cycle__site__owner=user)),
+        "diaries": _dump(GardenDiary.objects.filter(owner=user)),
+        "diary_entries": _dump(DiaryEntry.objects.filter(diary__owner=user)),
+        "trials": _dump(Trial.objects.filter(author=user)),
+        "compost_batches": _dump(CompostBatch.objects.filter(owner=user)),
+        "compost_applications": _dump(CompostApplication.objects.filter(batch__owner=user)),
+        "favorites": _dump(Favorite.objects.filter(user=user)),
+        "feedback": _dump(Feedback.objects.filter(user=user)),
+        "learning_observations": _dump(LearningObservation.objects.filter(author=user)),
+        "protocols": _dump(Protocol.objects.filter(owner=user)),
+        "versions": _dump(Version.objects.filter(author=user)),
+        "issues": _dump(Issue.objects.filter(reporter=user)),
+    }
+    response = JsonResponse(payload, json_dumps_params={"ensure_ascii": False, "indent": 2})
+    stamp = timezone.localdate().isoformat()
+    response["Content-Disposition"] = f'attachment; filename="opengrow-account-{stamp}.json"'
+    return response
+
+
 def keep_account(request):
     from django.contrib.auth import update_session_auth_hash
     if not getattr(request.user, "guest_profile", None):
