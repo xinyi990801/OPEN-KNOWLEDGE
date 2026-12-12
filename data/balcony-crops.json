@@ -2626,32 +2626,6 @@
     }
   },
   {
-    "crop": "celtuce-chicory",
-    "name": "菊苣",
-    "traits": [
-      "taste"
-    ],
-    "sun_hours_min": 4,
-    "needs_support": false,
-    "reason": "叶菜，冷凉季更好；可秋播育苗。",
-    "windows": {
-      "default": [
-        8
-      ]
-    },
-    "checked_regions": [],
-    "recommendation": {
-      "easy": {
-        "priority": 2,
-        "reason": "适合小盆试种，观察叶型变化。"
-      },
-      "experience": {
-        "priority": 1,
-        "reason": "可以比较秋播与春播。"
-      }
-    }
-  },
-  {
     "crop": "pansy",
     "name": "三色堇",
     "traits": [

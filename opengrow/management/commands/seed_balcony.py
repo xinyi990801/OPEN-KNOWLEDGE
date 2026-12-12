@@ -18,8 +18,10 @@ class Command(BaseCommand):
         checked = json.loads(checked_path.read_text(encoding="utf-8")) if checked_path.exists() else {}
         created = 0
         window_count = 0
+        curated_keys = []
         for row in rows:
             key = row.pop("crop")
+            curated_keys.append(key)
             windows = row.pop("windows", {})
             row.pop("checked_regions", None)
             crop_checked = checked.get(key, {})
@@ -48,5 +50,7 @@ class Command(BaseCommand):
                 window_count += 1
             # 配置里删掉的地区同步清掉，避免旧窗口残留
             balcony.windows.exclude(region__in=windows.keys()).delete()
+        # Rows removed from the curated file must not remain selectable.
+        BalconyCrop.objects.exclude(crop_id__in=curated_keys).update(active=False)
         self.stdout.write(f"{created} balcony crops added, {len(rows)} metadata rows, "
                           f"{window_count} windows seeded")
