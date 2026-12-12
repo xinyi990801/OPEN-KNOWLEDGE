@@ -11,6 +11,10 @@
     <div class="actions"><a class="button" href="{% url 'account_export' %}">下载我的数据（JSON）</a><a class="outline" href="{% url 'mine' %}">回我的</a></div>
   </div>
   <div class="panel">
+    <h2>登录密码</h2>
+    {% if user.guest_profile %}<p class="meta">体验账号还没有可用密码；先保留记录并设账号。</p><div class="actions"><a class="outline" href="{% url 'keep_account' %}">保留记录并设账号 →</a></div>{% else %}<p class="meta">定期更换密码；不要和其他网站共用。</p><div class="actions"><a class="outline" href="{% url 'account_password' %}">修改密码 →</a></div>{% endif %}
+  </div>
+  <div class="panel">
     <h2>注销账号</h2>
     <p>注销后账号立即停用、个人日记和收藏删除。若某些记录已被公开知识引用，会匿名保留，避免破坏别人引用的来源。</p>
     {% if user.guest_profile %}<p class="meta">体验账号不需要密码，直接确认即可。</p>{% else %}<p class="meta">正式账号需要输入当前密码。</p>{% endif %}

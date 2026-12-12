@@ -850,7 +850,9 @@ def mine(request):
     from .models import GardenDiary, GrowingSite
     diaries_qs = GardenDiary.objects.filter(owner=request.user)
     sites_qs = GrowingSite.objects.filter(owner=request.user).order_by("kind", "name")
+    has_cycle = GrowingSite.objects.filter(owner=request.user, cycles__isnull=False).exists()
     return render(request, "mine.html", {
+        "has_cycle": has_cycle,
         "versions": [p.versions.first() for p in Protocol.objects.filter(
             owner=request.user, method_id="personal").select_related("crop", "method").prefetch_related("versions")],
         "favorites": [row.protocol.versions.first() for row in Favorite.objects.filter(user=request.user)
@@ -864,6 +866,21 @@ def mine(request):
 
 
 @login_required
+def account_password(request):
+    from django.contrib.auth.forms import PasswordChangeForm
+    from django.contrib.auth import update_session_auth_hash
+    if getattr(request.user, "guest_profile", None):
+        messages.info(request, "体验账号没有可用密码；先设账号再改密码。")
+        return redirect("keep_account")
+    form = PasswordChangeForm(request.user, request.POST or None)
+    if request.method == "POST" and form.is_valid():
+        user = form.save()
+        update_session_auth_hash(request, user)
+        messages.success(request, "密码已更新。")
+        return redirect("account_settings")
+    return render(request, "account_password.html", {"form": form})
+
+
 @login_required
 def account_settings(request):
     from .models import GardenDiary, GrowingSite, CompostBatch, Trial

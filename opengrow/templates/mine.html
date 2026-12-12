@@ -3,6 +3,15 @@
   <h1>我的</h1>
   <p class="lead">我的地块、我的记录、我的种植法，三个入口就够了。</p>
   {% if user.guest_profile %}<div class="message">当前是体验空间。想换设备继续？<a href="{% url 'keep_account' %}">保留记录并设账号 →</a></div>{% endif %}
+  {% if not diaries_count %}<section class="panel start-checklist">
+    <h2>第一次种菜，从这里开始</h2>
+    <p class="muted small">不用一次做完；先完成第一步，后面会慢慢接上。</p>
+    <ol>
+      <li class="{% if sites_count %}is-done{% endif %}"><span>01</span><div><strong>选一块地</strong><p>阳台、窗台或小院都可以。{% if not sites_count %}<a href="{% url 'growing_site_new' %}">去添加 →</a>{% endif %}</p></div></li>
+      <li class="{% if has_cycle %}is-done{% endif %}"><span>02</span><div><strong>生成一茬方案</strong><p>选当季作物，看它适不适合你的条件。{% if not has_cycle %}<a href="{% url 'quick_plan' %}">开始规划 →</a>{% endif %}</p></div></li>
+      <li class="{% if diaries_count %}is-done{% endif %}"><span>03</span><div><strong>记下第一笔</strong><p>播种后把日期记下来，之后才知道什么时候该看。{% if diaries_count %}<a href="#my-diaries">看记录 →</a>{% else %}<a href="{% url 'map_explore' %}">去种植地图 →</a>{% endif %}</p></div></li>
+    </ol>
+  </section>{% endif %}
   <div class="mine-grid">
     <a class="mine-card" href="{% url 'growing_sites' %}"><span>01</span><h2>我的地块</h2><p>保存过的阳台、小院和农场。</p><strong>{{ sites_count }} 个地块 →</strong></a>
     <a class="mine-card" href="#my-diaries"><span>02</span><h2>我的记录</h2><p>什么时候种、什么时候追肥、照片。</p><strong>{{ diaries_count }} 条记录 →</strong></a>

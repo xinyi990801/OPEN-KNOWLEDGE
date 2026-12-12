@@ -69,6 +69,7 @@ urlpatterns = [
     path("mine/diaries/", v.my_diaries, name="my_diaries"),
     path("keep-account/", v.keep_account, name="keep_account"),
     path("account/", v.account_settings, name="account_settings"),
+    path("account/password/", v.account_password, name="account_password"),
     path("account/export/", v.account_export, name="account_export"),
     path("account/delete/", v.account_delete, name="account_delete"),
     path("mine/sites/", growing.sites, name="growing_sites"),

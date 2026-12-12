@@ -260,3 +260,19 @@ class AccountDataTests(TestCase):
         self.assertRedirects(response, reverse("account_settings"))
         user.refresh_from_db()
         self.assertTrue(user.is_active)
+
+
+class AccountPasswordTests(TestCase):
+    def test_formal_user_can_change_password(self):
+        from django.contrib.auth import get_user_model
+        user = get_user_model().objects.create_user("password-user", password="old-secret-123")
+        self.client.force_login(user)
+        self.assertEqual(self.client.get(reverse("account_password")).status_code, 200)
+        response = self.client.post(reverse("account_password"), {
+            "old_password": "old-secret-123",
+            "new_password1": "new-secret-456",
+            "new_password2": "new-secret-456",
+        })
+        self.assertRedirects(response, reverse("account_settings"))
+        user.refresh_from_db()
+        self.assertTrue(user.check_password("new-secret-456"))
