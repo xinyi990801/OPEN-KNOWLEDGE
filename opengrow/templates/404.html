@@ -1,0 +1,8 @@
+{% extends 'base.html' %}{% block title %}这一页找不到 · 知耕{% endblock %}{% block meta_description %}这一页可能已经搬走。回到知耕首页，从种植地图或作物资料重新开始。{% endblock %}{% block content %}
+<div class="wrap page narrow error-page">
+  <p class="home-kicker">404 / LOST IN THE FIELD</p>
+  <h1>这一页，<br>像是走丢了。</h1>
+  <p class="lead">链接可能已经搬走，或者这条作物记录暂时不公开。</p>
+  <div class="actions"><a class="button" href="{% url 'home' %}">回首页</a><a class="outline" href="{% url 'map_explore' %}">看种植地图</a><a class="outline" href="{% url 'crops' %}">翻作物资料</a></div>
+</div>
+{% endblock %}

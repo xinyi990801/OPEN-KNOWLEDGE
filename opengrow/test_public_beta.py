@@ -198,3 +198,18 @@ class KeepGuestAccountTests(TestCase):
         user = get_user_model().objects.create_user("regular", password="secret123")
         self.client.force_login(user)
         self.assertRedirects(self.client.get(reverse("keep_account")), reverse("mine"))
+
+
+class HealthAndDiscoveryTests(TestCase):
+    def test_health_checks_database(self):
+        response = self.client.get(reverse("health"))
+        self.assertEqual(response.status_code, 200)
+        self.assertTrue(response.json()["ok"])
+        self.assertIn("pending_migrations", response.json())
+
+    def test_robots_and_sitemap(self):
+        self.assertContains(self.client.get(reverse("robots")), "Sitemap:")
+        response = self.client.get(reverse("sitemap"))
+        self.assertEqual(response.status_code, 200)
+        self.assertIn(b"<urlset", response.content)
+        self.assertIn(b"/crops/", response.content)

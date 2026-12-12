@@ -30,9 +30,20 @@ class Command(BaseCommand):
         finally:
             dest.close()
             source.close()
+        try:
+            check = sqlite3.connect(str(target))
+            integrity = check.execute("PRAGMA integrity_check").fetchone()[0]
+            tables = check.execute("SELECT count(*) FROM sqlite_master WHERE type='table'").fetchone()[0]
+            check.close()
+        except sqlite3.DatabaseError as error:
+            target.unlink(missing_ok=True)
+            raise CommandError(f"备份校验失败：{error}") from error
+        if integrity != "ok" or tables < 5:
+            target.unlink(missing_ok=True)
+            raise CommandError(f"备份校验失败：integrity={integrity}, tables={tables}")
         keep = max(1, int(options["keep_days"]))
         cutoff = datetime.now() - timedelta(days=keep)
         for old in target_dir.glob("opengrow-*.sqlite3"):
             if datetime.fromtimestamp(old.stat().st_mtime) < cutoff:
                 old.unlink(missing_ok=True)
-        self.stdout.write(f"备份完成：{target}")
+        self.stdout.write(f"备份完成并通过校验：{target} ({tables} tables)")

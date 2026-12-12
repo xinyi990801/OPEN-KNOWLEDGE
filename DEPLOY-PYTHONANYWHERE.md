@@ -93,3 +93,46 @@ python3.12 manage.py prepare_public_beta --password '一次性强密码'
 - 不能创建定时任务
 - Web App 有到期日，需要续期
 - SQLite 适合小流量；备份需手动或升级账号
+
+## 监控与备份
+
+### 健康检查
+
+```text
+https://xinyi990801.pythonanywhere.com/health/
+```
+
+正常返回：
+
+```json
+{"ok": true, "database": true, "pending_migrations": 0}
+```
+
+如果数据库不可用或有未执行迁移，返回 503。可把它接到 UptimeRobot 等外部监控，每 5 分钟探测一次。
+
+### 备份
+
+```bash
+bash "$HOME/opengrow/scripts/backup_pythonanywhere.sh"
+```
+
+命令会：
+
+- 校验当前 SQLite 路径
+- 生成一致性备份到 `opengrow/backups/`
+- 用 `PRAGMA integrity_check` 校验备份
+- 默认保留 14 天
+
+`scripts/pa_update.sh` 每次更新前也会自动备份。免费版不能设置定时任务，建议至少每天手动执行一次，并定期把备份下载到本地。
+
+### 恢复演练
+
+```bash
+cd "$HOME/opengrow"
+python3.12 manage.py check_db_target --require-sqlite "$HOME/opengrow/opengrow.sqlite3"
+# 停止 Web App 后，用备份文件替换 opengrow.sqlite3
+cp backups/opengrow-YYYYMMDD-HHMMSS.sqlite3 opengrow.sqlite3
+python3.12 manage.py check
+```
+
+没有实际恢复演练的备份不算备份。

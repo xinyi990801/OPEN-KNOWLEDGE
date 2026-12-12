@@ -12,6 +12,7 @@ set +a
 cd "$HOME/opengrow"
 git pull --ff-only
 python3.12 manage.py check_db_target --require-sqlite "$HOME/opengrow/opengrow.sqlite3"
+python3.12 manage.py backup_db --keep-days 14
 python3.12 manage.py migrate --noinput
 python3.12 manage.py seed_balcony
 python3.12 manage.py seed_gardening_guides

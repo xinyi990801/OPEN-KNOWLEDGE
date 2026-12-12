@@ -14,9 +14,9 @@ from django.contrib.auth import login
 from django.contrib.auth.decorators import login_required, user_passes_test
 from django.contrib.auth.forms import UserCreationForm
 from django.core.exceptions import ValidationError
-from django.db import transaction
+from django.db import connection, transaction
 from django.db.models import Exists, OuterRef, Q, Subquery
-from django.http import Http404, HttpResponse
+from django.http import Http404, HttpResponse, JsonResponse
 from django.shortcuts import get_object_or_404, redirect, render
 from django.urls import reverse
 from django.views.decorators.http import require_POST, require_safe
@@ -719,6 +719,40 @@ def public_beta(request):
 
 def how_to(request):
     return render(request, "how_to.html")
+
+
+def health(request):
+    """Small unauthenticated liveness check for external monitoring."""
+    try:
+        with connection.cursor() as cursor:
+            cursor.execute("SELECT 1")
+            cursor.fetchone()
+        from django.db.migrations.executor import MigrationExecutor
+        executor = MigrationExecutor(connection)
+        plan = executor.migration_plan(executor.loader.graph.leaf_nodes())
+    except Exception:
+        return JsonResponse({"ok": False, "database": False}, status=503)
+    return JsonResponse({"ok": True, "database": True, "pending_migrations": len(plan)},
+                        status=200 if not plan else 503)
+
+
+def sitemap(request):
+    paths = [reverse("home"), reverse("map_explore"), reverse("crops"), reverse("knowledge"),
+             reverse("community"), reverse("how_to"), reverse("public_beta"), reverse("sources")]
+    for crop in Crop.objects.filter(pk__in=visible_qs(Crop.objects.all()).values("pk")).order_by("pk"):
+        paths.append(reverse("crop", args=[crop.pk]))
+    base = request.build_absolute_uri("/").rstrip("/")
+    lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    for path in paths:
+        lines.append(f"<url><loc>{base}{path}</loc></url>")
+    lines.append("</urlset>")
+    return HttpResponse("\n".join(lines), content_type="application/xml")
+
+
+def robots(request):
+    base = request.build_absolute_uri("/").rstrip("/")
+    return HttpResponse(f"User-agent: *\nAllow: /\nSitemap: {base}/sitemap.xml\n",
+                        content_type="text/plain")
 
 
 @ensure_csrf_cookie
