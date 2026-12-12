@@ -179,3 +179,4 @@
 .howto-section details{border-top:1px solid var(--line);padding:11px 0}.howto-section details:first-of-type{border-top:0}.howto-section summary{cursor:pointer;font-weight:650;color:var(--forest);min-height:32px}.howto-section details p{font-size:.86rem;line-height:1.8;color:#62765e;margin:7px 0 0}
 .howto-cta{display:flex;gap:10px;flex-wrap:wrap;margin:24px 0}.howto-cta form{margin:0}
 @media(max-width:760px){.howto-steps{grid-template-columns:1fr;gap:8px}.howto-step{display:grid;grid-template-columns:36px 1fr;column-gap:10px;padding:13px}.howto-step>span{grid-row:1/4;font-size:1.65rem}.howto-step h2{grid-column:2;margin:0}.howto-step p{grid-column:2}.howto-step a{grid-column:2}.howto-section{padding:15px;margin:18px 0}.howto-cta{display:grid;grid-template-columns:1fr}.howto-cta .button{width:100%}}
+.season-source-link{font-size:.72rem;line-height:1.65;color:#7c735f;margin:2px 0 10px}.season-source-link a{color:#a85c3e;text-decoration:underline}

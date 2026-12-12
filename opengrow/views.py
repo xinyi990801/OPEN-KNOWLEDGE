@@ -265,11 +265,15 @@ def crop_detail(request, key):
     season_months = []
     season_region = ""
     season_source = "暂无参考窗口"
+    season_source_note = ""
+    season_source_url = ""
     if balcony_windows:
         selected_window = next((row for row in balcony_windows if row["region"] == "default"), balcony_windows[0])
         season_months = selected_window["months"]
         season_region = selected_window["region"] if selected_window["region"] != "default" else "通用"
         season_source = "有出处窗口" if selected_window["source"] == "checked" else "通用窗口，种前按当地天气核对"
+        season_source_note = selected_window.get("source_note", "")
+        season_source_url = selected_window.get("source_url", "")
     has_protocol = all_versions.filter(protocol__method_id="scientific").exists()
     sources = science_sources(crop, has_protocol)
     from .home_fertilizer import for_crop as home_fertilizer_for
@@ -284,6 +288,7 @@ def crop_detail(request, key):
         "registry_candidates": registry_candidates[:4], "registry_count": len(registry_candidates),
         "nutrient_profile": getattr(crop, "nutrient_profile", None),
         "season_months": season_months, "season_region": season_region, "season_source": season_source,
+        "season_source_note": season_source_note, "season_source_url": season_source_url,
         "method_variants": planting_variants(crop.pk),
         "month_numbers": list(range(1, 13)), "current_month": timezone.localdate().month,
         "science_sources": sources, "has_protocol": has_protocol})

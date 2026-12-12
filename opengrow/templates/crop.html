@@ -10,6 +10,7 @@
   <div class="season-strip" aria-label="按月适种窗口">
     {% for m in month_numbers %}<div class="season-month{% if m in season_months %} is-on{% endif %}{% if m == current_month %} is-now{% endif %}"><span>{{ m }}</span><small>{{ m }} 月</small></div>{% endfor %}
   </div>
+  {% if season_source_note %}<p class="season-source-link">窗口依据：{% if season_source_url %}<a href="{{ season_source_url }}" target="_blank" rel="noreferrer">{{ season_source_note|truncatechars:80 }}</a>{% else %}{{ season_source_note|truncatechars:80 }}{% endif %}。种前仍按当地天气核对。</p>{% endif %}
   <div class="growth-mini" aria-label="生长过程示意"><div class="growth-mini-head"><strong>生长过程</strong><span>播种 → 出苗 → 生长 → 采收</span></div><div class="growth-mini-track"><span>播种</span><i></i><span>出苗</span><i></i><span>生长</span><i></i><span>采收</span></div><p>阶段示意，实际时间根据品种与种植环境确定。</p></div>
   <div class="crop-season-facts">
     <span><strong>光照</strong>{% if balcony %}不少于 {{ balcony.sun_hours_min }} 小时{% else %}按品种和地区核对{% endif %}</span>

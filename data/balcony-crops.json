@@ -1,2000 +1,2117 @@
 [
- {
-  "crop": "lettuce",
-  "recommendation": {
-   "easy": {
-    "priority": 3,
-    "reason": "可按嫩叶分批采收，一盆就能观察生长。"
-   },
-   "experience": {
-    "priority": 1,
-    "reason": "可以记录从出苗到第一次采叶的变化。"
-   }
+  {
+    "crop": "lettuce",
+    "recommendation": {
+      "easy": {
+        "priority": 3,
+        "reason": "可按嫩叶分批采收，一盆就能观察生长。"
+      },
+      "experience": {
+        "priority": 1,
+        "reason": "可以记录从出苗到第一次采叶的变化。"
+      }
+    },
+    "name": "生菜",
+    "traits": [
+      "taste",
+      "fun"
+    ],
+    "sun_hours_min": 2,
+    "needs_support": false,
+    "reason": "叶菜，按嫩叶分批采收，观察生长快。",
+    "windows": {
+      "default": [
+        3,
+        4,
+        9,
+        10,
+        11
+      ],
+      "北京市": [
+        7
+      ],
+      "安徽省": [
+        2,
+        3,
+        4,
+        8,
+        9
+      ]
+    },
+    "checked_regions": [
+      "北京市",
+      "吉林省",
+      "宁夏回族自治区",
+      "山东省",
+      "广东省",
+      "广西壮族自治区",
+      "新疆维吾尔自治区",
+      "江苏省",
+      "河北省",
+      "河南省",
+      "浙江省",
+      "海南省",
+      "湖北省",
+      "湖南省",
+      "甘肃省",
+      "福建省",
+      "辽宁省",
+      "黑龙江省"
+    ]
   },
-  "name": "生菜",
-  "traits": [
-   "taste",
-   "fun"
-  ],
-  "sun_hours_min": 2,
-  "needs_support": false,
-  "reason": "叶菜，按嫩叶分批采收，观察生长快。",
-  "windows": {
-   "default": [
-    3,
-    4,
-    9,
-    10,
-    11
-   ],
-   "北京市": [
-    7
-   ],
-   "安徽省": [
-    2,
-    3,
-    4,
-    8,
-    9
-   ]
+  {
+    "crop": "scallion",
+    "recommendation": {
+      "easy": {
+        "priority": 3,
+        "reason": "容器需求小，剪到第一把葱叶就有可见成果。"
+      },
+      "experience": {
+        "priority": 1,
+        "reason": "可对比剪收前后的葱叶长势。"
+      }
+    },
+    "name": "小葱",
+    "traits": [
+      "taste"
+    ],
+    "sun_hours_min": 2,
+    "needs_support": false,
+    "reason": "从嫩叶开始观察，做饭随采。",
+    "windows": {
+      "default": [
+        3,
+        4,
+        5,
+        9,
+        10,
+        11
+      ]
+    },
+    "checked_regions": []
   },
-  "checked_regions": [
-   "北京市",
-   "吉林省",
-   "宁夏回族自治区",
-   "山东省",
-   "广东省",
-   "广西壮族自治区",
-   "新疆维吾尔自治区",
-   "江苏省",
-   "河北省",
-   "河南省",
-   "浙江省",
-   "海南省",
-   "湖北省",
-   "湖南省",
-   "甘肃省",
-   "福建省",
-   "辽宁省",
-   "黑龙江省"
-  ]
- },
- {
-  "crop": "scallion",
-  "recommendation": {
-   "easy": {
-    "priority": 3,
-    "reason": "容器需求小，剪到第一把葱叶就有可见成果。"
-   },
-   "experience": {
-    "priority": 1,
-    "reason": "可对比剪收前后的葱叶长势。"
-   }
+  {
+    "crop": "garlic-chives",
+    "recommendation": {
+      "easy": {
+        "priority": 3,
+        "reason": "达到鲜嫩规格就能割收，可以观察再生。"
+      },
+      "experience": {
+        "priority": 1,
+        "reason": "割收后可继续观察新叶从基部萌出。"
+      }
+    },
+    "name": "韭菜",
+    "traits": [
+      "taste"
+    ],
+    "sun_hours_min": 2,
+    "needs_support": false,
+    "reason": "剪叶再生，耐阴，反复采收。",
+    "windows": {
+      "default": [
+        3,
+        4,
+        5,
+        9,
+        10
+      ],
+      "北京市": [
+        4,
+        5,
+        8,
+        9
+      ]
+    },
+    "checked_regions": []
   },
-  "name": "小葱",
-  "traits": [
-   "taste"
-  ],
-  "sun_hours_min": 2,
-  "needs_support": false,
-  "reason": "从嫩叶开始观察，做饭随采。",
-  "windows": {
-   "default": [
-    3,
-    4,
-    5,
-    9,
-    10,
-    11
-   ]
+  {
+    "crop": "basil",
+    "recommendation": {
+      "easy": {
+        "priority": 2,
+        "reason": "以嫩叶为目标，采收时不用等开花或结果。"
+      },
+      "experience": {
+        "priority": 2,
+        "reason": "叶片有香味，可对比不同生长阶段的叶形。"
+      }
+    },
+    "name": "罗勒",
+    "traits": [
+      "taste",
+      "beauty"
+    ],
+    "sun_hours_min": 2,
+    "needs_support": false,
+    "reason": "香草，摘梢后再生，观叶也好看。",
+    "windows": {
+      "default": [
+        4,
+        5,
+        6,
+        9,
+        10
+      ]
+    },
+    "checked_regions": [
+      "广东省"
+    ]
   },
-  "checked_regions": []
- },
- {
-  "crop": "garlic-chives",
-  "recommendation": {
-   "easy": {
-    "priority": 3,
-    "reason": "达到鲜嫩规格就能割收，可以观察再生。"
-   },
-   "experience": {
-    "priority": 1,
-    "reason": "割收后可继续观察新叶从基部萌出。"
-   }
+  {
+    "crop": "cilantro",
+    "recommendation": {
+      "easy": {
+        "priority": 2,
+        "reason": "目标是采嫩叶，采收前留意是否开始抽薹。"
+      },
+      "experience": {
+        "priority": 1,
+        "reason": "可以观察叶形变化和抽薹。"
+      }
+    },
+    "name": "香菜",
+    "traits": [
+      "taste"
+    ],
+    "sun_hours_min": 2,
+    "needs_support": false,
+    "reason": "香草，调味常用。",
+    "windows": {
+      "default": [
+        3,
+        4,
+        9,
+        10,
+        11
+      ]
+    },
+    "checked_regions": []
   },
-  "name": "韭菜",
-  "traits": [
-   "taste"
-  ],
-  "sun_hours_min": 2,
-  "needs_support": false,
-  "reason": "剪叶再生，耐阴，反复采收。",
-  "windows": {
-   "default": [
-    3,
-    4,
-    5,
-    9,
-    10
-   ],
-   "北京市": [
-    4,
-    5,
-    8,
-    9
-   ]
+  {
+    "crop": "perilla",
+    "recommendation": {
+      "easy": {
+        "priority": 2,
+        "reason": "以嫩叶为目标，可分批采收。"
+      },
+      "experience": {
+        "priority": 2,
+        "reason": "可观察叶形、叶色和香气。"
+      }
+    },
+    "name": "紫苏",
+    "traits": [
+      "taste",
+      "beauty"
+    ],
+    "sun_hours_min": 2,
+    "needs_support": false,
+    "reason": "紫叶观叶，配鱼蟹。",
+    "windows": {
+      "default": [
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10
+      ]
+    },
+    "checked_regions": []
   },
-  "checked_regions": []
- },
- {
-  "crop": "basil",
-  "recommendation": {
-   "easy": {
-    "priority": 2,
-    "reason": "以嫩叶为目标，采收时不用等开花或结果。"
-   },
-   "experience": {
-    "priority": 2,
-    "reason": "叶片有香味，可对比不同生长阶段的叶形。"
-   }
+  {
+    "crop": "mint",
+    "recommendation": {
+      "easy": {
+        "priority": 3,
+        "reason": "嫩梢可分批剪收，能观察留下的枝条继续长芽。"
+      },
+      "experience": {
+        "priority": 2,
+        "reason": "能闻到叶片香味，也能观察修剪后的新芽。"
+      }
+    },
+    "name": "薄荷",
+    "traits": [
+      "taste",
+      "beauty"
+    ],
+    "sun_hours_min": 2,
+    "needs_support": false,
+    "reason": "香草，泡水调酒，根系旺需大盆。",
+    "windows": {
+      "default": [
+        3,
+        4,
+        5,
+        6,
+        9,
+        10
+      ]
+    },
+    "checked_regions": []
   },
-  "name": "罗勒",
-  "traits": [
-   "taste",
-   "beauty"
-  ],
-  "sun_hours_min": 2,
-  "needs_support": false,
-  "reason": "香草，摘梢后再生，观叶也好看。",
-  "windows": {
-   "default": [
-    4,
-    5,
-    6,
-    9,
-    10
-   ]
+  {
+    "crop": "cherry-tomato",
+    "recommendation": {
+      "easy": {
+        "priority": 1,
+        "reason": "要等开花和结果，并照顾光照与支撑。"
+      },
+      "experience": {
+        "priority": 3,
+        "reason": "可以连续记录开花、坐果和果实变色。"
+      }
+    },
+    "name": "樱桃番茄",
+    "traits": [
+      "beauty",
+      "taste",
+      "fun"
+    ],
+    "sun_hours_min": 6,
+    "needs_support": true,
+    "reason": "开花坐果转色，好看好吃好玩。",
+    "windows": {
+      "default": [
+        4,
+        5,
+        6
+      ],
+      "浙江省": [
+        1,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    "checked_regions": []
   },
-  "checked_regions": [
-   "广东省"
-  ]
- },
- {
-  "crop": "cilantro",
-  "recommendation": {
-   "easy": {
-    "priority": 2,
-    "reason": "目标是采嫩叶，采收前留意是否开始抽薹。"
-   },
-   "experience": {
-    "priority": 1,
-    "reason": "可以观察叶形变化和抽薹。"
-   }
+  {
+    "crop": "chili-pepper",
+    "recommendation": {
+      "easy": {
+        "priority": 1,
+        "reason": "要养到果实成熟，需持续管理。"
+      },
+      "experience": {
+        "priority": 3,
+        "reason": "可以观察花变成果，再观察果实长大或变色。"
+      }
+    },
+    "name": "辣椒",
+    "traits": [
+      "beauty",
+      "taste",
+      "fun"
+    ],
+    "sun_hours_min": 6,
+    "needs_support": true,
+    "reason": "观果 + 食用，需充足日照。",
+    "windows": {
+      "default": [
+        4,
+        5,
+        6
+      ],
+      "福建省": [
+        1,
+        8
+      ]
+    },
+    "checked_regions": [
+      "上海市",
+      "云南省",
+      "吉林省",
+      "四川省",
+      "山东省",
+      "广东省",
+      "广西壮族自治区",
+      "江苏省",
+      "江西省",
+      "河北省",
+      "河南省",
+      "浙江省",
+      "海南省",
+      "湖北省",
+      "湖南省",
+      "福建省",
+      "贵州省",
+      "辽宁省",
+      "陕西省",
+      "黑龙江省"
+    ]
   },
-  "name": "香菜",
-  "traits": [
-   "taste"
-  ],
-  "sun_hours_min": 2,
-  "needs_support": false,
-  "reason": "香草，调味常用。",
-  "windows": {
-   "default": [
-    3,
-    4,
-    9,
-    10,
-    11
-   ]
+  {
+    "crop": "strawberry",
+    "recommendation": {
+      "easy": {
+        "priority": 1,
+        "reason": "要等开花和果实成熟，养护周期更长。"
+      },
+      "experience": {
+        "priority": 3,
+        "reason": "可以记录开花、坐果和采到第一颗成熟果。"
+      }
+    },
+    "name": "草莓",
+    "traits": [
+      "beauty",
+      "taste",
+      "fun"
+    ],
+    "sun_hours_min": 6,
+    "needs_support": false,
+    "reason": "从白花到红果，盆土需排水避雨。",
+    "windows": {
+      "default": [
+        9,
+        10
+      ],
+      "浙江省": [
+        9
+      ]
+    },
+    "checked_regions": [
+      "上海市",
+      "内蒙古自治区",
+      "北京市",
+      "吉林省",
+      "四川省",
+      "天津市",
+      "安徽省",
+      "山东省",
+      "山西省",
+      "广东省",
+      "广西壮族自治区",
+      "江苏省",
+      "河北省",
+      "河南省",
+      "浙江省",
+      "海南省",
+      "湖北省",
+      "湖南省",
+      "福建省",
+      "贵州省",
+      "辽宁省",
+      "重庆市",
+      "陕西省",
+      "黑龙江省"
+    ]
   },
-  "checked_regions": []
- },
- {
-  "crop": "perilla",
-  "recommendation": {
-   "easy": {
-    "priority": 2,
-    "reason": "以嫩叶为目标，可分批采收。"
-   },
-   "experience": {
-    "priority": 2,
-    "reason": "可观察叶形、叶色和香气。"
-   }
+  {
+    "crop": "bok-choy",
+    "recommendation": {
+      "easy": {
+        "priority": 3,
+        "reason": "看到适合剪收的小棵就能完成首次采收。"
+      },
+      "experience": {
+        "priority": 1,
+        "reason": "可用照片记录小苗长成整株的变化。"
+      }
+    },
+    "name": "小白菜",
+    "traits": [
+      "taste",
+      "fun"
+    ],
+    "sun_hours_min": 2,
+    "needs_support": false,
+    "reason": "速生叶菜，周期短。",
+    "windows": {
+      "default": [
+        3,
+        4,
+        9,
+        10
+      ],
+      "湖北省": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    "checked_regions": [
+      "浙江省"
+    ]
   },
-  "name": "紫苏",
-  "traits": [
-   "taste",
-   "beauty"
-  ],
-  "sun_hours_min": 2,
-  "needs_support": false,
-  "reason": "紫叶观叶，配鱼蟹。",
-  "windows": {
-   "default": [
-    3,
-    4,
-    5,
-    6,
-    8,
-    9,
-    10
-   ]
+  {
+    "crop": "water-spinach",
+    "recommendation": {
+      "easy": {
+        "priority": 2,
+        "reason": "按嫩梢采收，保留健康节位可继续观察。"
+      },
+      "experience": {
+        "priority": 2,
+        "reason": "采过一次后，还可以观察节位再次抽梢。"
+      }
+    },
+    "name": "空心菜",
+    "traits": [
+      "taste"
+    ],
+    "sun_hours_min": 2,
+    "needs_support": false,
+    "reason": "喜暖，分批采收。",
+    "windows": {
+      "default": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "安徽省": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    "checked_regions": [
+      "广东省",
+      "福建省"
+    ]
   },
-  "checked_regions": []
- },
- {
-  "crop": "mint",
-  "recommendation": {
-   "easy": {
-    "priority": 3,
-    "reason": "嫩梢可分批剪收，能观察留下的枝条继续长芽。"
-   },
-   "experience": {
-    "priority": 2,
-    "reason": "能闻到叶片香味，也能观察修剪后的新芽。"
-   }
+  {
+    "crop": "spinach",
+    "recommendation": {
+      "easy": {
+        "priority": 3,
+        "reason": "目标是嫩叶，可在抽薹前采第一批。"
+      },
+      "experience": {
+        "priority": 1,
+        "reason": "可记录嫩叶长出及采收的过程。"
+      }
+    },
+    "name": "菠菜",
+    "traits": [
+      "taste"
+    ],
+    "sun_hours_min": 2,
+    "needs_support": false,
+    "reason": "喜冷凉，秋冬叶菜。",
+    "windows": {
+      "default": [
+        9,
+        10,
+        11
+      ],
+      "福建省": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        12
+      ]
+    },
+    "checked_regions": [
+      "福建省"
+    ]
   },
-  "name": "薄荷",
-  "traits": [
-   "taste",
-   "beauty"
-  ],
-  "sun_hours_min": 2,
-  "needs_support": false,
-  "reason": "香草，泡水调酒，根系旺需大盆。",
-  "windows": {
-   "default": [
-    3,
-    4,
-    5,
-    6,
-    9,
-    10
-   ]
+  {
+    "crop": "kale",
+    "recommendation": {
+      "easy": {
+        "priority": 2,
+        "reason": "从外侧分次采叶，保留中心生长点。"
+      },
+      "experience": {
+        "priority": 2,
+        "reason": "可对比外层叶与中心新叶的变化。"
+      }
+    },
+    "name": "羽衣甘蓝",
+    "traits": [
+      "beauty",
+      "taste"
+    ],
+    "sun_hours_min": 2,
+    "needs_support": false,
+    "reason": "彩叶观叶，耐寒。",
+    "windows": {
+      "default": [
+        3,
+        4,
+        9,
+        10,
+        11
+      ]
+    },
+    "checked_regions": []
   },
-  "checked_regions": []
- },
- {
-  "crop": "cherry-tomato",
-  "recommendation": {
-   "easy": {
-    "priority": 1,
-    "reason": "要等开花和结果，并照顾光照与支撑。"
-   },
-   "experience": {
-    "priority": 3,
-    "reason": "可以连续记录开花、坐果和果实变色。"
-   }
+  {
+    "crop": "mimosa",
+    "recommendation": {
+      "easy": {
+        "priority": 2,
+        "reason": "叶片长开后就可观察，无需等到开花。"
+      },
+      "experience": {
+        "priority": 3,
+        "reason": "可以直接观察触碰前后叶片的变化。"
+      }
+    },
+    "name": "含羞草",
+    "traits": [
+      "fun",
+      "beauty"
+    ],
+    "sun_hours_min": 4,
+    "needs_support": false,
+    "reason": "碰一下就合叶，互动趣味强。",
+    "windows": {
+      "default": [
+        3,
+        4,
+        5
+      ]
+    },
+    "checked_regions": []
   },
-  "name": "樱桃番茄",
-  "traits": [
-   "beauty",
-   "taste",
-   "fun"
-  ],
-  "sun_hours_min": 6,
-  "needs_support": true,
-  "reason": "开花坐果转色，好看好吃好玩。",
-  "windows": {
-   "default": [
-    4,
-    5,
-    6
-   ],
-   "浙江省": [
-    1,
-    6,
-    7,
-    9,
-    10,
-    11,
-    12
-   ]
+  {
+    "crop": "petunia",
+    "recommendation": {
+      "easy": {
+        "priority": 2,
+        "reason": "以第一朵花为目标，开花后就能核对。"
+      },
+      "experience": {
+        "priority": 3,
+        "reason": "从花苞到第一朵花完全展开，变化容易观察。"
+      }
+    },
+    "name": "矮牵牛",
+    "traits": [
+      "beauty"
+    ],
+    "sun_hours_min": 6,
+    "needs_support": false,
+    "reason": "观花，长日照，花色丰富。",
+    "windows": {
+      "default": [
+        3,
+        4,
+        5
+      ]
+    },
+    "checked_regions": []
   },
-  "checked_regions": []
- },
- {
-  "crop": "chili-pepper",
-  "recommendation": {
-   "easy": {
-    "priority": 1,
-    "reason": "要养到果实成熟，需持续管理。"
-   },
-   "experience": {
-    "priority": 3,
-    "reason": "可以观察花变成果，再观察果实长大或变色。"
-   }
+  {
+    "crop": "marigold",
+    "recommendation": {
+      "easy": {
+        "priority": 2,
+        "reason": "以第一朵花为目标，开花状态容易辨认。"
+      },
+      "experience": {
+        "priority": 3,
+        "reason": "可以记录花苞打开、花色和后续开花。"
+      }
+    },
+    "name": "万寿菊",
+    "traits": [
+      "beauty"
+    ],
+    "sun_hours_min": 6,
+    "needs_support": false,
+    "reason": "观花，耐热粗放，可驱虫。",
+    "windows": {
+      "default": [
+        4,
+        5,
+        8,
+        9
+      ]
+    },
+    "checked_regions": []
   },
-  "name": "辣椒",
-  "traits": [
-   "beauty",
-   "taste",
-   "fun"
-  ],
-  "sun_hours_min": 6,
-  "needs_support": true,
-  "reason": "观果 + 食用，需充足日照。",
-  "windows": {
-   "default": [
-    4,
-    5,
-    6
-   ],
-   "福建省": [
-    1,
-    8
-   ]
+  {
+    "crop": "tulip",
+    "name": "郁金香",
+    "traits": [
+      "beauty",
+      "fun"
+    ],
+    "sun_hours_min": 4,
+    "needs_support": false,
+    "reason": "秋冬种球、春季开花，种球到开花全程可观察。",
+    "recommendation": {
+      "easy": {
+        "priority": 4,
+        "reason": "秋冬种球、春季开花，种球到开花全程可观察。"
+      },
+      "experience": {
+        "priority": 1,
+        "reason": "秋冬种球、春季开花，种球到开花全程可观察。"
+      }
+    },
+    "windows": {
+      "default": [
+        11,
+        12
+      ],
+      "浙江省": [
+        1,
+        11,
+        12
+      ]
+    }
   },
-  "checked_regions": [
-   "上海市",
-   "云南省",
-   "吉林省",
-   "四川省",
-   "山东省",
-   "广东省",
-   "广西壮族自治区",
-   "江苏省",
-   "江西省",
-   "河北省",
-   "河南省",
-   "浙江省",
-   "海南省",
-   "湖北省",
-   "湖南省",
-   "福建省",
-   "贵州省",
-   "辽宁省",
-   "陕西省",
-   "黑龙江省"
-  ]
- },
- {
-  "crop": "strawberry",
-  "recommendation": {
-   "easy": {
-    "priority": 1,
-    "reason": "要等开花和果实成熟，养护周期更长。"
-   },
-   "experience": {
-    "priority": 3,
-    "reason": "可以记录开花、坐果和采到第一颗成熟果。"
-   }
+  {
+    "crop": "rose",
+    "name": "月季",
+    "traits": [
+      "beauty",
+      "fun"
+    ],
+    "sun_hours_min": 4,
+    "needs_support": true,
+    "reason": "花期长、可修剪扦插，南向阳台可做长期观赏。",
+    "recommendation": {
+      "easy": {
+        "priority": 4,
+        "reason": "花期长、可修剪扦插，南向阳台可做长期观赏。"
+      },
+      "experience": {
+        "priority": 1,
+        "reason": "花期长、可修剪扦插，南向阳台可做长期观赏。"
+      }
+    },
+    "windows": {
+      "default": [
+        3,
+        4,
+        5,
+        10,
+        11
+      ]
+    }
   },
-  "name": "草莓",
-  "traits": [
-   "beauty",
-   "taste",
-   "fun"
-  ],
-  "sun_hours_min": 6,
-  "needs_support": false,
-  "reason": "从白花到红果，盆土需排水避雨。",
-  "windows": {
-   "default": [
-    9,
-    10
-   ],
-   "浙江省": [
-    9
-   ]
+  {
+    "crop": "hyacinth",
+    "name": "风信子",
+    "traits": [
+      "beauty",
+      "fun"
+    ],
+    "sun_hours_min": 2,
+    "needs_support": false,
+    "reason": "可土培可水培，水培能直接看到根。",
+    "recommendation": {
+      "easy": {
+        "priority": 4,
+        "reason": "可土培可水培，水培能直接看到根。"
+      },
+      "experience": {
+        "priority": 1,
+        "reason": "可土培可水培，水培能直接看到根。"
+      }
+    },
+    "windows": {
+      "default": [
+        10,
+        11
+      ]
+    }
   },
-  "checked_regions": [
-   "上海市",
-   "内蒙古自治区",
-   "北京市",
-   "吉林省",
-   "四川省",
-   "天津市",
-   "安徽省",
-   "山东省",
-   "山西省",
-   "广东省",
-   "广西壮族自治区",
-   "江苏省",
-   "河北省",
-   "河南省",
-   "浙江省",
-   "海南省",
-   "湖北省",
-   "湖南省",
-   "福建省",
-   "贵州省",
-   "辽宁省",
-   "重庆市",
-   "陕西省",
-   "黑龙江省"
-  ]
- },
- {
-  "crop": "bok-choy",
-  "recommendation": {
-   "easy": {
-    "priority": 3,
-    "reason": "看到适合剪收的小棵就能完成首次采收。"
-   },
-   "experience": {
-    "priority": 1,
-    "reason": "可用照片记录小苗长成整株的变化。"
-   }
+  {
+    "crop": "daffodil",
+    "name": "洋水仙",
+    "traits": [
+      "beauty"
+    ],
+    "sun_hours_min": 2,
+    "needs_support": false,
+    "reason": "早春球根花，耐寒好养。",
+    "recommendation": {
+      "easy": {
+        "priority": 4,
+        "reason": "早春球根花，耐寒好养。"
+      },
+      "experience": {
+        "priority": 1,
+        "reason": "早春球根花，耐寒好养。"
+      }
+    },
+    "windows": {
+      "default": [
+        9,
+        10
+      ],
+      "上海市": [
+        9,
+        10
+      ]
+    }
   },
-  "name": "小白菜",
-  "traits": [
-   "taste",
-   "fun"
-  ],
-  "sun_hours_min": 2,
-  "needs_support": false,
-  "reason": "速生叶菜，周期短。",
-  "windows": {
-   "default": [
-    3,
-    4,
-    9,
-    10
-   ],
-   "湖北省": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ]
+  {
+    "crop": "narcissus",
+    "name": "中国水仙",
+    "traits": [
+      "beauty",
+      "fun"
+    ],
+    "sun_hours_min": 2,
+    "needs_support": false,
+    "reason": "冬春水培年花，可雕刻造型。",
+    "recommendation": {
+      "easy": {
+        "priority": 4,
+        "reason": "冬春水培年花，可雕刻造型。"
+      },
+      "experience": {
+        "priority": 1,
+        "reason": "冬春水培年花，可雕刻造型。"
+      }
+    },
+    "windows": {
+      "default": [
+        10,
+        11
+      ],
+      "上海市": [
+        9,
+        10
+      ]
+    }
   },
-  "checked_regions": [
-   "浙江省"
-  ]
- },
- {
-  "crop": "water-spinach",
-  "recommendation": {
-   "easy": {
-    "priority": 2,
-    "reason": "按嫩梢采收，保留健康节位可继续观察。"
-   },
-   "experience": {
-    "priority": 2,
-    "reason": "采过一次后，还可以观察节位再次抽梢。"
-   }
+  {
+    "crop": "pelargonium",
+    "name": "天竺葵",
+    "traits": [
+      "beauty"
+    ],
+    "sun_hours_min": 4,
+    "needs_support": false,
+    "reason": "花期长、花色艳，适合封闭阳台。",
+    "recommendation": {
+      "easy": {
+        "priority": 4,
+        "reason": "花期长、花色艳，适合封闭阳台。"
+      },
+      "experience": {
+        "priority": 1,
+        "reason": "花期长、花色艳，适合封闭阳台。"
+      }
+    },
+    "windows": {
+      "default": [
+        3,
+        4,
+        5,
+        9,
+        10
+      ]
+    }
   },
-  "name": "空心菜",
-  "traits": [
-   "taste"
-  ],
-  "sun_hours_min": 2,
-  "needs_support": false,
-  "reason": "喜暖，分批采收。",
-  "windows": {
-   "default": [
-    5,
-    6,
-    7,
-    8
-   ],
-   "安徽省": [
-    3,
-    4,
-    5,
-    6,
-    7,
-    8
-   ]
+  {
+    "crop": "hydrangea",
+    "name": "绣球",
+    "traits": [
+      "beauty"
+    ],
+    "sun_hours_min": 2,
+    "needs_support": false,
+    "reason": "花球大，夏季观赏；南向阳台需遮阴。",
+    "recommendation": {
+      "easy": {
+        "priority": 4,
+        "reason": "花球大，夏季观赏；南向阳台需遮阴。"
+      },
+      "experience": {
+        "priority": 1,
+        "reason": "花球大，夏季观赏；南向阳台需遮阴。"
+      }
+    },
+    "windows": {
+      "default": [
+        3,
+        4,
+        5,
+        9
+      ]
+    }
   },
-  "checked_regions": [
-   "广东省",
-   "福建省"
-  ]
- },
- {
-  "crop": "spinach",
-  "recommendation": {
-   "easy": {
-    "priority": 3,
-    "reason": "目标是嫩叶，可在抽薹前采第一批。"
-   },
-   "experience": {
-    "priority": 1,
-    "reason": "可记录嫩叶长出及采收的过程。"
-   }
+  {
+    "crop": "jasmine",
+    "name": "茉莉",
+    "traits": [
+      "beauty",
+      "fun"
+    ],
+    "sun_hours_min": 6,
+    "needs_support": true,
+    "reason": "夏秋开花、香气明显，冬季需入室。",
+    "recommendation": {
+      "easy": {
+        "priority": 4,
+        "reason": "夏秋开花、香气明显，冬季需入室。"
+      },
+      "experience": {
+        "priority": 1,
+        "reason": "夏秋开花、香气明显，冬季需入室。"
+      }
+    },
+    "windows": {
+      "default": [
+        4,
+        5,
+        6
+      ]
+    }
   },
-  "name": "菠菜",
-  "traits": [
-   "taste"
-  ],
-  "sun_hours_min": 2,
-  "needs_support": false,
-  "reason": "喜冷凉，秋冬叶菜。",
-  "windows": {
-   "default": [
-    9,
-    10,
-    11
-   ],
-   "福建省": [
-    1,
-    2,
-    3,
-    10,
-    11,
-    12
-   ]
+  {
+    "crop": "bougainvillea",
+    "name": "叶子花",
+    "traits": [
+      "beauty"
+    ],
+    "sun_hours_min": 6,
+    "needs_support": true,
+    "reason": "喜高温强日照，花期长，冬季室内越冬。",
+    "recommendation": {
+      "easy": {
+        "priority": 4,
+        "reason": "喜高温强日照，花期长，冬季室内越冬。"
+      },
+      "experience": {
+        "priority": 1,
+        "reason": "喜高温强日照，花期长，冬季室内越冬。"
+      }
+    },
+    "windows": {
+      "default": [
+        4,
+        5,
+        6
+      ]
+    }
   },
-  "checked_regions": [
-   "福建省"
-  ]
- },
- {
-  "crop": "kale",
-  "recommendation": {
-   "easy": {
-    "priority": 2,
-    "reason": "从外侧分次采叶，保留中心生长点。"
-   },
-   "experience": {
-    "priority": 2,
-    "reason": "可对比外层叶与中心新叶的变化。"
-   }
+  {
+    "crop": "phalaenopsis",
+    "name": "蝴蝶兰",
+    "traits": [
+      "beauty"
+    ],
+    "sun_hours_min": 2,
+    "needs_support": false,
+    "reason": "冬春年宵花，室内明亮散射光即可。",
+    "recommendation": {
+      "easy": {
+        "priority": 4,
+        "reason": "冬春年宵花，室内明亮散射光即可。"
+      },
+      "experience": {
+        "priority": 1,
+        "reason": "冬春年宵花，室内明亮散射光即可。"
+      }
+    },
+    "windows": {
+      "default": [
+        10,
+        11,
+        12,
+        1,
+        2
+      ]
+    }
   },
-  "name": "羽衣甘蓝",
-  "traits": [
-   "beauty",
-   "taste"
-  ],
-  "sun_hours_min": 2,
-  "needs_support": false,
-  "reason": "彩叶观叶，耐寒。",
-  "windows": {
-   "default": [
-    3,
-    4,
-    9,
-    10,
-    11
-   ]
+  {
+    "crop": "kalanchoe",
+    "name": "长寿花",
+    "traits": [
+      "beauty"
+    ],
+    "sun_hours_min": 2,
+    "needs_support": false,
+    "reason": "耐旱、春秋开花，适合窗台。",
+    "recommendation": {
+      "easy": {
+        "priority": 4,
+        "reason": "耐旱、春秋开花，适合窗台。"
+      },
+      "experience": {
+        "priority": 1,
+        "reason": "耐旱、春秋开花，适合窗台。"
+      }
+    },
+    "windows": {
+      "default": [
+        3,
+        4,
+        9,
+        10
+      ]
+    }
   },
-  "checked_regions": []
- },
- {
-  "crop": "mimosa",
-  "recommendation": {
-   "easy": {
-    "priority": 2,
-    "reason": "叶片长开后就可观察，无需等到开花。"
-   },
-   "experience": {
-    "priority": 3,
-    "reason": "可以直接观察触碰前后叶片的变化。"
-   }
+  {
+    "crop": "cyclamen",
+    "name": "仙客来",
+    "traits": [
+      "beauty"
+    ],
+    "sun_hours_min": 4,
+    "needs_support": false,
+    "reason": "冬春盆花，喜冷凉。",
+    "recommendation": {
+      "easy": {
+        "priority": 4,
+        "reason": "冬春盆花，喜冷凉。"
+      },
+      "experience": {
+        "priority": 1,
+        "reason": "冬春盆花，喜冷凉。"
+      }
+    },
+    "windows": {
+      "default": [
+        10,
+        11,
+        12
+      ]
+    }
   },
-  "name": "含羞草",
-  "traits": [
-   "fun",
-   "beauty"
-  ],
-  "sun_hours_min": 4,
-  "needs_support": false,
-  "reason": "碰一下就合叶，互动趣味强。",
-  "windows": {
-   "default": [
-    3,
-    4,
-    5
-   ]
+  {
+    "crop": "stem-lettuce-leaf",
+    "name": "油麦菜",
+    "traits": [
+      "taste"
+    ],
+    "sun_hours_min": 2,
+    "needs_support": false,
+    "reason": "快菜，掰叶采收。",
+    "recommendation": {
+      "easy": {
+        "priority": 2,
+        "reason": "快菜，掰叶采收。"
+      },
+      "experience": {
+        "priority": 1,
+        "reason": "快菜，掰叶采收。"
+      }
+    },
+    "windows": {
+      "default": [
+        3,
+        4,
+        9,
+        10
+      ]
+    }
   },
-  "checked_regions": []
- },
- {
-  "crop": "petunia",
-  "recommendation": {
-   "easy": {
-    "priority": 2,
-    "reason": "以第一朵花为目标，开花后就能核对。"
-   },
-   "experience": {
-    "priority": 3,
-    "reason": "从花苞到第一朵花完全展开，变化容易观察。"
-   }
+  {
+    "crop": "crown-daisy",
+    "name": "茼蒿",
+    "traits": [
+      "taste"
+    ],
+    "sun_hours_min": 2,
+    "needs_support": false,
+    "reason": "播后一个多月可收。",
+    "recommendation": {
+      "easy": {
+        "priority": 2,
+        "reason": "播后一个多月可收。"
+      },
+      "experience": {
+        "priority": 1,
+        "reason": "播后一个多月可收。"
+      }
+    },
+    "windows": {
+      "default": [
+        3,
+        4,
+        9,
+        10
+      ]
+    }
   },
-  "name": "矮牵牛",
-  "traits": [
-   "beauty"
-  ],
-  "sun_hours_min": 6,
-  "needs_support": false,
-  "reason": "观花，长日照，花色丰富。",
-  "windows": {
-   "default": [
-    3,
-    4,
-    5
-   ]
+  {
+    "crop": "mustard-greens",
+    "name": "芥菜",
+    "traits": [
+      "taste"
+    ],
+    "sun_hours_min": 2,
+    "needs_support": false,
+    "reason": "叶用芥菜，秋冬春可种。",
+    "recommendation": {
+      "easy": {
+        "priority": 2,
+        "reason": "叶用芥菜，秋冬春可种。"
+      },
+      "experience": {
+        "priority": 1,
+        "reason": "叶用芥菜，秋冬春可种。"
+      }
+    },
+    "windows": {
+      "default": [
+        3,
+        4,
+        9,
+        10
+      ]
+    }
   },
-  "checked_regions": []
- },
- {
-  "crop": "marigold",
-  "recommendation": {
-   "easy": {
-    "priority": 2,
-    "reason": "以第一朵花为目标，开花状态容易辨认。"
-   },
-   "experience": {
-    "priority": 3,
-    "reason": "可以记录花苞打开、花色和后续开花。"
-   }
+  {
+    "crop": "amaranth",
+    "name": "苋菜",
+    "traits": [
+      "taste"
+    ],
+    "sun_hours_min": 2,
+    "needs_support": false,
+    "reason": "喜温快菜，夏季可种。",
+    "recommendation": {
+      "easy": {
+        "priority": 2,
+        "reason": "喜温快菜，夏季可种。"
+      },
+      "experience": {
+        "priority": 1,
+        "reason": "喜温快菜，夏季可种。"
+      }
+    },
+    "windows": {
+      "default": [
+        4,
+        5,
+        6
+      ]
+    }
   },
-  "name": "万寿菊",
-  "traits": [
-   "beauty"
-  ],
-  "sun_hours_min": 6,
-  "needs_support": false,
-  "reason": "观花，耐热粗放，可驱虫。",
-  "windows": {
-   "default": [
-    4,
-    5,
-    8,
-    9
-   ]
+  {
+    "crop": "cherry-radish",
+    "name": "樱桃萝卜",
+    "traits": [
+      "taste",
+      "fun"
+    ],
+    "sun_hours_min": 4,
+    "needs_support": false,
+    "reason": "30 天左右收，根部膨大明显。",
+    "recommendation": {
+      "easy": {
+        "priority": 2,
+        "reason": "30 天左右收，根部膨大明显。"
+      },
+      "experience": {
+        "priority": 1,
+        "reason": "30 天左右收，根部膨大明显。"
+      }
+    },
+    "windows": {
+      "default": [
+        3,
+        4,
+        9,
+        10
+      ]
+    }
   },
-  "checked_regions": []
- },
- {
-  "crop": "tulip",
-  "name": "郁金香",
-  "traits": [
-   "beauty",
-   "fun"
-  ],
-  "sun_hours_min": 4,
-  "needs_support": false,
-  "reason": "秋冬种球、春季开花，种球到开花全程可观察。",
-  "recommendation": {
-   "easy": {
-    "priority": 4,
-    "reason": "秋冬种球、春季开花，种球到开花全程可观察。"
-   },
-   "experience": {
-    "priority": 1,
-    "reason": "秋冬种球、春季开花，种球到开花全程可观察。"
-   }
+  {
+    "crop": "pea",
+    "name": "豌豆",
+    "traits": [
+      "taste",
+      "fun"
+    ],
+    "sun_hours_min": 4,
+    "needs_support": true,
+    "reason": "爬藤、开花结荚，适合观察。",
+    "recommendation": {
+      "easy": {
+        "priority": 2,
+        "reason": "爬藤、开花结荚，适合观察。"
+      },
+      "experience": {
+        "priority": 1,
+        "reason": "爬藤、开花结荚，适合观察。"
+      }
+    },
+    "windows": {
+      "default": [
+        3,
+        4,
+        10,
+        11
+      ]
+    }
   },
-  "windows": {
-   "default": [
-    11,
-    12
-   ],
-   "浙江省": [
-    1,
-    11,
-    12
-   ]
+  {
+    "crop": "green-bean",
+    "name": "四季豆",
+    "traits": [
+      "taste",
+      "fun"
+    ],
+    "sun_hours_min": 6,
+    "needs_support": true,
+    "reason": "播种出苗、开花结荚过程明显。",
+    "recommendation": {
+      "easy": {
+        "priority": 2,
+        "reason": "播种出苗、开花结荚过程明显。"
+      },
+      "experience": {
+        "priority": 1,
+        "reason": "播种出苗、开花结荚过程明显。"
+      }
+    },
+    "windows": {
+      "default": [
+        4,
+        5,
+        6
+      ],
+      "河北省": [
+        2,
+        6,
+        7,
+        8
+      ]
+    }
+  },
+  {
+    "crop": "sweet-pepper",
+    "name": "甜椒",
+    "traits": [
+      "beauty",
+      "taste"
+    ],
+    "sun_hours_min": 6,
+    "needs_support": true,
+    "reason": "观果可食，需支架。",
+    "recommendation": {
+      "easy": {
+        "priority": 4,
+        "reason": "观果可食，需支架。"
+      },
+      "experience": {
+        "priority": 1,
+        "reason": "观果可食，需支架。"
+      }
+    },
+    "windows": {
+      "default": [
+        3,
+        4,
+        5
+      ],
+      "甘肃省": [
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "crop": "cucumber",
+    "name": "黄瓜",
+    "traits": [
+      "taste",
+      "fun"
+    ],
+    "sun_hours_min": 6,
+    "needs_support": true,
+    "reason": "爬藤、开花结瓜，需支架。",
+    "recommendation": {
+      "easy": {
+        "priority": 2,
+        "reason": "爬藤、开花结瓜，需支架。"
+      },
+      "experience": {
+        "priority": 1,
+        "reason": "爬藤、开花结瓜，需支架。"
+      }
+    },
+    "windows": {
+      "default": [
+        4,
+        5,
+        6
+      ],
+      "北京市": [
+        2,
+        3,
+        4
+      ]
+    }
+  },
+  {
+    "crop": "pumpkin",
+    "name": "南瓜",
+    "traits": [
+      "taste",
+      "fun"
+    ],
+    "sun_hours_min": 6,
+    "needs_support": false,
+    "reason": "观花观果，阳台选矮生品种。",
+    "recommendation": {
+      "easy": {
+        "priority": 2,
+        "reason": "观花观果，阳台选矮生品种。"
+      },
+      "experience": {
+        "priority": 1,
+        "reason": "观花观果，阳台选矮生品种。"
+      }
+    },
+    "windows": {
+      "default": [
+        4,
+        5
+      ],
+      "河南省": [
+        3,
+        4
+      ]
+    }
+  },
+  {
+    "crop": "zucchini",
+    "name": "西葫芦",
+    "traits": [
+      "taste",
+      "fun"
+    ],
+    "sun_hours_min": 6,
+    "needs_support": false,
+    "reason": "结瓜快，需大盆。",
+    "recommendation": {
+      "easy": {
+        "priority": 2,
+        "reason": "结瓜快，需大盆。"
+      },
+      "experience": {
+        "priority": 1,
+        "reason": "结瓜快，需大盆。"
+      }
+    },
+    "windows": {
+      "default": [
+        4,
+        5,
+        6
+      ]
+    }
+  },
+  {
+    "crop": "carrot",
+    "name": "胡萝卜",
+    "traits": [
+      "taste",
+      "fun"
+    ],
+    "sun_hours_min": 4,
+    "needs_support": false,
+    "reason": "看根膨大，需深盆。",
+    "recommendation": {
+      "easy": {
+        "priority": 2,
+        "reason": "看根膨大，需深盆。"
+      },
+      "experience": {
+        "priority": 1,
+        "reason": "看根膨大，需深盆。"
+      }
+    },
+    "windows": {
+      "default": [
+        3,
+        4,
+        8,
+        9
+      ],
+      "福建省": [
+        9,
+        10,
+        11
+      ]
+    }
+  },
+  {
+    "crop": "blueberry",
+    "name": "蓝莓",
+    "traits": [
+      "beauty",
+      "taste",
+      "fun"
+    ],
+    "sun_hours_min": 6,
+    "needs_support": false,
+    "reason": "开花到转色都可看，需酸性土。",
+    "recommendation": {
+      "easy": {
+        "priority": 4,
+        "reason": "开花到转色都可看，需酸性土。"
+      },
+      "experience": {
+        "priority": 1,
+        "reason": "开花到转色都可看，需酸性土。"
+      }
+    },
+    "windows": {
+      "default": [
+        3,
+        4,
+        10,
+        11
+      ]
+    }
+  },
+  {
+    "crop": "lemon",
+    "name": "柠檬",
+    "traits": [
+      "beauty",
+      "taste"
+    ],
+    "sun_hours_min": 6,
+    "needs_support": false,
+    "reason": "常绿、花香，盆栽需大盆。",
+    "recommendation": {
+      "easy": {
+        "priority": 4,
+        "reason": "常绿、花香，盆栽需大盆。"
+      },
+      "experience": {
+        "priority": 1,
+        "reason": "常绿、花香，盆栽需大盆。"
+      }
+    },
+    "windows": {
+      "default": [
+        3,
+        4,
+        5
+      ]
+    }
+  },
+  {
+    "crop": "kumquat",
+    "name": "金柑",
+    "traits": [
+      "beauty",
+      "taste"
+    ],
+    "sun_hours_min": 6,
+    "needs_support": false,
+    "reason": "观果可食，冬季需防寒。",
+    "recommendation": {
+      "easy": {
+        "priority": 4,
+        "reason": "观果可食，冬季需防寒。"
+      },
+      "experience": {
+        "priority": 1,
+        "reason": "观果可食，冬季需防寒。"
+      }
+    },
+    "windows": {
+      "default": [
+        3,
+        4
+      ]
+    }
+  },
+  {
+    "crop": "fig",
+    "name": "无花果",
+    "traits": [
+      "taste",
+      "fun"
+    ],
+    "sun_hours_min": 6,
+    "needs_support": false,
+    "reason": "结果明显，盆栽选矮生品种。",
+    "recommendation": {
+      "easy": {
+        "priority": 2,
+        "reason": "结果明显，盆栽选矮生品种。"
+      },
+      "experience": {
+        "priority": 1,
+        "reason": "结果明显，盆栽选矮生品种。"
+      }
+    },
+    "windows": {
+      "default": [
+        3,
+        4
+      ]
+    }
+  },
+  {
+    "crop": "thyme",
+    "name": "百里香",
+    "traits": [
+      "taste",
+      "beauty"
+    ],
+    "sun_hours_min": 4,
+    "needs_support": false,
+    "reason": "香草，耐旱。",
+    "recommendation": {
+      "easy": {
+        "priority": 4,
+        "reason": "香草，耐旱。"
+      },
+      "experience": {
+        "priority": 1,
+        "reason": "香草，耐旱。"
+      }
+    },
+    "windows": {
+      "default": [
+        3,
+        4,
+        5,
+        9,
+        10
+      ]
+    }
+  },
+  {
+    "crop": "rosemary",
+    "name": "迷迭香",
+    "traits": [
+      "taste",
+      "beauty"
+    ],
+    "sun_hours_min": 4,
+    "needs_support": false,
+    "reason": "香草，喜光耐旱。",
+    "recommendation": {
+      "easy": {
+        "priority": 4,
+        "reason": "香草，喜光耐旱。"
+      },
+      "experience": {
+        "priority": 1,
+        "reason": "香草，喜光耐旱。"
+      }
+    },
+    "windows": {
+      "default": [
+        3,
+        4,
+        5,
+        9,
+        10
+      ]
+    }
+  },
+  {
+    "crop": "oregano",
+    "name": "牛至",
+    "traits": [
+      "taste"
+    ],
+    "sun_hours_min": 4,
+    "needs_support": false,
+    "reason": "香草，可反复采收。",
+    "recommendation": {
+      "easy": {
+        "priority": 2,
+        "reason": "香草，可反复采收。"
+      },
+      "experience": {
+        "priority": 1,
+        "reason": "香草，可反复采收。"
+      }
+    },
+    "windows": {
+      "default": [
+        3,
+        4,
+        5,
+        9,
+        10
+      ]
+    }
+  },
+  {
+    "crop": "parsley",
+    "name": "欧芹",
+    "traits": [
+      "taste"
+    ],
+    "sun_hours_min": 2,
+    "needs_support": false,
+    "reason": "香草，掰叶采收。",
+    "recommendation": {
+      "easy": {
+        "priority": 2,
+        "reason": "香草，掰叶采收。"
+      },
+      "experience": {
+        "priority": 1,
+        "reason": "香草，掰叶采收。"
+      }
+    },
+    "windows": {
+      "default": [
+        3,
+        4,
+        5,
+        9,
+        10
+      ]
+    }
+  },
+  {
+    "crop": "dill",
+    "name": "莳萝",
+    "traits": [
+      "taste"
+    ],
+    "sun_hours_min": 2,
+    "needs_support": false,
+    "reason": "香草，播种密植。",
+    "recommendation": {
+      "easy": {
+        "priority": 2,
+        "reason": "香草，播种密植。"
+      },
+      "experience": {
+        "priority": 1,
+        "reason": "香草，播种密植。"
+      }
+    },
+    "windows": {
+      "default": [
+        3,
+        4,
+        5,
+        9,
+        10
+      ]
+    }
+  },
+  {
+    "crop": "lemon-balm",
+    "name": "香蜂草",
+    "traits": [
+      "taste",
+      "beauty"
+    ],
+    "sun_hours_min": 2,
+    "needs_support": false,
+    "reason": "香草，可泡水。",
+    "recommendation": {
+      "easy": {
+        "priority": 4,
+        "reason": "香草，可泡水。"
+      },
+      "experience": {
+        "priority": 1,
+        "reason": "香草，可泡水。"
+      }
+    },
+    "windows": {
+      "default": [
+        3,
+        4,
+        5,
+        9,
+        10
+      ]
+    }
+  },
+  {
+    "crop": "tomato",
+    "name": "番茄",
+    "traits": [
+      "taste",
+      "fun"
+    ],
+    "sun_hours_min": 6,
+    "needs_support": true,
+    "reason": "阳台经典果菜，开花、坐果、转色过程都可观察。",
+    "recommendation": {
+      "easy": {
+        "priority": 3,
+        "reason": "从苗开始更容易成功。"
+      },
+      "experience": {
+        "priority": 2,
+        "reason": "可做打杈与授粉对比。"
+      }
+    },
+    "windows": {
+      "default": [
+        1,
+        2,
+        3,
+        4,
+        8,
+        9
+      ],
+      "福建省": [
+        1,
+        8
+      ]
+    }
+  },
+  {
+    "crop": "daikon",
+    "name": "白萝卜",
+    "traits": [
+      "taste"
+    ],
+    "sun_hours_min": 4,
+    "needs_support": false,
+    "reason": "根茎类，适合较深容器；按当地春秋窗口试种。",
+    "recommendation": {
+      "easy": {
+        "priority": 3,
+        "reason": "根茎类，适合较深容器；按当地春秋窗口试种。"
+      },
+      "experience": {
+        "priority": 2,
+        "reason": "根茎类，能看到从出苗到肉质根膨大。"
+      }
+    },
+    "windows": {
+      "吉林省": [
+        5,
+        6
+      ]
+    }
+  },
+  {
+    "crop": "stem-lettuce",
+    "name": "莴笋",
+    "traits": [
+      "taste"
+    ],
+    "sun_hours_min": 4,
+    "needs_support": false,
+    "reason": "叶茎兼用，适合秋冬或冷凉季；抽薹前采收。",
+    "recommendation": {
+      "easy": {
+        "priority": 3,
+        "reason": "叶茎兼用，适合秋冬或冷凉季；抽薹前采收。"
+      },
+      "experience": {
+        "priority": 2,
+        "reason": "可以观察茎部伸长与叶片变化。"
+      }
+    },
+    "windows": {
+      "西藏自治区": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    }
+  },
+  {
+    "crop": "celery",
+    "name": "芹菜",
+    "traits": [
+      "taste"
+    ],
+    "sun_hours_min": 2,
+    "needs_support": false,
+    "reason": "叶柄类，喜湿但不耐积水；苗期要稳定水分。",
+    "recommendation": {
+      "easy": {
+        "priority": 3,
+        "reason": "叶柄类，喜湿但不耐积水；苗期要稳定水分。"
+      },
+      "experience": {
+        "priority": 2,
+        "reason": "叶柄生长变化明显，适合记录。"
+      }
+    },
+    "windows": {
+      "北京市": [
+        1,
+        2,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12
+      ]
+    }
+  },
+  {
+    "crop": "potato",
+    "name": "马铃薯",
+    "traits": [
+      "taste"
+    ],
+    "sun_hours_min": 6,
+    "needs_support": false,
+    "reason": "需要较大容器和健康种薯；块茎膨大期要培土。",
+    "recommendation": {
+      "easy": {
+        "priority": 3,
+        "reason": "需要较大容器和健康种薯；块茎膨大期要培土。"
+      },
+      "experience": {
+        "priority": 2,
+        "reason": "能看到出苗、开花和块茎形成。"
+      }
+    },
+    "windows": {
+      "西藏自治区": [
+        3,
+        4,
+        5
+      ]
+    }
+  },
+  {
+    "crop": "yardlong-bean",
+    "name": "豇豆",
+    "traits": [
+      "taste",
+      "fun"
+    ],
+    "sun_hours_min": 6,
+    "needs_support": true,
+    "reason": "蔓生豆类，需要支架；暖季直播，花荚期注意水分。",
+    "recommendation": {
+      "easy": {
+        "priority": 3,
+        "reason": "蔓生豆类，需要支架；暖季直播，花荚期注意水分。"
+      },
+      "experience": {
+        "priority": 2,
+        "reason": "从开花到长荚，变化很快。"
+      }
+    },
+    "windows": {
+      "河南省": [
+        4,
+        5,
+        6,
+        7
+      ]
+    }
+  },
+  {
+    "crop": "cabbage",
+    "name": "结球甘蓝",
+    "traits": [
+      "taste"
+    ],
+    "sun_hours_min": 6,
+    "needs_support": false,
+    "reason": "结球叶菜，冷凉季更稳；结球期稳定供水。",
+    "recommendation": {
+      "easy": {
+        "priority": 3,
+        "reason": "结球叶菜，冷凉季更稳；结球期稳定供水。"
+      },
+      "experience": {
+        "priority": 2,
+        "reason": "能看到莲座叶到结球的过程。"
+      }
+    },
+    "windows": {
+      "西藏自治区": [
+        4,
+        6,
+        12
+      ]
+    }
+  },
+  {
+    "crop": "welsh-onion",
+    "name": "大葱",
+    "traits": [
+      "taste"
+    ],
+    "sun_hours_min": 4,
+    "needs_support": false,
+    "reason": "葱白类，适合深盆或种植槽；可分批培土。",
+    "recommendation": {
+      "easy": {
+        "priority": 3,
+        "reason": "葱白类，适合深盆或种植槽；可分批培土。"
+      },
+      "experience": {
+        "priority": 2,
+        "reason": "观察葱白伸长，适合阳台小空间。"
+      }
+    },
+    "windows": {
+      "辽宁省": [
+        1,
+        3,
+        4,
+        9,
+        12
+      ]
+    }
+  },
+  {
+    "crop": "garlic",
+    "name": "大蒜",
+    "traits": [
+      "taste"
+    ],
+    "sun_hours_min": 4,
+    "needs_support": false,
+    "reason": "用健康蒜瓣种植；盆栽要疏松排水，避免积水。",
+    "recommendation": {
+      "easy": {
+        "priority": 3,
+        "reason": "用健康蒜瓣种植；盆栽要疏松排水，避免积水。"
+      },
+      "experience": {
+        "priority": 2,
+        "reason": "从蒜瓣出苗到蒜头形成，过程清楚。"
+      }
+    },
+    "windows": {
+      "新疆维吾尔自治区": [
+        3,
+        4,
+        9
+      ]
+    }
+  },
+  {
+    "crop": "napa-cabbage",
+    "name": "大白菜",
+    "traits": [
+      "taste"
+    ],
+    "sun_hours_min": 6,
+    "needs_support": false,
+    "reason": "结球叶菜，冷凉季种植；盆栽需较深容器。",
+    "recommendation": {
+      "easy": {
+        "priority": 3,
+        "reason": "结球叶菜，冷凉季种植；盆栽需较深容器。"
+      },
+      "experience": {
+        "priority": 2,
+        "reason": "能看到莲座叶和结球变化。"
+      }
+    },
+    "windows": {
+      "河北省": [
+        3
+      ]
+    }
+  },
+  {
+    "crop": "broccoli",
+    "name": "西兰花",
+    "traits": [
+      "taste"
+    ],
+    "sun_hours_min": 6,
+    "needs_support": false,
+    "reason": "冷凉季花球类；花球形成期稳定水肥。",
+    "recommendation": {
+      "easy": {
+        "priority": 3,
+        "reason": "冷凉季花球类；花球形成期稳定水肥。"
+      },
+      "experience": {
+        "priority": 2,
+        "reason": "花球形成过程很有观察价值。"
+      }
+    },
+    "windows": {
+      "安徽省": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    }
+  },
+  {
+    "crop": "cauliflower",
+    "name": "花椰菜",
+    "traits": [
+      "taste"
+    ],
+    "sun_hours_min": 6,
+    "needs_support": false,
+    "reason": "冷凉季花球类；花球期注意遮护和水分。",
+    "recommendation": {
+      "easy": {
+        "priority": 3,
+        "reason": "冷凉季花球类；花球期注意遮护和水分。"
+      },
+      "experience": {
+        "priority": 2,
+        "reason": "从叶片生长到花球形成，适合记录。"
+      }
+    },
+    "windows": {
+      "河北省": [
+        2,
+        3,
+        4,
+        7,
+        8
+      ]
+    }
+  },
+  {
+    "crop": "eggplant",
+    "name": "茄子",
+    "traits": [
+      "taste",
+      "fun"
+    ],
+    "sun_hours_min": 6,
+    "needs_support": true,
+    "reason": "茄果类，盆栽要深盆、支架和充足日照。",
+    "windows": {
+      "default": [
+        3,
+        4
+      ]
+    },
+    "checked_regions": [],
+    "recommendation": {
+      "easy": {
+        "priority": 2,
+        "reason": "从育苗到开花坐果，适合观察完整果菜周期。"
+      },
+      "experience": {
+        "priority": 2,
+        "reason": "可以对比盆深、光照和坐果情况。"
+      }
+    }
+  },
+  {
+    "crop": "okra",
+    "name": "秋葵",
+    "traits": [
+      "taste",
+      "fun"
+    ],
+    "sun_hours_min": 6,
+    "needs_support": false,
+    "reason": "喜温暖、怕霜冻，家庭种植要先看无霜期。",
+    "windows": {
+      "default": [
+        4,
+        5,
+        6
+      ]
+    },
+    "checked_regions": [],
+    "recommendation": {
+      "easy": {
+        "priority": 2,
+        "reason": "果荚长得快，适合观察每天的变化。"
+      },
+      "experience": {
+        "priority": 2,
+        "reason": "可以记录温度、浇水和采收节奏。"
+      }
+    }
+  },
+  {
+    "crop": "onion",
+    "name": "洋葱",
+    "traits": [
+      "taste"
+    ],
+    "sun_hours_min": 4,
+    "needs_support": false,
+    "reason": "葱蒜类，家庭盆栽以秋季育苗为主。",
+    "windows": {
+      "default": [
+        9
+      ]
+    },
+    "checked_regions": [],
+    "recommendation": {
+      "easy": {
+        "priority": 1,
+        "reason": "适合秋季小面积试种，观察鳞茎膨大。"
+      },
+      "experience": {
+        "priority": 1,
+        "reason": "可以记录播期与越冬表现。"
+      }
+    }
+  },
+  {
+    "crop": "bitter-melon",
+    "name": "苦瓜",
+    "traits": [
+      "taste",
+      "fun"
+    ],
+    "sun_hours_min": 6,
+    "needs_support": true,
+    "reason": "瓜类，喜温暖，盆栽需要支架和充足光照。",
+    "windows": {
+      "广东省": [
+        2,
+        3,
+        4,
+        5,
+        7,
+        8
+      ]
+    },
+    "checked_regions": [
+      "广东省"
+    ],
+    "recommendation": {
+      "easy": {
+        "priority": 1,
+        "reason": "适合有支架的阳台，观察开花和结瓜。"
+      },
+      "experience": {
+        "priority": 2,
+        "reason": "可以记录不同播期的生长差异。"
+      }
+    }
   }
- },
- {
-  "crop": "rose",
-  "name": "月季",
-  "traits": [
-   "beauty",
-   "fun"
-  ],
-  "sun_hours_min": 4,
-  "needs_support": true,
-  "reason": "花期长、可修剪扦插，南向阳台可做长期观赏。",
-  "recommendation": {
-   "easy": {
-    "priority": 4,
-    "reason": "花期长、可修剪扦插，南向阳台可做长期观赏。"
-   },
-   "experience": {
-    "priority": 1,
-    "reason": "花期长、可修剪扦插，南向阳台可做长期观赏。"
-   }
-  },
-  "windows": {
-   "default": [
-    3,
-    4,
-    5,
-    10,
-    11
-   ]
-  }
- },
- {
-  "crop": "hyacinth",
-  "name": "风信子",
-  "traits": [
-   "beauty",
-   "fun"
-  ],
-  "sun_hours_min": 2,
-  "needs_support": false,
-  "reason": "可土培可水培，水培能直接看到根。",
-  "recommendation": {
-   "easy": {
-    "priority": 4,
-    "reason": "可土培可水培，水培能直接看到根。"
-   },
-   "experience": {
-    "priority": 1,
-    "reason": "可土培可水培，水培能直接看到根。"
-   }
-  },
-  "windows": {
-   "default": [
-    10,
-    11
-   ]
-  }
- },
- {
-  "crop": "daffodil",
-  "name": "洋水仙",
-  "traits": [
-   "beauty"
-  ],
-  "sun_hours_min": 2,
-  "needs_support": false,
-  "reason": "早春球根花，耐寒好养。",
-  "recommendation": {
-   "easy": {
-    "priority": 4,
-    "reason": "早春球根花，耐寒好养。"
-   },
-   "experience": {
-    "priority": 1,
-    "reason": "早春球根花，耐寒好养。"
-   }
-  },
-  "windows": {
-   "default": [
-    9,
-    10
-   ],
-   "上海市": [
-    9,
-    10
-   ]
-  }
- },
- {
-  "crop": "narcissus",
-  "name": "中国水仙",
-  "traits": [
-   "beauty",
-   "fun"
-  ],
-  "sun_hours_min": 2,
-  "needs_support": false,
-  "reason": "冬春水培年花，可雕刻造型。",
-  "recommendation": {
-   "easy": {
-    "priority": 4,
-    "reason": "冬春水培年花，可雕刻造型。"
-   },
-   "experience": {
-    "priority": 1,
-    "reason": "冬春水培年花，可雕刻造型。"
-   }
-  },
-  "windows": {
-   "default": [
-    10,
-    11
-   ],
-   "上海市": [
-    9,
-    10
-   ]
-  }
- },
- {
-  "crop": "pelargonium",
-  "name": "天竺葵",
-  "traits": [
-   "beauty"
-  ],
-  "sun_hours_min": 4,
-  "needs_support": false,
-  "reason": "花期长、花色艳，适合封闭阳台。",
-  "recommendation": {
-   "easy": {
-    "priority": 4,
-    "reason": "花期长、花色艳，适合封闭阳台。"
-   },
-   "experience": {
-    "priority": 1,
-    "reason": "花期长、花色艳，适合封闭阳台。"
-   }
-  },
-  "windows": {
-   "default": [
-    3,
-    4,
-    5,
-    9,
-    10
-   ]
-  }
- },
- {
-  "crop": "hydrangea",
-  "name": "绣球",
-  "traits": [
-   "beauty"
-  ],
-  "sun_hours_min": 2,
-  "needs_support": false,
-  "reason": "花球大，夏季观赏；南向阳台需遮阴。",
-  "recommendation": {
-   "easy": {
-    "priority": 4,
-    "reason": "花球大，夏季观赏；南向阳台需遮阴。"
-   },
-   "experience": {
-    "priority": 1,
-    "reason": "花球大，夏季观赏；南向阳台需遮阴。"
-   }
-  },
-  "windows": {
-   "default": [
-    3,
-    4,
-    5,
-    9
-   ]
-  }
- },
- {
-  "crop": "jasmine",
-  "name": "茉莉",
-  "traits": [
-   "beauty",
-   "fun"
-  ],
-  "sun_hours_min": 6,
-  "needs_support": true,
-  "reason": "夏秋开花、香气明显，冬季需入室。",
-  "recommendation": {
-   "easy": {
-    "priority": 4,
-    "reason": "夏秋开花、香气明显，冬季需入室。"
-   },
-   "experience": {
-    "priority": 1,
-    "reason": "夏秋开花、香气明显，冬季需入室。"
-   }
-  },
-  "windows": {
-   "default": [
-    4,
-    5,
-    6
-   ]
-  }
- },
- {
-  "crop": "bougainvillea",
-  "name": "叶子花",
-  "traits": [
-   "beauty"
-  ],
-  "sun_hours_min": 6,
-  "needs_support": true,
-  "reason": "喜高温强日照，花期长，冬季室内越冬。",
-  "recommendation": {
-   "easy": {
-    "priority": 4,
-    "reason": "喜高温强日照，花期长，冬季室内越冬。"
-   },
-   "experience": {
-    "priority": 1,
-    "reason": "喜高温强日照，花期长，冬季室内越冬。"
-   }
-  },
-  "windows": {
-   "default": [
-    4,
-    5,
-    6
-   ]
-  }
- },
- {
-  "crop": "phalaenopsis",
-  "name": "蝴蝶兰",
-  "traits": [
-   "beauty"
-  ],
-  "sun_hours_min": 2,
-  "needs_support": false,
-  "reason": "冬春年宵花，室内明亮散射光即可。",
-  "recommendation": {
-   "easy": {
-    "priority": 4,
-    "reason": "冬春年宵花，室内明亮散射光即可。"
-   },
-   "experience": {
-    "priority": 1,
-    "reason": "冬春年宵花，室内明亮散射光即可。"
-   }
-  },
-  "windows": {
-   "default": [
-    10,
-    11,
-    12,
-    1,
-    2
-   ]
-  }
- },
- {
-  "crop": "kalanchoe",
-  "name": "长寿花",
-  "traits": [
-   "beauty"
-  ],
-  "sun_hours_min": 2,
-  "needs_support": false,
-  "reason": "耐旱、春秋开花，适合窗台。",
-  "recommendation": {
-   "easy": {
-    "priority": 4,
-    "reason": "耐旱、春秋开花，适合窗台。"
-   },
-   "experience": {
-    "priority": 1,
-    "reason": "耐旱、春秋开花，适合窗台。"
-   }
-  },
-  "windows": {
-   "default": [
-    3,
-    4,
-    9,
-    10
-   ]
-  }
- },
- {
-  "crop": "cyclamen",
-  "name": "仙客来",
-  "traits": [
-   "beauty"
-  ],
-  "sun_hours_min": 4,
-  "needs_support": false,
-  "reason": "冬春盆花，喜冷凉。",
-  "recommendation": {
-   "easy": {
-    "priority": 4,
-    "reason": "冬春盆花，喜冷凉。"
-   },
-   "experience": {
-    "priority": 1,
-    "reason": "冬春盆花，喜冷凉。"
-   }
-  },
-  "windows": {
-   "default": [
-    10,
-    11,
-    12
-   ]
-  }
- },
- {
-  "crop": "stem-lettuce-leaf",
-  "name": "油麦菜",
-  "traits": [
-   "taste"
-  ],
-  "sun_hours_min": 2,
-  "needs_support": false,
-  "reason": "快菜，掰叶采收。",
-  "recommendation": {
-   "easy": {
-    "priority": 2,
-    "reason": "快菜，掰叶采收。"
-   },
-   "experience": {
-    "priority": 1,
-    "reason": "快菜，掰叶采收。"
-   }
-  },
-  "windows": {
-   "default": [
-    3,
-    4,
-    9,
-    10
-   ]
-  }
- },
- {
-  "crop": "crown-daisy",
-  "name": "茼蒿",
-  "traits": [
-   "taste"
-  ],
-  "sun_hours_min": 2,
-  "needs_support": false,
-  "reason": "播后一个多月可收。",
-  "recommendation": {
-   "easy": {
-    "priority": 2,
-    "reason": "播后一个多月可收。"
-   },
-   "experience": {
-    "priority": 1,
-    "reason": "播后一个多月可收。"
-   }
-  },
-  "windows": {
-   "default": [
-    3,
-    4,
-    9,
-    10
-   ]
-  }
- },
- {
-  "crop": "mustard-greens",
-  "name": "芥菜",
-  "traits": [
-   "taste"
-  ],
-  "sun_hours_min": 2,
-  "needs_support": false,
-  "reason": "叶用芥菜，秋冬春可种。",
-  "recommendation": {
-   "easy": {
-    "priority": 2,
-    "reason": "叶用芥菜，秋冬春可种。"
-   },
-   "experience": {
-    "priority": 1,
-    "reason": "叶用芥菜，秋冬春可种。"
-   }
-  },
-  "windows": {
-   "default": [
-    3,
-    4,
-    9,
-    10
-   ]
-  }
- },
- {
-  "crop": "amaranth",
-  "name": "苋菜",
-  "traits": [
-   "taste"
-  ],
-  "sun_hours_min": 2,
-  "needs_support": false,
-  "reason": "喜温快菜，夏季可种。",
-  "recommendation": {
-   "easy": {
-    "priority": 2,
-    "reason": "喜温快菜，夏季可种。"
-   },
-   "experience": {
-    "priority": 1,
-    "reason": "喜温快菜，夏季可种。"
-   }
-  },
-  "windows": {
-   "default": [
-    4,
-    5,
-    6
-   ]
-  }
- },
- {
-  "crop": "cherry-radish",
-  "name": "樱桃萝卜",
-  "traits": [
-   "taste",
-   "fun"
-  ],
-  "sun_hours_min": 4,
-  "needs_support": false,
-  "reason": "30 天左右收，根部膨大明显。",
-  "recommendation": {
-   "easy": {
-    "priority": 2,
-    "reason": "30 天左右收，根部膨大明显。"
-   },
-   "experience": {
-    "priority": 1,
-    "reason": "30 天左右收，根部膨大明显。"
-   }
-  },
-  "windows": {
-   "default": [
-    3,
-    4,
-    9,
-    10
-   ]
-  }
- },
- {
-  "crop": "pea",
-  "name": "豌豆",
-  "traits": [
-   "taste",
-   "fun"
-  ],
-  "sun_hours_min": 4,
-  "needs_support": true,
-  "reason": "爬藤、开花结荚，适合观察。",
-  "recommendation": {
-   "easy": {
-    "priority": 2,
-    "reason": "爬藤、开花结荚，适合观察。"
-   },
-   "experience": {
-    "priority": 1,
-    "reason": "爬藤、开花结荚，适合观察。"
-   }
-  },
-  "windows": {
-   "default": [
-    3,
-    4,
-    10,
-    11
-   ]
-  }
- },
- {
-  "crop": "green-bean",
-  "name": "四季豆",
-  "traits": [
-   "taste",
-   "fun"
-  ],
-  "sun_hours_min": 6,
-  "needs_support": true,
-  "reason": "播种出苗、开花结荚过程明显。",
-  "recommendation": {
-   "easy": {
-    "priority": 2,
-    "reason": "播种出苗、开花结荚过程明显。"
-   },
-   "experience": {
-    "priority": 1,
-    "reason": "播种出苗、开花结荚过程明显。"
-   }
-  },
-  "windows": {
-   "default": [
-    4,
-    5,
-    6
-   ],
-   "河北省": [
-    2,
-    6,
-    7,
-    8
-   ]
-  }
- },
- {
-  "crop": "sweet-pepper",
-  "name": "甜椒",
-  "traits": [
-   "beauty",
-   "taste"
-  ],
-  "sun_hours_min": 6,
-  "needs_support": true,
-  "reason": "观果可食，需支架。",
-  "recommendation": {
-   "easy": {
-    "priority": 4,
-    "reason": "观果可食，需支架。"
-   },
-   "experience": {
-    "priority": 1,
-    "reason": "观果可食，需支架。"
-   }
-  },
-  "windows": {
-   "default": [
-    3,
-    4,
-    5
-   ],
-   "甘肃省": [
-    2,
-    3
-   ]
-  }
- },
- {
-  "crop": "cucumber",
-  "name": "黄瓜",
-  "traits": [
-   "taste",
-   "fun"
-  ],
-  "sun_hours_min": 6,
-  "needs_support": true,
-  "reason": "爬藤、开花结瓜，需支架。",
-  "recommendation": {
-   "easy": {
-    "priority": 2,
-    "reason": "爬藤、开花结瓜，需支架。"
-   },
-   "experience": {
-    "priority": 1,
-    "reason": "爬藤、开花结瓜，需支架。"
-   }
-  },
-  "windows": {
-   "default": [
-    4,
-    5,
-    6
-   ],
-   "北京市": [
-    2,
-    3,
-    4
-   ]
-  }
- },
- {
-  "crop": "pumpkin",
-  "name": "南瓜",
-  "traits": [
-   "taste",
-   "fun"
-  ],
-  "sun_hours_min": 6,
-  "needs_support": false,
-  "reason": "观花观果，阳台选矮生品种。",
-  "recommendation": {
-   "easy": {
-    "priority": 2,
-    "reason": "观花观果，阳台选矮生品种。"
-   },
-   "experience": {
-    "priority": 1,
-    "reason": "观花观果，阳台选矮生品种。"
-   }
-  },
-  "windows": {
-   "default": [
-    4,
-    5
-   ],
-   "河南省": [
-    3,
-    4
-   ]
-  }
- },
- {
-  "crop": "zucchini",
-  "name": "西葫芦",
-  "traits": [
-   "taste",
-   "fun"
-  ],
-  "sun_hours_min": 6,
-  "needs_support": false,
-  "reason": "结瓜快，需大盆。",
-  "recommendation": {
-   "easy": {
-    "priority": 2,
-    "reason": "结瓜快，需大盆。"
-   },
-   "experience": {
-    "priority": 1,
-    "reason": "结瓜快，需大盆。"
-   }
-  },
-  "windows": {
-   "default": [
-    4,
-    5,
-    6
-   ]
-  }
- },
- {
-  "crop": "carrot",
-  "name": "胡萝卜",
-  "traits": [
-   "taste",
-   "fun"
-  ],
-  "sun_hours_min": 4,
-  "needs_support": false,
-  "reason": "看根膨大，需深盆。",
-  "recommendation": {
-   "easy": {
-    "priority": 2,
-    "reason": "看根膨大，需深盆。"
-   },
-   "experience": {
-    "priority": 1,
-    "reason": "看根膨大，需深盆。"
-   }
-  },
-  "windows": {
-   "default": [
-    3,
-    4,
-    8,
-    9
-   ],
-   "福建省": [
-    9,
-    10,
-    11
-   ]
-  }
- },
- {
-  "crop": "blueberry",
-  "name": "蓝莓",
-  "traits": [
-   "beauty",
-   "taste",
-   "fun"
-  ],
-  "sun_hours_min": 6,
-  "needs_support": false,
-  "reason": "开花到转色都可看，需酸性土。",
-  "recommendation": {
-   "easy": {
-    "priority": 4,
-    "reason": "开花到转色都可看，需酸性土。"
-   },
-   "experience": {
-    "priority": 1,
-    "reason": "开花到转色都可看，需酸性土。"
-   }
-  },
-  "windows": {
-   "default": [
-    3,
-    4,
-    10,
-    11
-   ]
-  }
- },
- {
-  "crop": "lemon",
-  "name": "柠檬",
-  "traits": [
-   "beauty",
-   "taste"
-  ],
-  "sun_hours_min": 6,
-  "needs_support": false,
-  "reason": "常绿、花香，盆栽需大盆。",
-  "recommendation": {
-   "easy": {
-    "priority": 4,
-    "reason": "常绿、花香，盆栽需大盆。"
-   },
-   "experience": {
-    "priority": 1,
-    "reason": "常绿、花香，盆栽需大盆。"
-   }
-  },
-  "windows": {
-   "default": [
-    3,
-    4,
-    5
-   ]
-  }
- },
- {
-  "crop": "kumquat",
-  "name": "金柑",
-  "traits": [
-   "beauty",
-   "taste"
-  ],
-  "sun_hours_min": 6,
-  "needs_support": false,
-  "reason": "观果可食，冬季需防寒。",
-  "recommendation": {
-   "easy": {
-    "priority": 4,
-    "reason": "观果可食，冬季需防寒。"
-   },
-   "experience": {
-    "priority": 1,
-    "reason": "观果可食，冬季需防寒。"
-   }
-  },
-  "windows": {
-   "default": [
-    3,
-    4
-   ]
-  }
- },
- {
-  "crop": "fig",
-  "name": "无花果",
-  "traits": [
-   "taste",
-   "fun"
-  ],
-  "sun_hours_min": 6,
-  "needs_support": false,
-  "reason": "结果明显，盆栽选矮生品种。",
-  "recommendation": {
-   "easy": {
-    "priority": 2,
-    "reason": "结果明显，盆栽选矮生品种。"
-   },
-   "experience": {
-    "priority": 1,
-    "reason": "结果明显，盆栽选矮生品种。"
-   }
-  },
-  "windows": {
-   "default": [
-    3,
-    4
-   ]
-  }
- },
- {
-  "crop": "thyme",
-  "name": "百里香",
-  "traits": [
-   "taste",
-   "beauty"
-  ],
-  "sun_hours_min": 4,
-  "needs_support": false,
-  "reason": "香草，耐旱。",
-  "recommendation": {
-   "easy": {
-    "priority": 4,
-    "reason": "香草，耐旱。"
-   },
-   "experience": {
-    "priority": 1,
-    "reason": "香草，耐旱。"
-   }
-  },
-  "windows": {
-   "default": [
-    3,
-    4,
-    5,
-    9,
-    10
-   ]
-  }
- },
- {
-  "crop": "rosemary",
-  "name": "迷迭香",
-  "traits": [
-   "taste",
-   "beauty"
-  ],
-  "sun_hours_min": 4,
-  "needs_support": false,
-  "reason": "香草，喜光耐旱。",
-  "recommendation": {
-   "easy": {
-    "priority": 4,
-    "reason": "香草，喜光耐旱。"
-   },
-   "experience": {
-    "priority": 1,
-    "reason": "香草，喜光耐旱。"
-   }
-  },
-  "windows": {
-   "default": [
-    3,
-    4,
-    5,
-    9,
-    10
-   ]
-  }
- },
- {
-  "crop": "oregano",
-  "name": "牛至",
-  "traits": [
-   "taste"
-  ],
-  "sun_hours_min": 4,
-  "needs_support": false,
-  "reason": "香草，可反复采收。",
-  "recommendation": {
-   "easy": {
-    "priority": 2,
-    "reason": "香草，可反复采收。"
-   },
-   "experience": {
-    "priority": 1,
-    "reason": "香草，可反复采收。"
-   }
-  },
-  "windows": {
-   "default": [
-    3,
-    4,
-    5,
-    9,
-    10
-   ]
-  }
- },
- {
-  "crop": "parsley",
-  "name": "欧芹",
-  "traits": [
-   "taste"
-  ],
-  "sun_hours_min": 2,
-  "needs_support": false,
-  "reason": "香草，掰叶采收。",
-  "recommendation": {
-   "easy": {
-    "priority": 2,
-    "reason": "香草，掰叶采收。"
-   },
-   "experience": {
-    "priority": 1,
-    "reason": "香草，掰叶采收。"
-   }
-  },
-  "windows": {
-   "default": [
-    3,
-    4,
-    5,
-    9,
-    10
-   ]
-  }
- },
- {
-  "crop": "dill",
-  "name": "莳萝",
-  "traits": [
-   "taste"
-  ],
-  "sun_hours_min": 2,
-  "needs_support": false,
-  "reason": "香草，播种密植。",
-  "recommendation": {
-   "easy": {
-    "priority": 2,
-    "reason": "香草，播种密植。"
-   },
-   "experience": {
-    "priority": 1,
-    "reason": "香草，播种密植。"
-   }
-  },
-  "windows": {
-   "default": [
-    3,
-    4,
-    5,
-    9,
-    10
-   ]
-  }
- },
- {
-  "crop": "lemon-balm",
-  "name": "香蜂草",
-  "traits": [
-   "taste",
-   "beauty"
-  ],
-  "sun_hours_min": 2,
-  "needs_support": false,
-  "reason": "香草，可泡水。",
-  "recommendation": {
-   "easy": {
-    "priority": 4,
-    "reason": "香草，可泡水。"
-   },
-   "experience": {
-    "priority": 1,
-    "reason": "香草，可泡水。"
-   }
-  },
-  "windows": {
-   "default": [
-    3,
-    4,
-    5,
-    9,
-    10
-   ]
-  }
- },
- {
-  "crop": "tomato",
-  "name": "番茄",
-  "traits": [
-   "taste",
-   "fun"
-  ],
-  "sun_hours_min": 6,
-  "needs_support": true,
-  "reason": "阳台经典果菜，开花、坐果、转色过程都可观察。",
-  "recommendation": {
-   "easy": {
-    "priority": 3,
-    "reason": "从苗开始更容易成功。"
-   },
-   "experience": {
-    "priority": 2,
-    "reason": "可做打杈与授粉对比。"
-   }
-  },
-  "windows": {
-   "default": [
-    1,
-    2,
-    3,
-    4,
-    8,
-    9
-   ],
-   "福建省": [
-    1,
-    8
-   ]
-  }
- },
- {
-  "crop": "daikon",
-  "name": "白萝卜",
-  "traits": [
-   "taste"
-  ],
-  "sun_hours_min": 4,
-  "needs_support": false,
-  "reason": "根茎类，适合较深容器；按当地春秋窗口试种。",
-  "recommendation": {
-   "easy": {
-    "priority": 3,
-    "reason": "根茎类，适合较深容器；按当地春秋窗口试种。"
-   },
-   "experience": {
-    "priority": 2,
-    "reason": "根茎类，能看到从出苗到肉质根膨大。"
-   }
-  },
-  "windows": {
-   "吉林省": [
-    5,
-    6
-   ]
-  }
- },
- {
-  "crop": "stem-lettuce",
-  "name": "莴笋",
-  "traits": [
-   "taste"
-  ],
-  "sun_hours_min": 4,
-  "needs_support": false,
-  "reason": "叶茎兼用，适合秋冬或冷凉季；抽薹前采收。",
-  "recommendation": {
-   "easy": {
-    "priority": 3,
-    "reason": "叶茎兼用，适合秋冬或冷凉季；抽薹前采收。"
-   },
-   "experience": {
-    "priority": 2,
-    "reason": "可以观察茎部伸长与叶片变化。"
-   }
-  },
-  "windows": {
-   "西藏自治区": [
-    1,
-    2,
-    3,
-    4,
-    6,
-    8,
-    9,
-    10,
-    11,
-    12
-   ]
-  }
- },
- {
-  "crop": "celery",
-  "name": "芹菜",
-  "traits": [
-   "taste"
-  ],
-  "sun_hours_min": 2,
-  "needs_support": false,
-  "reason": "叶柄类，喜湿但不耐积水；苗期要稳定水分。",
-  "recommendation": {
-   "easy": {
-    "priority": 3,
-    "reason": "叶柄类，喜湿但不耐积水；苗期要稳定水分。"
-   },
-   "experience": {
-    "priority": 2,
-    "reason": "叶柄生长变化明显，适合记录。"
-   }
-  },
-  "windows": {
-   "北京市": [
-    1,
-    2,
-    6,
-    7,
-    8,
-    10,
-    11,
-    12
-   ]
-  }
- },
- {
-  "crop": "potato",
-  "name": "马铃薯",
-  "traits": [
-   "taste"
-  ],
-  "sun_hours_min": 6,
-  "needs_support": false,
-  "reason": "需要较大容器和健康种薯；块茎膨大期要培土。",
-  "recommendation": {
-   "easy": {
-    "priority": 3,
-    "reason": "需要较大容器和健康种薯；块茎膨大期要培土。"
-   },
-   "experience": {
-    "priority": 2,
-    "reason": "能看到出苗、开花和块茎形成。"
-   }
-  },
-  "windows": {
-   "西藏自治区": [
-    3,
-    4,
-    5
-   ]
-  }
- },
- {
-  "crop": "yardlong-bean",
-  "name": "豇豆",
-  "traits": [
-   "taste",
-   "fun"
-  ],
-  "sun_hours_min": 6,
-  "needs_support": true,
-  "reason": "蔓生豆类，需要支架；暖季直播，花荚期注意水分。",
-  "recommendation": {
-   "easy": {
-    "priority": 3,
-    "reason": "蔓生豆类，需要支架；暖季直播，花荚期注意水分。"
-   },
-   "experience": {
-    "priority": 2,
-    "reason": "从开花到长荚，变化很快。"
-   }
-  },
-  "windows": {
-   "河南省": [
-    4,
-    5,
-    6,
-    7
-   ]
-  }
- },
- {
-  "crop": "cabbage",
-  "name": "结球甘蓝",
-  "traits": [
-   "taste"
-  ],
-  "sun_hours_min": 6,
-  "needs_support": false,
-  "reason": "结球叶菜，冷凉季更稳；结球期稳定供水。",
-  "recommendation": {
-   "easy": {
-    "priority": 3,
-    "reason": "结球叶菜，冷凉季更稳；结球期稳定供水。"
-   },
-   "experience": {
-    "priority": 2,
-    "reason": "能看到莲座叶到结球的过程。"
-   }
-  },
-  "windows": {
-   "西藏自治区": [
-    4,
-    6,
-    12
-   ]
-  }
- },
- {
-  "crop": "welsh-onion",
-  "name": "大葱",
-  "traits": [
-   "taste"
-  ],
-  "sun_hours_min": 4,
-  "needs_support": false,
-  "reason": "葱白类，适合深盆或种植槽；可分批培土。",
-  "recommendation": {
-   "easy": {
-    "priority": 3,
-    "reason": "葱白类，适合深盆或种植槽；可分批培土。"
-   },
-   "experience": {
-    "priority": 2,
-    "reason": "观察葱白伸长，适合阳台小空间。"
-   }
-  },
-  "windows": {
-   "辽宁省": [
-    1,
-    3,
-    4,
-    9,
-    12
-   ]
-  }
- },
- {
-  "crop": "garlic",
-  "name": "大蒜",
-  "traits": [
-   "taste"
-  ],
-  "sun_hours_min": 4,
-  "needs_support": false,
-  "reason": "用健康蒜瓣种植；盆栽要疏松排水，避免积水。",
-  "recommendation": {
-   "easy": {
-    "priority": 3,
-    "reason": "用健康蒜瓣种植；盆栽要疏松排水，避免积水。"
-   },
-   "experience": {
-    "priority": 2,
-    "reason": "从蒜瓣出苗到蒜头形成，过程清楚。"
-   }
-  },
-  "windows": {
-   "新疆维吾尔自治区": [
-    3,
-    4,
-    9
-   ]
-  }
- },
- {
-  "crop": "napa-cabbage",
-  "name": "大白菜",
-  "traits": [
-   "taste"
-  ],
-  "sun_hours_min": 6,
-  "needs_support": false,
-  "reason": "结球叶菜，冷凉季种植；盆栽需较深容器。",
-  "recommendation": {
-   "easy": {
-    "priority": 3,
-    "reason": "结球叶菜，冷凉季种植；盆栽需较深容器。"
-   },
-   "experience": {
-    "priority": 2,
-    "reason": "能看到莲座叶和结球变化。"
-   }
-  },
-  "windows": {
-   "河北省": [
-    3
-   ]
-  }
- },
- {
-  "crop": "broccoli",
-  "name": "西兰花",
-  "traits": [
-   "taste"
-  ],
-  "sun_hours_min": 6,
-  "needs_support": false,
-  "reason": "冷凉季花球类；花球形成期稳定水肥。",
-  "recommendation": {
-   "easy": {
-    "priority": 3,
-    "reason": "冷凉季花球类；花球形成期稳定水肥。"
-   },
-   "experience": {
-    "priority": 2,
-    "reason": "花球形成过程很有观察价值。"
-   }
-  },
-  "windows": {
-   "安徽省": [
-    1,
-    2,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ]
-  }
- },
- {
-  "crop": "cauliflower",
-  "name": "花椰菜",
-  "traits": [
-   "taste"
-  ],
-  "sun_hours_min": 6,
-  "needs_support": false,
-  "reason": "冷凉季花球类；花球期注意遮护和水分。",
-  "recommendation": {
-   "easy": {
-    "priority": 3,
-    "reason": "冷凉季花球类；花球期注意遮护和水分。"
-   },
-   "experience": {
-    "priority": 2,
-    "reason": "从叶片生长到花球形成，适合记录。"
-   }
-  },
-  "windows": {
-   "河北省": [
-    2,
-    3,
-    4,
-    7,
-    8
-   ]
-  }
- }
 ]
