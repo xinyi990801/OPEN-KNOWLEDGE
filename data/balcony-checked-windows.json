@@ -503,5 +503,35 @@
       "source": "食用百合种植时间（湖南8—9月）",
       "url": "https://12316.nynct.nx.gov.cn/zzjs/15165.jhtml"
     }
+  },
+  "wax-gourd": {
+    "default": {
+      "source": "冬瓜种植时间和方法（北方5—6月、南方4—5月）",
+      "url": "https://12316.nynct.nx.gov.cn/zzjs/10374.jhtml"
+    }
+  },
+  "muskmelon": {
+    "default": {
+      "source": "甜瓜种植最好时间（春2—3月、秋8—11月）",
+      "url": "https://12316.nynct.nx.gov.cn/scyzjs/12695.jhtml"
+    }
+  },
+  "endive": {
+    "黑龙江省": {
+      "source": "黑龙江省地方标准 苦苣栽培技术规程（4月下旬—5月中旬播种）",
+      "url": "http://amr.hlj.gov.cn/amr/c103774/202606/31950306/files/37.%E8%8B%A6%E8%8B%A3%E6%A0%BD%E5%9F%B9%E6%8A%80%E6%9C%AF%E8%A7%84%E7%A8%8B.pdf"
+    }
+  },
+  "chrysanthemum": {
+    "default": {
+      "source": "菊花的繁殖与栽培技术要点（秋菊5—6月扦插）",
+      "url": "https://12316.nynct.nx.gov.cn/shipin/14348.jhtml"
+    }
+  },
+  "dianthus": {
+    "default": {
+      "source": "中国石竹栽培技术（多以10月秋播）",
+      "url": "http://nmt.nmg.gov.cn/yw/syjs/hh/202404/t20240419_2497117.html"
+    }
   }
 }

@@ -2286,5 +2286,147 @@
         "reason": "可以记录发根、出芽和花期。"
       }
     }
+  },
+  {
+    "crop": "wax-gourd",
+    "name": "冬瓜",
+    "traits": [
+      "taste",
+      "fun"
+    ],
+    "sun_hours_min": 6,
+    "needs_support": true,
+    "reason": "瓜类，喜温暖，盆栽需要大容器和支架。",
+    "windows": {
+      "default": [
+        4,
+        5
+      ]
+    },
+    "checked_regions": [],
+    "recommendation": {
+      "easy": {
+        "priority": 1,
+        "reason": "适合有院子的家庭小面积试种。"
+      },
+      "experience": {
+        "priority": 1,
+        "reason": "可以观察藤蔓和坐果。"
+      }
+    }
+  },
+  {
+    "crop": "muskmelon",
+    "name": "甜瓜",
+    "traits": [
+      "taste",
+      "fun"
+    ],
+    "sun_hours_min": 6,
+    "needs_support": true,
+    "reason": "瓜类，喜温喜光，家庭种植要选早熟小果品种。",
+    "windows": {
+      "default": [
+        2,
+        3,
+        8,
+        9
+      ]
+    },
+    "checked_regions": [],
+    "recommendation": {
+      "easy": {
+        "priority": 1,
+        "reason": "适合有阳光充足的阳台或小院。"
+      },
+      "experience": {
+        "priority": 2,
+        "reason": "可以比较春播和秋播。"
+      }
+    }
+  },
+  {
+    "crop": "endive",
+    "name": "苦苣",
+    "traits": [
+      "taste"
+    ],
+    "sun_hours_min": 4,
+    "needs_support": false,
+    "reason": "叶菜，冷凉季口感更好；黑龙江标准给出春、夏、秋播期。",
+    "windows": {
+      "黑龙江省": [
+        4,
+        5
+      ]
+    },
+    "checked_regions": [
+      "黑龙江省"
+    ],
+    "recommendation": {
+      "easy": {
+        "priority": 2,
+        "reason": "小盆可种，适合观察叶菜生长。"
+      },
+      "experience": {
+        "priority": 1,
+        "reason": "可以比较不同播期的苦味。"
+      }
+    }
+  },
+  {
+    "crop": "chrysanthemum",
+    "name": "菊花",
+    "traits": [
+      "beauty",
+      "fun"
+    ],
+    "sun_hours_min": 6,
+    "needs_support": false,
+    "reason": "秋菊，家庭可用扦插繁殖；盆栽要充足光照。",
+    "windows": {
+      "default": [
+        5,
+        6
+      ]
+    },
+    "checked_regions": [],
+    "recommendation": {
+      "easy": {
+        "priority": 2,
+        "reason": "从扦插到开花，适合观察光周期。"
+      },
+      "experience": {
+        "priority": 2,
+        "reason": "可以记录摘心与花期。"
+      }
+    }
+  },
+  {
+    "crop": "dianthus",
+    "name": "石竹",
+    "traits": [
+      "beauty",
+      "fun"
+    ],
+    "sun_hours_min": 4,
+    "needs_support": false,
+    "reason": "草本花卉，可秋播育苗，盆栽要排水好。",
+    "windows": {
+      "default": [
+        10
+      ]
+    },
+    "checked_regions": [],
+    "recommendation": {
+      "easy": {
+        "priority": 2,
+        "reason": "花期长，适合阳台观赏。"
+      },
+      "experience": {
+        "priority": 1,
+        "reason": "可以观察秋播到翌年开花。"
+      }
+    }
   }
 ]
