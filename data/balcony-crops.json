@@ -2428,5 +2428,146 @@
         "reason": "可以观察秋播到翌年开花。"
       }
     }
+  },
+  {
+    "crop": "luffa",
+    "name": "丝瓜",
+    "traits": [
+      "taste",
+      "fun"
+    ],
+    "sun_hours_min": 6,
+    "needs_support": true,
+    "reason": "瓜类，喜温暖，阳台盆栽需要支架和较大容器。",
+    "windows": {
+      "default": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    "checked_regions": [],
+    "recommendation": {
+      "easy": {
+        "priority": 2,
+        "reason": "嫩瓜长得快，适合观察开花结瓜。"
+      },
+      "experience": {
+        "priority": 2,
+        "reason": "可以比较春播和夏播。"
+      }
+    }
+  },
+  {
+    "crop": "chayote",
+    "name": "佛手瓜",
+    "traits": [
+      "taste",
+      "fun"
+    ],
+    "sun_hours_min": 6,
+    "needs_support": true,
+    "reason": "瓜类，需先催芽；家庭种植要留足攀爬空间。",
+    "windows": {
+      "default": [
+        3,
+        4
+      ]
+    },
+    "checked_regions": [],
+    "recommendation": {
+      "easy": {
+        "priority": 1,
+        "reason": "适合有院墙或大架子的家庭。"
+      },
+      "experience": {
+        "priority": 1,
+        "reason": "可以观察整瓜育苗和攀爬。"
+      }
+    }
+  },
+  {
+    "crop": "chinese-yam",
+    "name": "山药",
+    "traits": [
+      "taste"
+    ],
+    "sun_hours_min": 6,
+    "needs_support": true,
+    "reason": "根茎类，盆栽需要深松土层和支架。",
+    "windows": {
+      "default": [
+        3,
+        4
+      ]
+    },
+    "checked_regions": [],
+    "recommendation": {
+      "easy": {
+        "priority": 1,
+        "reason": "适合观察藤蔓和块茎形成。"
+      },
+      "experience": {
+        "priority": 1,
+        "reason": "可以记录土层深度和生长。"
+      }
+    }
+  },
+  {
+    "crop": "zinnia",
+    "name": "百日菊",
+    "traits": [
+      "beauty",
+      "fun"
+    ],
+    "sun_hours_min": 6,
+    "needs_support": false,
+    "reason": "一年生花卉，春播，喜光耐热。",
+    "windows": {
+      "default": [
+        3,
+        4
+      ]
+    },
+    "checked_regions": [],
+    "recommendation": {
+      "easy": {
+        "priority": 2,
+        "reason": "花期长，适合阳台观察花色。"
+      },
+      "experience": {
+        "priority": 1,
+        "reason": "可以记录摘心与开花。"
+      }
+    }
+  },
+  {
+    "crop": "dahlia",
+    "name": "大丽花",
+    "traits": [
+      "beauty",
+      "fun"
+    ],
+    "sun_hours_min": 6,
+    "needs_support": true,
+    "reason": "球根花卉，可春播育苗，盆栽要深盆和支架。",
+    "windows": {
+      "default": [
+        3,
+        4
+      ]
+    },
+    "checked_regions": [],
+    "recommendation": {
+      "easy": {
+        "priority": 1,
+        "reason": "花型变化大，适合观察块根和花期。"
+      },
+      "experience": {
+        "priority": 1,
+        "reason": "可以记录播种与开花。"
+      }
+    }
   }
 ]

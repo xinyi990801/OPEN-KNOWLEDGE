@@ -533,5 +533,35 @@
       "source": "中国石竹栽培技术（多以10月秋播）",
       "url": "http://nmt.nmg.gov.cn/yw/syjs/hh/202404/t20240419_2497117.html"
     }
+  },
+  "luffa": {
+    "default": {
+      "source": "丝瓜什么时候种（南方春2—4月、夏4—6月、秋7—9月；北方多夏季）",
+      "url": "https://12316.nynct.nx.gov.cn/zzjs/11921.jhtml"
+    }
+  },
+  "chayote": {
+    "default": {
+      "source": "佛手瓜种植方法和时间（寒冷地区3—4月播种）",
+      "url": "https://12316.nynct.nx.gov.cn/zzjs/13330.jhtml"
+    }
+  },
+  "chinese-yam": {
+    "default": {
+      "source": "2026年全国山药生产技术指导意见（北方3月中下旬—4月中下旬）",
+      "url": "http://nynct.gxzf.gov.cn/xwdt/syjs/t27379415.shtml"
+    }
+  },
+  "zinnia": {
+    "default": {
+      "source": "百日草栽培技术（春季3—4月播种）",
+      "url": "https://lyj.hunan.gov.cn/tslm_71206/lykp/syjs/201512/t20151227_2596069.html"
+    }
+  },
+  "dahlia": {
+    "default": {
+      "source": "大丽花种子及种植方法（3月中下旬温床、4月下旬露地）",
+      "url": "http://lyj.hunan.gov.cn/lyj/tslm_71206/lykp/syjs/201709/t20170904_4482513.html"
+    }
   }
 }
