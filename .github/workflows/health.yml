@@ -1,0 +1,23 @@
+name: OpenGrow health check
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  health:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check public health endpoint
+        run: |
+          set -euo pipefail
+          body="$(mktemp)"
+          status="$(curl -sS -o "$body" -w '%{http_code}' --max-time 20 https://xinyi990801.pythonanywhere.com/health/)"
+          echo "HTTP $status"
+          cat "$body"
+          test "$status" = "200"
+          grep -q '"ok": true' "$body"
