@@ -10,7 +10,7 @@
 <meta property="og:image" content="{{ request.scheme }}://{{ request.get_host }}{% static 'ogcover.png' %}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="{{ request.build_absolute_uri }}">
-<link rel="icon" href="{% static 'favicon.ico' %}" sizes="any"><link rel="apple-touch-icon" href="{% static 'favicon.png' %}"><title>{% block title %}知耕 OpenGrow{% endblock %}</title>
+<link rel="manifest" href="{% url 'manifest' %}"><link rel="icon" href="{% static 'favicon.ico' %}" sizes="any"><link rel="apple-touch-icon" href="{% static 'favicon.png' %}"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><title>{% block title %}知耕 OpenGrow{% endblock %}</title>
 <link rel="stylesheet" href="{% static 'site.css' %}?v=20261207-beta1">{% block extra_head %}{% endblock %}
 <link rel="stylesheet" href="{% static 'field-atlas.css' %}?v=20261207-beta1"><link rel="stylesheet" href="{% static 'field-journal.css' %}?v=20261207-beta4"><link rel="stylesheet" href="{% static 'crop-atlas-v4.css' %}?v=20261207-beta1"></head>
 <body class="field-journal"><header class="top"><div class="wrap nav">
@@ -22,4 +22,27 @@
 {% for message in messages %}<div class="wrap message" role="status">{{ message }}</div>{% endfor %}
 <main>{% block content %}{% endblock %}</main>
 <footer><div class="wrap foot"><div><a class="brand" href="{% url 'home' %}">知耕 <small>OpenGrow</small></a><p>身土不二，因地适种。开放公测中，农业内容仅供家庭园艺参考。</p></div><div class="foot-links"><a href="{% url 'how_to' %}">新手指南</a><a href="{% url 'public_beta' %}">公测与隐私</a><a href="{% url 'feedback' %}">反馈 / 纠错</a><a href="{% url 'sources' %}">资料来源</a>{% if user.is_staff %}<a href="{% url 'ops_stats' %}">运营统计</a>{% endif %}</div></div></footer>
+<script>
+(function () {
+  if ('serviceWorker' in navigator && location.protocol === 'https:') {
+    window.addEventListener('load', function () { navigator.serviceWorker.register('/sw.js').catch(function () {}); });
+  }
+  document.addEventListener('click', async function (event) {
+    var button = event.target.closest('[data-share]');
+    if (!button) return;
+    var url = location.href;
+    var data = { title: document.title, text: '知耕 OpenGrow · 因地适种', url: url };
+    try {
+      if (navigator.share) { await navigator.share(data); return; }
+      if (navigator.clipboard) {
+        await navigator.clipboard.writeText(url);
+        var old = button.textContent; button.textContent = '已复制链接';
+        setTimeout(function () { button.textContent = old; }, 1800);
+        return;
+      }
+      window.prompt('复制这个链接', url);
+    } catch (error) {}
+  });
+})();
+</script>
 </body></html>

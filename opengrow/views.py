@@ -755,6 +755,48 @@ def robots(request):
                         content_type="text/plain")
 
 
+def manifest(request):
+    return JsonResponse({
+        "name": "知耕 OpenGrow", "short_name": "知耕", "description": "家庭种植指南、城市当季推荐和阳台种植方案",
+        "start_url": "/", "scope": "/", "display": "standalone",
+        "background_color": "#f6f0e2", "theme_color": "#234630",
+        "icons": [
+            {"src": "/static/icon-192.png", "sizes": "192x192", "type": "image/png"},
+            {"src": "/static/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"},
+        ],
+    }, content_type="application/manifest+json")
+
+
+def service_worker(request):
+    body = """const CACHE = 'opengrow-v1';
+const OFFLINE = '/offline/';
+self.addEventListener('install', event => {
+  event.waitUntil(caches.open(CACHE).then(cache => cache.addAll([OFFLINE, '/static/icon-192.png'])).then(() => self.skipWaiting()));
+});
+self.addEventListener('activate', event => {
+  event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim()));
+});
+self.addEventListener('fetch', event => {
+  const req = event.request;
+  if (req.method !== 'GET') return;
+  if (req.mode === 'navigate') {
+    event.respondWith(fetch(req).then(res => { const copy = res.clone(); caches.open(CACHE).then(c => c.put(req, copy)); return res; }).catch(() => caches.match(req).then(hit => hit || caches.match(OFFLINE))));
+    return;
+  }
+  if (new URL(req.url).origin === location.origin) {
+    event.respondWith(caches.match(req).then(hit => hit || fetch(req).then(res => { const copy = res.clone(); caches.open(CACHE).then(c => c.put(req, copy)); return res; })));
+  }
+});
+"""
+    response = HttpResponse(body, content_type="application/javascript")
+    response["Service-Worker-Allowed"] = "/"
+    return response
+
+
+def offline(request):
+    return render(request, "offline.html")
+
+
 @ensure_csrf_cookie
 def feedback(request):
     initial = {"kind": request.GET.get("kind", Feedback.Kind.FEEDBACK)}

@@ -1,6 +1,6 @@
 {% extends 'base.html' %}{% load static %}{% block title %}{{ crop.name }} · 知耕{% endblock %}{% block content %}
 <div class="wrap page fj-crop"><p class="crumb"><a href="{% url 'knowledge' %}">知识库</a> / <a href="{% url 'knowledge_crops' %}">作物图鉴</a> / {{ crop.category }}</p>
-<div class="actions"><a class="outline" href="{% url 'discover' %}?mode=crop&amp;crop={{ crop.pk|urlencode }}">查{{ crop.name }}的地区方案</a><a class="button" href="{% url 'quick_plan' %}?crop={{ crop.pk }}">就想这样种</a></div>
+<div class="actions"><a class="outline" href="{% url 'discover' %}?mode=crop&amp;crop={{ crop.pk|urlencode }}">查{{ crop.name }}的地区方案</a><a class="button" href="{% url 'quick_plan' %}?crop={{ crop.pk }}">就想这样种</a><button class="outline" type="button" data-share>分享</button></div>
 <div class="crop-hero fj-crop-hero" data-plant="{{ crop.pk }}"><div><span class="pill">{{ crop.category }}</span><h1>{{ crop.name }}</h1>{% if production.scientific_name or crop.botanical %}<p class="scientific">{{ production.scientific_name|default:crop.botanical }}</p>{% endif %}
 {% if crop.aliases %}<p>别名 · {{ crop.aliases|join:"、" }}</p>{% endif %}<p class="lead">{{ crop.description|default:"已收录名称与分类，科属和栽培资料待补。" }}</p></div><div class="fj-crop-art" aria-hidden="true"></div>
 </div>

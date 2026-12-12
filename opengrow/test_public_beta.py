@@ -213,3 +213,19 @@ class HealthAndDiscoveryTests(TestCase):
         self.assertEqual(response.status_code, 200)
         self.assertIn(b"<urlset", response.content)
         self.assertIn(b"/crops/", response.content)
+
+
+class PwaAssetsTests(TestCase):
+    def test_manifest_and_service_worker(self):
+        manifest = self.client.get(reverse("manifest"))
+        self.assertEqual(manifest.status_code, 200)
+        self.assertEqual(manifest.json()["name"], "知耕 OpenGrow")
+        sw = self.client.get(reverse("service_worker"))
+        self.assertEqual(sw.status_code, 200)
+        self.assertEqual(sw["Service-Worker-Allowed"], "/")
+        self.assertIn("opengrow-v1", sw.content.decode())
+
+    def test_offline_page(self):
+        response = self.client.get(reverse("offline"))
+        self.assertEqual(response.status_code, 200)
+        self.assertContains(response, "暂时离线")
